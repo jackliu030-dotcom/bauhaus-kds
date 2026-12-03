@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>KDS 语义抽检 · 30 条</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f5f2;font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;color:#22201d}
+header{position:sticky;top:0;z-index:9;background:#fffdf9;border-bottom:1px solid #e3ded3;padding:12px 22px}
+h1{margin:0 0 6px;font-size:15px;font-weight:600}
+.sub{font-size:12px;color:#6d675d}
+.bar{height:4px;background:#e8e3d8;border-radius:2px;margin-top:9px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:#7d9b6a;transition:width .25s}
+.wrap{max-width:1080px;margin:0 auto;padding:16px 22px 120px}
+.card{background:#fffdf9;border:1px solid #e5e0d4;border-radius:8px;margin:12px 0;padding:14px 16px}
+.card.done-ok{border-color:#b9cfae;background:#fbfdf8}
+.card.done-bad{border-color:#d8b4a8;background:#fdf9f7}
+.head{display:flex;align-items:center;gap:10px;font-size:12px;color:#6d675d;margin-bottom:10px;flex-wrap:wrap}
+.idx{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;
+  background:#3f3a33;color:#fff;font-size:11px;font-weight:600}
+.tag{background:#efece4;border-radius:3px;padding:1px 6px}
+.tag.src{background:#e6ecef}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:820px){.pair{grid-template-columns:1fr}}
+.box{border:1px solid #ece7dc;border-radius:6px;padding:10px 12px;background:#fff}
+.box h4{margin:0 0 7px;font-size:11px;font-weight:600;color:#8a8377;letter-spacing:.5px}
+.zh{font-size:13.5px;line-height:1.75}
+.en{font-size:12.5px;line-height:1.7;color:#4a463f;font-family:Georgia,"Times New Roman",serif}
+.act{display:flex;gap:8px;margin-top:11px;align-items:center}
+button{font-family:inherit;font-size:12.5px;padding:5px 14px;border-radius:5px;border:1px solid #d5cfc1;
+  background:#fff;cursor:pointer;color:#3a3630}
+button:hover{background:#f3f0e8}
+button.ok.on{background:#7d9b6a;border-color:#7d9b6a;color:#fff}
+button.bad.on{background:#b5674f;border-color:#b5674f;color:#fff}
+.reason{flex:1;font-family:inherit;font-size:12.5px;padding:5px 9px;border:1px solid #e0dbcf;border-radius:5px;
+  background:#fff;display:none}
+.reason.show{display:block}
+.hint{font-size:11.5px;color:#8a8377;margin-left:auto}
+footer{position:fixed;left:0;right:0;bottom:0;background:#fffdf9;border-top:1px solid #e3ded3;
+  padding:11px 22px;display:flex;gap:12px;align-items:center;font-size:12.5px}
+footer .sp{flex:1;color:#6d675d}
+button.primary{background:#3f3a33;color:#fff;border-color:#3f3a33}
+button.primary:hover{background:#2a2620}
+</style></head><body>
+<header>
+  <h1>KDS 语义抽检 · 30 条优先样本</h1>
+  <div class="sub">左为卡片上的中文陈述，右为来源文件对应行的英文原文。判断：原文是否支持这句中文。<b>键盘 1 = 通过，2 = 有问题</b>，自动跳到下一条。</div>
+  <div class="bar"><i id="pb"></i></div>
+</header>
+<div class="wrap" id="list"></div>
+<footer>
+  <span id="cnt">0 / 30</span>
+  <span class="sp" id="msg"></span>
+  <button id="export" class="primary">导出结果</button>
+</footer>
+<script>
+const ROWS = [{"n": 1, "ku": "johannes-itten", "field": "教学主张", "s": "S2", "loc": "L9", "claim": "采纳施奈德的原则：不个别纠正学生的创作，以免扼杀创造冲动；只挑选若干共同错误对全班统一纠正。", "quote": "Itten adopted principles espoused by Schneider, including the practice of not correcting his students' creative work on an individual basis, for fear that this would crush the creative impulse.", "scope": "interpretive_claim"}, {"n": 2, "ku": "laszlo-moholy-nagy", "field": "主张", "s": "S3", "loc": "L13", "claim": "此举实际终结了学校的表现主义倾向，使其回归「设计与工业结合」的原初目标。", "quote": "This effectively marked the end of the school's expressionistic leanings and moved it closer towards its original aims as a school of design and industrial integration.", "scope": "interpretive_claim"}, {"n": 3, "ku": "josef-albers", "field": "教学主张", "s": "S5", "loc": "L22", "claim": "「先实践后理论」，重经验而非事实知识，其教学要旨是「打开眼睛」。", "quote": "Albers \"put practice before theory and prioritised experience; 'what counts,' he claimed 'is not so-called knowledge of so-called facts, but vision – seeing.' His focus was process.\"", "scope": "interpretive_claim"}, {"n": 4, "ku": "bauhaus", "field": "内涵", "s": "S1", "loc": "L5", "claim": "其立校理念是创造「总体艺术作品」，使一切艺术最终汇合。", "quote": "It was grounded in the idea of creating a Gesamtkunstwerk (\"comprehensive artwork\") in which all the arts would eventually be brought together.", "scope": "interpretive_claim"}, {"n": 5, "ku": "bauhaus", "field": "语境", "s": "S1", "loc": "L13", "claim": "迁址与换帅导致重心、技术、师资与政治立场不断变动；例如陶艺工坊在迁往德绍时被停办，尽管它曾是重要的收入来源。", "quote": "The changes of venue and leadership resulted in a constant shifting of focus, technique, instructors, and politics.", "scope": "interpretive_claim"}, {"n": 6, "ku": "hfg-ulm", "field": "主张", "s": "S7", "loc": "L4", "claim": "以超越包豪斯「艺术—工艺—技术」整合的整体性、多学科视野获得国际声誉，把社会学、心理学、政治学、经济学、哲学与系统思维同美学、技术并置。", "quote": "The HfG quickly gained international recognition by emphasizing the holistic, multidisciplinary context of design beyond the Bauhaus approach of integrating art, craft and technology.", "scope": "interpretive_claim"}, {"n": 7, "ku": "hfg-ulm", "field": "语境", "s": "S7", "loc": "L8", "claim": "其源头可追溯至肖尔兄妹基金会的倡议。", "quote": "The origins of HfG go back to an initiative by the brother-and-sister Scholl Foundation.", "scope": "interpretive_claim"}, {"n": 8, "ku": "workshop-double-mastery", "field": "制度化程度", "s": "S5", "loc": "L13", "claim": "该配对并非临时安排，而是随阿尔伯斯 1922 年以技艺身份进入教职、克利同年在职而稳定下来。", "quote": "Although Albers had studied painting, it was as a maker of stained glass that he joined the faculty of the Bauhaus in 1922, approaching his chosen medium as a component of architecture and as a stand-alone art form.", "scope": "interpretive_claim"}, {"n": 9, "ku": "deutscher-werkbund", "field": "主张", "s": "S6", "loc": "L5", "claim": "与其说是艺术运动，不如说是国家支持的努力：整合传统手工艺与工业批量生产技术，使德国在与英美竞争中取得立足点。", "quote": "The Werkbund was less an artistic movement than a state-sponsored effort to integrate traditional crafts and industrial mass production techniques, to put Germany on a competitive footing with England and the United States.", "scope": "interpretive_claim"}, {"n": 10, "ku": "international-style", "field": "内涵主张", "s": "S1", "loc": "L11", "claim": "包豪斯前核心人物在美国获得成功，并成为国际风格的前卫代表。", "quote": "Internationally, former key figures of Bauhaus were successful in the United States and became known as the avant-garde for the International Style.", "scope": "interpretive_claim"}, {"n": 11, "ku": "vorkurs", "field": "内涵", "s": "S1", "loc": "L36", "claim": "其结构体现把理论与应用整合起来的务实取向：第一年学习设计的基本要素与原理、色彩理论，并实验多种材料与工艺。", "quote": "The structure of the Bauhaus Vorkurs (preliminary course) reflected a pragmatic approach to integrating theory and application.", "scope": "interpretive_claim"}, {"n": 12, "ku": "vorkurs", "field": "传播", "s": "S7", "loc": "L18", "claim": "乌尔姆设计学院第一年仍设基础设计课程，用以弥补中小学在创造性项目活动上的不足。", "quote": "The first year was devoted to the basic design course (Vorkurs) that was intended to offset the deficit in primary and secondary education in terms of creative project activity.", "scope": "interpretive_claim"}, {"n": 13, "ku": "black-mountain-college", "field": "主张", "s": "S8", "loc": "L4", "claim": "以约翰·杜威的教育哲学为组织原则，强调整体性学习，并把艺术置于博雅教育的中心。", "quote": "The college was ideologically organized around John Dewey's educational philosophy, which emphasized holistic learning and the study of art as central to a liberal arts education.", "scope": "interpretive_claim"}, {"n": 14, "ku": "black-mountain-college", "field": "语境", "s": "S8", "loc": "L7", "claim": "1933 年纳粹关闭包豪斯后，该校许多教员离开欧洲赴美，其中一批落户黑山，最著名者为被选去主持艺术课程的约瑟夫·阿尔伯斯及其教授织造与纺织品设计的妻子安妮。", "quote": "In 1933, the Nazi Party shut down the Bauhaus in Germany, a similarly progressive arts-based educational institution.", "scope": "interpretive_claim"}, {"n": 15, "ku": "bauhaus-dessau-building", "field": "评价", "s": "S1", "loc": "L46", "claim": "1926 年德绍的这座包豪斯建筑被视为该校建筑产出的定论之作，亦归功于格罗皮乌斯。", "quote": "The definitive Bauhaus building in Dessau of 1926 is also credited to Gropius.", "scope": "interpretive_claim"}, {"n": 16, "ku": "bauhaus-dessau-building", "field": "语境", "s": "S1", "loc": "L28", "claim": "德绍新设施于 1926 年末落成启用。", "quote": "The Bauhaus moved to Dessau in 1925 and new facilities there were inaugurated in late 1926.", "scope": "interpretive_claim"}, {"n": 17, "ku": "materials-and-form-course", "field": "语境", "s": "S5", "loc": "L22", "claim": "其教学要旨为「先实践后理论」，目标是「打开眼睛」。", "quote": "Albers \"put practice before theory and prioritised experience; 'what counts,' he claimed 'is not so-called knowledge of so-called facts, but vision – seeing.' His focus was process.\"", "scope": "interpretive_claim"}, {"n": 18, "ku": "bauhaus-style", "field": "核心主张", "s": "S1", "loc": "L6", "claim": "以缺乏装饰、以及物或建筑的功能与其设计之间的协调为标志。", "quote": "The Bauhaus style later became one of the most influential currents in modern design, modernist architecture, and architectural education.", "scope": "interpretive_claim"}, {"n": 19, "ku": "bauhaus-style", "field": "影响", "s": "S1", "loc": "L6", "claim": "该风格后来成为现代设计、现代主义建筑与建筑教育中最具影响力的潮流之一，并对艺术、建筑、平面设计、室内设计、工业设计与字体排印产生深远影响。", "quote": "The Bauhaus style later became one of the most influential currents in modern design, modernist architecture, and architectural education.", "scope": "interpretive_claim"}, {"n": 20, "ku": "max-bill", "field": "主张", "s": "S7", "loc": "L13", "claim": "主张延续「英雄式」包豪斯传统，以工艺美术模式为基础，视艺术家的首要角色为产品开发中的赋形。", "quote": "Max Bill favored a teaching approach that followed the continuation of the \"heroic\" Bauhaus tradition, based on the Arts and Crafts model, in which the artist-designer saw their primary role in product development as form-giving.", "scope": "interpretive_claim"}, {"n": 21, "ku": "mart-stam", "field": "争议", "s": "S1", "loc": "L50", "claim": "与布罗伊尔各自独立发展悬臂概念，导致专利纠纷；布罗伊尔在德国起诉施塔姆并败诉。", "quote": "Breuer eventually lost a patent case in Germany against the Dutch architect and designer Mart Stam over the cantilever chair design.", "scope": "interpretive_claim"}, {"n": 22, "ku": "faguswerk", "field": "评价", "s": "S4", "loc": "L13", "claim": "该工厂现被视为欧洲现代主义的关键奠基性作品之一。", "quote": "The factory is now regarded as one of the crucial founding monuments of European modernism.", "scope": "interpretive_claim"}, {"n": 23, "ku": "light-prop", "field": "评价", "s": "S3", "loc": "L18", "claim": "来源称之为莫霍利-纳吉的一项标志性成就。", "quote": "An iconic achievement was Moholy-Nagy's construction of the Lichtrequisit einer elektrischen Bühne (Light Prop for an Electric Stage) (1928–1930), a device with moving parts designed to have light projected through it to create shifting light reflections and shadows on nearby surfaces.", "scope": "interpretive_claim"}, {"n": 24, "ku": "malerei-photographie-film", "field": "内涵", "s": "S3", "loc": "L17", "claim": "与《新视觉：从材料到建筑》一并提出「Neues Sehen」（新视觉）。", "quote": "In his books Malerei, Photographie, Film (1925) and The New Vision, from Material to Architecture (1932), he coined the term Neues Sehen (New Vision) for his belief that the camera could create a whole new way of seeing the outside world that the human eye could not.", "scope": "interpretive_claim"}, {"n": 25, "ku": "exhibition-1923", "field": "起因", "s": "S1", "loc": "L26", "claim": "新政治环境对学校附加的条件之一，是必须展示学校所进行的工作。", "quote": "One condition placed on the Bauhaus in this new political environment was the exhibition of work undertaken at the school.", "scope": "source_claim"}, {"n": 26, "ku": "peter-behrens", "field": "履历", "s": "S6", "loc": "L7", "claim": "1907 年与奥尔布里希、里默施密德、布鲁诺·保罗等人共同创建德意志制造联盟。", "quote": "The Werkbund was founded by Olbrich, Peter Behrens, Richard Riemerschmid, Bruno Paul and others in 1907 in Munich at the instigation of Hermann Muthesius, existed through 1934, then re-established after World War II in 1950.", "scope": "source_claim"}, {"n": 27, "ku": "bmc-closure-1957", "field": "时间", "s": "S8", "loc": "L5", "claim": "1957 年。", "quote": "The school closed in 1957 due to funding issues; Camp Rockmont for Boys now sits on the campus' site.", "scope": "basic_fact"}, {"n": 28, "ku": "move-to-dessau-1925", "field": "结果", "s": "S1", "loc": "L14", "claim": "德绍新设施于 1926 年末落成启用；陶艺工坊在迁校时被停办。", "quote": "For example, the pottery shop was discontinued when the school moved from Weimar to Dessau, even though it had been an important revenue source.", "scope": "source_claim"}, {"n": 29, "ku": "founding-1919", "field": "参与者", "s": "S1", "loc": "L4", "claim": "由建筑师瓦尔特·格罗皮乌斯创立。", "quote": "The Bauhaus was founded by architect Walter Gropius in Weimar.", "scope": "source_claim"}, {"n": 30, "ku": "gertrud-grunow", "field": "履历", "s": "S2", "loc": "L18", "claim": "1919 年应伊顿之邀在包豪斯开设「和声理论」课程。", "quote": "In 1919 he invited Gertrud Grunow, to teach a course on the \"theory of harmony\" at the Bauhaus.", "scope": "source_claim"}];
+const KEY = "kds-spotcheck-v1";
+const LS = (()=>{try{localStorage.setItem("__t","1");localStorage.removeItem("__t");return localStorage;}catch(e){return {getItem:()=>null,setItem:()=>{}};}})();
+let st = JSON.parse(LS.getItem(KEY) || "{}");
+const list = document.getElementById("list");
+
+ROWS.forEach((r, i) => {
+  const d = document.createElement("div");
+  d.className = "card"; d.id = "c" + r.n;
+  d.innerHTML = `
+    <div class="head">
+      <span class="idx">${r.n}</span>
+      <b>${r.ku}</b>
+      <span class="tag">字段 ${r.field}</span>
+      <span class="tag src">${r.s} ${r.loc}</span>
+      <span class="tag">${r.scope}</span>
+    </div>
+    <div class="pair">
+      <div class="box"><h4>卡片陈述（中文）</h4><div class="zh">${esc(r.claim)}</div></div>
+      <div class="box"><h4>来源行原文（${r.s} ${r.loc}）</h4><div class="en">${esc(r.quote)}</div></div>
+    </div>
+    <div class="act">
+      <button class="ok" data-n="${r.n}" data-v="ok">✓ 通过</button>
+      <button class="bad" data-n="${r.n}" data-v="bad">✗ 有问题</button>
+      <input class="reason" data-n="${r.n}" placeholder="写下问题：陈述超出原文 / 主体错位 / 译述失真 …">
+      <span class="hint">原文支持这句话吗？</span>
+    </div>`;
+  list.appendChild(d);
+});
+
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+function paint(){
+  let ok=0,bad=0;
+  ROWS.forEach(r=>{
+    const card=document.getElementById("c"+r.n);
+    const v=st[r.n]||{};
+    card.classList.toggle("done-ok",v.v==="ok");
+    card.classList.toggle("done-bad",v.v==="bad");
+    card.querySelector(".ok").classList.toggle("on",v.v==="ok");
+    card.querySelector(".bad").classList.toggle("on",v.v==="bad");
+    const rs=card.querySelector(".reason");
+    rs.classList.toggle("show",v.v==="bad");
+    if(v.reason&&rs.value!==v.reason) rs.value=v.reason;
+    if(v.v==="ok")ok++; if(v.v==="bad")bad++;
+  });
+  const done=ok+bad;
+  document.getElementById("pb").style.width=(done/ROWS.length*100)+"%";
+  document.getElementById("cnt").textContent=`${done} / ${ROWS.length}　（通过 ${ok}，有问题 ${bad}）`;
+  LS.setItem(KEY,JSON.stringify(st));
+}
+document.addEventListener("click",e=>{
+  const b=e.target.closest("button[data-v]");
+  if(!b)return;
+  const n=b.dataset.n, v=b.dataset.v;
+  st[n]=st[n]||{}; st[n].v=v;
+  if(v==="ok") delete st[n].reason;
+  paint();
+  if(v==="ok"){const nx=ROWS.find(r=>!st[r.n]); if(nx) document.getElementById("c"+nx.n).scrollIntoView({behavior:"smooth",block:"center"});}
+  else setTimeout(()=>document.querySelector(`.reason[data-n="${n}"]`).focus(),60);
+});
+document.addEventListener("input",e=>{
+  if(e.target.classList.contains("reason")){
+    const n=e.target.dataset.n; st[n]=st[n]||{}; st[n].reason=e.target.value;
+    LS.setItem(KEY,JSON.stringify(st));
+  }
+});
+let cur=0;
+document.addEventListener("keydown",e=>{
+  if(e.target.tagName==="INPUT")return;
+  if(e.key==="1"||e.key==="2"){
+    const r=ROWS[cur]; if(!r)return;
+    st[r.n]={v:e.key==="1"?"ok":"bad"};
+    paint(); cur=Math.min(cur+1,ROWS.length-1);
+    document.getElementById("c"+ROWS[cur].n).scrollIntoView({behavior:"smooth",block:"center"});
+  }
+});
+document.getElementById("export").addEventListener("click",()=>{
+  const ok=ROWS.filter(r=>(st[r.n]||{}).v==="ok");
+  const bad=ROWS.filter(r=>(st[r.n]||{}).v==="bad");
+  let md="# 抽检结果\n\n- 抽检总数：30\n- 确认支持："+ok.length+"\n- 需修订："+bad.length+"\n- 未判定："+(30-ok.length-bad.length)+"\n\n";
+  if(bad.length){md+="## 需修订条目\n\n| # | 知识元 | 字段 | 来源 | 问题说明 |\n|---|---|---|---|---|\n";
+    bad.forEach(r=>{md+=`| ${r.n} | ${r.ku} | ${r.field} | ${r.s} ${r.loc} | ${(st[r.n].reason||"").replace(/\|/g,"／")} |\n`;});}
+  const blob=new Blob([md],{type:"text/markdown;charset=utf-8"});
+  const a=document.createElement("a");
+  a.href=URL.createObjectURL(blob); a.download="spotcheck-result.md"; a.click();
+  document.getElementById("msg").textContent="已导出 spotcheck-result.md";
+});
+paint();
+</script></body></html>
