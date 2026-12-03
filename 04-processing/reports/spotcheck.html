@@ -42,13 +42,15 @@ button.primary:hover{background:#2a2620}
 </style></head><body>
 <header>
   <h1>KDS 语义抽检 · 30 条优先样本</h1>
-  <div class="sub">左为卡片上的中文陈述，右为来源文件对应行的英文原文。判断：原文是否支持这句中文。<b>键盘 1 = 通过，2 = 有问题</b>，自动跳到下一条。</div>
+  <div class="sub">左为卡片上的中文陈述，右为来源文件对应行的英文原文。判断：原文是否支持这句中文。<b>只标出错的</b>：点「✗ 有问题」，最后点底部「其余全部通过」。也可用键盘 1／2 逐条判。</div>
   <div class="bar"><i id="pb"></i></div>
 </header>
 <div class="wrap" id="list"></div>
 <footer>
   <span id="cnt">0 / 30</span>
   <span class="sp" id="msg"></span>
+  <button id="passrest">其余全部通过</button>
+  <button id="reset">清空</button>
   <button id="export" class="primary">导出结果</button>
 </footer>
 <script>
@@ -127,6 +129,15 @@ document.addEventListener("keydown",e=>{
     paint(); cur=Math.min(cur+1,ROWS.length-1);
     document.getElementById("c"+ROWS[cur].n).scrollIntoView({behavior:"smooth",block:"center"});
   }
+});
+document.getElementById("passrest").addEventListener("click",()=>{
+  let n=0;
+  ROWS.forEach(r=>{ if(!(st[r.n]||{}).v){ st[r.n]={v:"ok"}; n++; } });
+  paint();
+  document.getElementById("msg").textContent = n ? `已把 ${n} 条未判定的标为通过` : "没有未判定的条目";
+});
+document.getElementById("reset").addEventListener("click",()=>{
+  st={}; paint(); document.getElementById("msg").textContent="已清空";
 });
 document.getElementById("export").addEventListener("click",()=>{
   const ok=ROWS.filter(r=>(st[r.n]||{}).v==="ok");

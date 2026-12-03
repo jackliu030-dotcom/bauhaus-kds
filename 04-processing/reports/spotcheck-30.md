@@ -2,10 +2,11 @@
 
 抽样规则：① claim_scope 为 interpretive_claim 者优先；② 卡片关系度数高者优先；③ 涉及 pending 关系者优先。
 用法：逐条比对「来源行原文」与「卡片陈述」，确认是否被支持。不支持的请在末列记 N 并注明理由。
+定位列给出该陈述引用的全部行范围；若一行不足以覆盖整句，会显示为 `L9–L10` 这样的区间。
 
 | # | 知识元 | 字段 | 来源 | 定位 | 卡片陈述 | 来源行原文 | scope | 复核 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | johannes-itten | 教学主张 | S2 | L9 | 采纳施奈德的原则：不个别纠正学生的创作，以免扼杀创造冲动；只挑选若干共同错误对全班统一纠正。 | Itten adopted principles espoused by Schneider, including the practice of not correcting his students' creative work on an individual basis, for fear that this would crush the creative impulse. | interpretive_claim |  |
+| 1 | johannes-itten | 教学主张 | S2 | L9–L10 | 采纳施奈德的原则：不个别纠正学生的创作，以免扼杀创造冲动；只挑选若干共同错误对全班统一纠正。 | Itten adopted principles espoused by Schneider, including the practice of not correcting his students' creative work on an individual basis, for fear that this would crush the creative impulse. | interpretive_claim |  |
 | 2 | laszlo-moholy-nagy | 主张 | S3 | L13 | 此举实际终结了学校的表现主义倾向，使其回归「设计与工业结合」的原初目标。 | This effectively marked the end of the school's expressionistic leanings and moved it closer towards its original aims as a school of design and industrial integration. | interpretive_claim |  |
 | 3 | josef-albers | 教学主张 | S5 | L22 | 「先实践后理论」，重经验而非事实知识，其教学要旨是「打开眼睛」。 | Albers "put practice before theory and prioritised experience; 'what counts,' he claimed 'is not so-called knowledge of so-called facts, but vision – seeing.' His focus was process." | interpretive_claim |  |
 | 4 | bauhaus | 内涵 | S1 | L5 | 其立校理念是创造「总体艺术作品」，使一切艺术最终汇合。 | It was grounded in the idea of creating a Gesamtkunstwerk ("comprehensive artwork") in which all the arts would eventually be brought together. | interpretive_claim |  |

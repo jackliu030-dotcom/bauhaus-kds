@@ -1529,7 +1529,7 @@ evd-yale-university-002:
   note: S5 第 19 行逐字支持该陈述。
 evd-weimar-001:
   claim_ids:
-  - claim-ba136825c27cd1fa
+  - claim-c5dafa7e5dab51ed
   stance: supports
   support_review: confirmed
   reviewed: true

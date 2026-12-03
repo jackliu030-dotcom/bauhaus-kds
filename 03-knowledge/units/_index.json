@@ -696,7 +696,7 @@
    "evidence_status": "source_backed",
    "confidence": "medium",
    "evidence_rows": 3,
-   "relations": 3,
+   "relations": 2,
    "relation_targets": [
     "faguswerk",
     "walter-gropius"
@@ -719,7 +719,7 @@
    "evidence_status": "source_backed",
    "confidence": "medium",
    "evidence_rows": 2,
-   "relations": 3,
+   "relations": 2,
    "relation_targets": [
     "black-mountain-college",
     "josef-albers"
@@ -1040,7 +1040,7 @@
    "evidence_status": "source_backed",
    "confidence": "medium",
    "evidence_rows": 21,
-   "relations": 12,
+   "relations": 10,
    "relation_targets": [
     "anni-albers",
     "bauhaus",
@@ -1122,7 +1122,7 @@
    "evidence_status": "source_backed",
    "confidence": "medium",
    "evidence_rows": 8,
-   "relations": 6,
+   "relations": 5,
    "relation_targets": [
     "bauhaus",
     "closure-1933",
@@ -1169,7 +1169,7 @@
    "evidence_status": "source_backed",
    "confidence": "medium",
    "evidence_rows": 3,
-   "relations": 4,
+   "relations": 3,
    "relation_targets": [
     "harvard-gsd",
     "walter-gropius",
@@ -1260,7 +1260,7 @@
    "evidence_status": "source_backed",
    "confidence": "medium",
    "evidence_rows": 4,
-   "relations": 5,
+   "relations": 4,
    "relation_targets": [
     "bauhaus",
     "johannes-itten",
@@ -1328,7 +1328,7 @@
    "evidence_status": "source_backed",
    "confidence": "medium",
    "evidence_rows": 18,
-   "relations": 16,
+   "relations": 13,
    "relation_targets": [
     "adolf-meyer",
     "bauhaus",
