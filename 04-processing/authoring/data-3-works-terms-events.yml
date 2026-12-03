@@ -1,0 +1,488 @@
+# 语义著录 · 作品、出版物、术语、观念、工序、事件、文化
+entities:
+- slug: haus-am-horn
+  t: building/house
+  zh: 号角屋
+  en: Haus am Horn
+  role: subject
+  loc: 魏玛
+  dz: 1923 年包豪斯展览的实验住宅，是学校为满足「须展示工作」的政治条件而交出的成果。
+  de: The experimental house of the 1923 Bauhaus exhibition.
+  c:
+  - [性质, 包豪斯 1923 年展览中的实验住宅。", S1, 27]
+  - [语境, 该校在新政治环境中被附加的条件之一，是必须展示学校所进行的工作；这一条件在 1923 年通过此展览得以满足。", S1, [26, 27]]
+  r:
+  - [located_in, weimar, S1, 27, "建于魏玛。"]
+
+- slug: bauhaus-dessau-building
+  t: building/school-building
+  zh: 德绍包豪斯校舍
+  en: Bauhaus Dessau building
+  role: subject
+  loc: 德绍
+  dz: 1926 年落成的包豪斯德绍校舍，格罗皮乌斯设计，被视为该校建筑产出的定论之作。
+  de: Gropius's 1926 school building in Dessau.
+  c:
+  - [建造时间, 1925–1926 年，受德绍市委托设计。", S4, 18]
+  - [评价, 1926 年德绍的这座包豪斯建筑被视为该校建筑产出的定论之作，亦归功于格罗皮乌斯。", S1, 46]
+  - [语境, 德绍新设施于 1926 年末落成启用。", S1, 28]
+  r:
+  - [designed_by, walter-gropius, S4, 18, "受德绍市委托。"]
+  - [located_in, dessau, S4, 18, "德绍。"]
+
+- slug: faguswerk
+  t: building/factory
+  zh: 法古斯工厂
+  en: Faguswerk
+  role: subject
+  loc: 阿尔费尔德
+  dz: 格罗皮乌斯与迈耶 1911 年前后设计的鞋楦工厂，其玻璃幕墙被视为欧洲现代主义的奠基性作品。
+  de: The shoe-last factory whose glass curtain walls became a founding monument of European modernism.
+  c:
+  - [性质, 位于德国阿尔费尔德-莱讷的鞋楦工厂，由格罗皮乌斯与迈耶共同署名。", S4, 11]
+  - [结构特征, 二人仅设计立面，其玻璃幕墙同时体现「形式反映功能」的现代主义原则与对工人健康条件的关切。", S4, 12]
+  - [评价, 该工厂现被视为欧洲现代主义的关键奠基性作品之一。", S4, 13]
+  r:
+  - [designed_by, walter-gropius, S4, 11, "共同署名。"]
+  - [designed_by, adolf-meyer, S4, 11, "共同署名。"]
+
+- slug: adgb-trade-union-school
+  t: building/school-building
+  zh: ADGB 工会学校
+  en: Bundesschule des ADGB
+  role: subject
+  loc: 贝尔瑙
+  dz: 迈耶任内为包豪斯带来的两项最重要建筑委托之一，位于柏林近郊贝尔瑙，至今尚存。
+  de: The ADGB Trade Union School at Bernau, one of Meyer's two major commissions.
+  c:
+  - [性质, 位于柏林附近贝尔瑙的德国工会联合会学校，为迈耶任内两项最重要的委托之一，至今尚存。", S1, 29]
+  r:
+  - [located_in, bernau, S1, 29, "贝尔瑙。"]
+  - [designed_by, hannes-meyer, S1, 29, "任内委托。"]
+
+- slug: wassily-chair
+  t: work/furniture
+  zh: 瓦西里椅
+  en: Wassily chair
+  role: subject
+  dz: 布罗伊尔设计的钢管椅，与悬臂椅并列为包豪斯在现代家具设计领域最具代表性的产出。
+  de: Breuer's tubular-steel chair.
+  c:
+  - [性质, 由马塞尔·布罗伊尔设计，与悬臂椅同为包豪斯现代家具设计贡献的代表例证。", S1, [48, 49]]
+  r:
+  - [created_by, marcel-breuer, S1, 49, "布罗伊尔设计。"]
+  - [exemplifies, bauhaus-style, S1, 48, "包豪斯家具设计的代表。"]
+
+- slug: light-prop
+  t: work/lighting
+  zh: 光-空间调制器
+  en: Lichtrequisit einer elektrischen Bühne
+  role: subject
+  dz: 莫霍利-纳吉 1928–1930 年制作的带运动部件的灯光装置，被视为其标志性成就。
+  de: Moholy-Nagy's Light Prop for an Electric Stage, 1928–1930.
+  c:
+  - [性质, 1928–1930 年制作，带运动部件，设计为使光穿过并投出变幻的光反射与阴影。", S3, 18]
+  - [评价, 来源称之为莫霍利-纳吉的一项标志性成就。", S3, 18]
+  r:
+  - [created_by, laszlo-moholy-nagy, S3, 18, "1928–1930 年制作。"]
+
+- slug: homage-to-the-square
+  t: work/painting
+  zh: 向方形致敬
+  en: Homage to the Square
+  role: subject
+  dz: 阿尔伯斯 1949 年起的系列绘画，以嵌套方形的色彩互动为唯一主题。
+  de: Albers's series of nested squares begun in 1949.
+  c:
+  - [性质, 1949 年起的系列，探索嵌套方形的色彩互动。", S5, [9, 20]]
+  - [形制, 每幅由三或四个纯色方形彼此嵌套构成，共四种排布，画面边长自 406×406 毫米至 1.22×1.22 米。", S5, 21]
+  r:
+  - [created_by, josef-albers, S5, 20, "1949 年起创作。"]
+
+- slug: bauhausbucher
+  t: publication/series
+  zh: 包豪斯丛书
+  en: Bauhausbücher
+  role: subject
+  dz: 包豪斯出版的丛书系列，与同名杂志共同构成其公共表达渠道。
+  de: The Bauhaus book series.
+  c:
+  - [性质, 包豪斯发行的一套丛书，与同名杂志并行。", S1, 41]
+  r:
+  - [published_by, bauhaus, S1, 41, "由包豪斯出版。"]
+
+- slug: bauhaus-magazine
+  t: publication/periodical
+  zh: 《包豪斯》杂志
+  en: Bauhaus (magazine)
+  role: subject
+  dz: 包豪斯发行的同名杂志。
+  de: The Bauhaus magazine.
+  c:
+  - [性质, 包豪斯发行的杂志。", S1, 41]
+  r:
+  - [published_by, bauhaus, S1, 41, "由包豪斯发行。"]
+
+- slug: malerei-photographie-film
+  t: publication/book
+  zh: 《绘画、摄影、电影》
+  en: Malerei, Photographie, Film
+  role: subject
+  dz: 莫霍利-纳吉 1925 年出版的著作，与《新视觉》同为「新视觉」概念的提出处。
+  de: Moholy-Nagy's 1925 book, one of the two texts coining Neues Sehen.
+  c:
+  - [刊行, 1925 年由慕尼黑 Albert Langen 出版，115 页；1927 年出第二版，140 页。", S3, 22]
+  - [内涵, 与《新视觉：从材料到建筑》一并提出「Neues Sehen」（新视觉）。", S3, 17]
+  r:
+  - [authored_by, laszlo-moholy-nagy, S3, 22, "1925 年出版。"]
+  - [defines, neues-sehen, S3, 17, "与《新视觉》共同提出该术语。"]
+
+- slug: the-new-vision
+  t: publication/book
+  zh: 《新视觉：从材料到建筑》
+  en: The New Vision, from Material to Architecture
+  role: subject
+  dz: 莫霍利-纳吉 1932 年著作，「新视觉」概念的提出处之一。
+  de: Moholy-Nagy's 1932 book.
+  c:
+  - [刊行, 1932 年出版，与 1925 年的《绘画、摄影、电影》同为「新视觉」的提出处。", S3, 17]
+  r:
+  - [authored_by, laszlo-moholy-nagy, S3, 17, "1932 年出版。"]
+  - [defines, neues-sehen, S3, 17, "提出新视觉。"]
+
+- slug: the-art-of-color
+  t: publication/book
+  zh: 《色彩艺术》
+  en: The Art of Color
+  role: subject
+  dz: 伊顿的色彩理论著作，将霍尔茨尔色轮推演为十二色「色球」。
+  de: Itten's book on colour, extending Hölzel's colour wheel to a twelve-colour sphere.
+  c:
+  - [内涵, 该书把伊顿的主张描述为对霍尔茨尔色轮的进一步推演；其「色球」扩至十二色。", S2, [21, 22]]
+  r:
+  - [authored_by, johannes-itten, S2, 21, "伊顿著。"]
+
+- slug: the-new-architecture-and-the-bauhaus
+  t: publication/book
+  zh: 《新建筑与包豪斯》
+  en: The New Architecture and the Bauhaus
+  role: subject
+  dz: 格罗皮乌斯 1935 年的著作，是其流亡英国期间对包豪斯理念的系统陈述。
+  de: Gropius's 1935 statement of the Bauhaus idea.
+  c:
+  - [刊行, 1935 年出版。", S4, 25]
+  r:
+  - [authored_by, walter-gropius, S4, 25, "1935 年。"]
+
+- slug: vorkurs
+  t: term/pedagogical-term
+  zh: 预备课程
+  en: Vorkurs
+  role: subject
+  dz: 包豪斯入学第一年的基础课程，1919–1922 年由伊顿主持，1923 年后由莫霍利-纳吉改写。
+  de: The Bauhaus preliminary course.
+  c:
+  - [定义, 包豪斯「预备课程」，是进入包豪斯理念的入门课程，1919–1922 年间由伊顿主持。", S1, 18]
+  - [内涵, 其结构体现把理论与应用整合起来的务实取向：第一年学习设计的基本要素与原理、色彩理论，并实验多种材料与工艺。", S1, [36, 37]]
+  - [沿革, 1923 年伊顿去职后，由莫霍利-纳吉改写，倾向格罗皮乌斯所主张的新即物主义。", S1, 23]
+  - [传播, 乌尔姆设计学院第一年仍设基础设计课程，用以弥补中小学在创造性项目活动上的不足。", S7, 18]
+  r:
+  - [source_of, werklehre, S5, 14, "阿尔伯斯在预备课程中承担技艺教学。"]
+  - [source_of, materials-and-form-course, S8, 10, "经阿尔伯斯移植至黑山学院。"]
+
+- slug: werklehre
+  t: term/pedagogical-term
+  zh: 技艺教学
+  en: Werklehre
+  role: subject
+  dz: 包豪斯设计系预备课程中的手工艺原理教学，1923 年起由阿尔伯斯主持。
+  de: The handicraft component of the Bauhaus preliminary course.
+  c:
+  - [定义, 设计系预备课程中的「Werklehre」，用于向新入学者介绍手工艺原理。", S5, 14]
+  - [沿革, 1923 年格罗皮乌斯指定由阿尔伯斯承担该教学，因其出身工匠背景并具备相应训练。", S5, 14]
+  r:
+  - [derived_from, vorkurs, S5, 14, "为预备课程的教学分支。"]
+
+- slug: neues-sehen
+  t: term/aesthetic-term
+  zh: 新视觉
+  en: Neues Sehen
+  role: subject
+  dz: 莫霍利-纳吉提出的术语，主张相机能造出人眼所不能的观看方式。
+  de: Moholy-Nagy's term for a camera-generated way of seeing.
+  c:
+  - [定义, 莫霍利-纳吉在 1925 年与 1932 年两书中提出的术语，指相机能造出人眼所不能的、观看外部世界的全新方式。", S3, 17]
+  r:
+  - [defined_in, malerei-photographie-film, S3, 17, "1925 年书。"]
+  - [expressed_by, light-prop, S3, 18, "同一视觉纲领的装置化实践。"]
+
+- slug: basic-design
+  t: term/pedagogical-term
+  zh: 基础设计
+  en: Basic Design
+  role: subject
+  dz: 受包豪斯影响的英国艺术基础课程，1960 年代初普及全国艺术学校。
+  de: The Bauhaus-derived British art foundation course.
+  c:
+  - [定义, 受包豪斯影响的英国艺术基础课程，先在坎伯韦尔艺术学院与中央艺术与设计学校引入，再扩散至全国艺术学校，1960 年代初普及。", S1, 39]
+  - [内涵, 其第一年基础课程模仿预备课程，聚焦设计要素与原理及色彩理论的应用。", S1, 38]
+  r:
+  - [derived_from, vorkurs, S1, 38, "第一年课程模仿预备课程。"]
+
+- slug: gesamtkunstwerk
+  t: concept/aesthetic-doctrine
+  zh: 总体艺术作品
+  en: Gesamtkunstwerk
+  role: subject
+  dz: 包豪斯的立校理念：一切艺术最终汇合为一个整体作品。
+  de: The Bauhaus idea that all the arts would finally be brought together.
+  c:
+  - [内涵主张, 包豪斯立基于创造「总体艺术作品」的观念，即一切艺术最终汇合为一。", S1, 5]
+  r:
+  - [institutionalized_by, bauhaus, S1, 5, "作为立校理念。"]
+
+- slug: neue-sachlichkeit
+  t: concept/style-designation
+  zh: 新即物主义
+  en: Neue Sachlichkeit
+  role: subject
+  dz: 格罗皮乌斯所倾向的务实取向，莫霍利-纳吉据此改写预备课程。
+  de: The New Objectivity toward which Moholy-Nagy rewrote the Vorkurs.
+  c:
+  - [内涵主张, 莫霍利-纳吉改写预备课程时倾向格罗皮乌斯所主张的新即物主义。", S1, 23]
+  - [语境, 该取向在 1923 年前后取代表现主义，成为学校的教学基调。", S1, [23, 25]]
+  r:
+  - [influenced, vorkurs, S1, 23, "成为 1923 年后预备课程的取向。"]
+
+- slug: international-style
+  t: concept/style-designation
+  zh: 国际风格
+  en: International Style
+  role: subject
+  dz: 包豪斯核心人物赴美后所代表的现代建筑取向。
+  de: The label under which Bauhaus figures became the avant-garde in the US.
+  c:
+  - [内涵主张, 包豪斯前核心人物在美国获得成功，并成为国际风格的前卫代表。", S1, 11]
+  r:
+  - [expressed_by, bauhaus-dessau-building, S1, 11, "作为其建筑代表。"]
+
+- slug: mazdaznan
+  t: concept/worldview
+  zh: 马兹达兹南
+  en: Mazdaznan
+  role: subject
+  dz: 源自美国的新琐罗亚斯德教派，伊顿的素食与冥想实践即出于此，并成为其与格罗皮乌斯冲突的引线。
+  de: The neo-Zoroastrian creed Itten followed.
+  c:
+  - [内涵主张, 源自美国的新琐罗亚斯德教派，伊顿为其信徒，严格素食并修习冥想，以此开发内在理解与直觉，视之为艺术灵感的首要来源。", S2, [24, 25]]
+  - [语境, 伊顿的神秘主义及学生群体对其的尊崇（部分学生改宗，如穆赫）与希望转向批量生产的格罗皮乌斯产生冲突，导致伊顿辞职。", S2, 26]
+  r:
+  - [influenced, johannes-itten, S2, 24, "伊顿为其信徒。"]
+
+- slug: ulm-model
+  t: concept/pedagogical-doctrine
+  zh: 乌尔姆模式
+  en: Ulm Model
+  role: subject
+  dz: 乌尔姆设计学院闭校后仍持续影响国际设计教育的模式。
+  de: The model that outlived the HfG Ulm.
+  c:
+  - [内涵主张, 乌尔姆设计学院 1968 年关闭，但「乌尔姆模式」持续影响国际设计教育。", S1, 55]
+  r:
+  - [institutionalized_by, hfg-ulm, S1, 55, "以该学院为制度载体。"]
+
+- slug: workshop-double-mastery
+  t: procedure/workshop-procedure
+  zh: 工坊双师制
+  en: form master and crafts master
+  role: subject
+  dz: 包豪斯工坊由「形式师傅」与「技艺师傅」配对主持的分工制度。
+  de: The pairing of a form master with a crafts master in each Bauhaus workshop.
+  c:
+  - [步骤, 每一工坊设两名主持者：形式师傅负责形式问题，技艺师傅负责工艺实施；例如玻璃工坊由克利任形式师傅、阿尔伯斯任技艺师傅，二人合作数年。", S5, 16]
+  - [制度化程度, 该配对并非临时安排，而是随阿尔伯斯 1922 年以技艺身份进入教职、克利同年在职而稳定下来。", S5, [13, 16]]
+  r:
+  - [applied_at, bauhaus, S5, 16, "玻璃工坊为例。"]
+  - [source_of, materials-and-form-course, S8, 10, "其材料与形式的分工逻辑被阿尔伯斯带至黑山。"]
+
+- slug: color-contrast-exercise
+  t: procedure/teaching-procedure
+  zh: 七种色彩对比练习
+  en: seven colour contrasts
+  role: subject
+  dz: 伊顿在预备课程中设计的色彩训练工序，以七类对比逐项练习。
+  de: Itten's seven-contrast colour exercise.
+  c:
+  - [步骤, 依次练习七类对比：色相、明度、冷暖、补色（中和）、同时对比（源自谢弗勒尔）、饱和度（与灰混合）、面积（源自歌德）。", S2, 17]
+  - [制度化程度, 该工序配有专门设计的练习，属预备课程的固定内容。", S2, 16]
+  r:
+  - [applied_at, bauhaus, S2, 16, "预备课程内容。"]
+
+- slug: materials-and-form-course
+  t: procedure/teaching-procedure
+  zh: 材料与形式课程
+  en: materials and form course
+  role: subject
+  dz: 阿尔伯斯在黑山学院开设的基础课程，与柏拉图课程并列为仅有的两项必修。
+  de: Albers's materials-and-form course at Black Mountain College.
+  c:
+  - [步骤, 以材料与形式为内容，由阿尔伯斯亲授；在阿尔伯斯主持教学期间，该校仅有两项必修要求，此课为其中之一。", S8, 10]
+  - [语境, 其教学要旨为「先实践后理论」，目标是「打开眼睛」。", S5, [22, 23]]
+  r:
+  - [applied_at, black-mountain-college, S8, 10, "唯一两项必修之一。"]
+  - [derived_from, vorkurs, S8, 10, "包豪斯基础课程的美中转写。"]
+
+- slug: founding-1919
+  t: event/founding
+  zh: 包豪斯创立（1919）
+  en: Founding of the Bauhaus
+  role: subject
+  loc: 魏玛
+  dz: 1919 年格罗皮乌斯在魏玛把美术学院与工艺美术学校合并，另设建筑系，成立包豪斯。
+  de: The 1919 founding of the Bauhaus in Weimar.
+  c:
+  - [时间, 1919 年。", S1, 4]
+  - [地点, 魏玛。", S1, 4]
+  - [参与者, 由建筑师瓦尔特·格罗皮乌斯创立。", S1, 4]
+  - [结果, 该校成为结合手工艺与纯艺术、并试图统一艺术视野与批量生产的机构。", S1, [2, 3]]
+  r:
+  - [occurred_at, weimar, S1, 4, "魏玛。"]
+  - [has_participant, walter-gropius, S1, 4, "创立者。"]
+  - [preceded_event, exhibition-1923, S1, 27, "四年后的首次公开检验。"]
+
+- slug: exhibition-1923
+  t: event/exhibition
+  zh: 包豪斯展览（1923）
+  en: Bauhaus exhibition of 1923
+  role: subject
+  loc: 魏玛
+  dz: 包豪斯首次对外展示教学成果的展览，以号角屋为核心，回应了「须展示学校工作」的政治条件。
+  de: The 1923 exhibition that answered the demand to show the school's work.
+  c:
+  - [时间, 1923 年。", S1, 27]
+  - [起因, 新政治环境对学校附加的条件之一，是必须展示学校所进行的工作。", S1, 26]
+  - [结果, 该条件通过实验住宅「号角屋」的展览得以满足。", S1, 27]
+  r:
+  - [occurred_at, weimar, S1, 27, "魏玛。"]
+  - [has_participant, mart-stam, S1, 51, "参与展览设计。"]
+  - [followed_event, founding-1919, S1, 27, "1919 年创校之后。"]
+
+- slug: move-to-dessau-1925
+  t: event/relocation
+  zh: 迁校德绍（1925）
+  en: Move to Dessau
+  role: subject
+  loc: 德绍
+  dz: 因魏玛的政治与财政困难，包豪斯 1925 年迁往德绍，1926 年末新校舍落成。
+  de: The 1925 relocation to Dessau.
+  c:
+  - [时间, 1925 年。", S1, 28]
+  - [起因, 魏玛的政治与财政困难。", S4, 17]
+  - [结果, 德绍新设施于 1926 年末落成启用；陶艺工坊在迁校时被停办。", S1, [28, 14]]
+  r:
+  - [occurred_at, dessau, S1, 28, "德绍。"]
+  - [has_participant, walter-gropius, S4, 17, "主持迁校。"]
+  - [followed_event, exhibition-1923, S1, 28, "1923 年展览之后。"]
+
+- slug: meyer-dismissal-1930
+  t: event/dismissal
+  zh: 迈耶去职（1930）
+  en: Dismissal of Hannes Meyer
+  role: subject
+  loc: 德绍
+  dz: 1930 年夏，德绍市长黑塞因经费丑闻解职迈耶，并任命密斯接任。
+  de: Meyer's dismissal by the Dessau mayor in 1930.
+  c:
+  - [时间, 1930 年夏。", S1, 30]
+  - [起因, 有关学校经费被用于共产主义事业的丑闻。", S1, 15]
+  - [结果, 市长弗里茨·黑塞任命密斯·凡德罗接任；密斯随即将学校改为私立，并排除迈耶的支持者。", S1, [15, 16]]
+  r:
+  - [occurred_at, dessau, S1, 30, "德绍。"]
+  - [has_participant, hannes-meyer, S1, 30, "被解职者。"]
+  - [followed_event, move-to-dessau-1925, S1, 30, "迁校五年后。"]
+
+- slug: closure-1933
+  t: event/closure
+  zh: 柏林闭校（1933）
+  en: Closure of the Berlin Bauhaus
+  role: subject
+  loc: 柏林
+  dz: 1933 年盖世太保关闭柏林校舍，教职员随后商定自愿关闭学校。
+  de: The 1933 closure of the Bauhaus in Berlin.
+  c:
+  - [时间, 1933 年。", S1, 33]
+  - [参与者, 盖世太保关闭校舍；密斯抗议后获准复校，但在许可信到达不久，密斯与其余教职员商定自愿关闭。", S1, [33, 34]]
+  - [结果, 学校终止；1933 年 4 月柏林包豪斯在压力下关闭。", S1, [10, 35]]
+  r:
+  - [occurred_at, berlin, S1, 33, "柏林。"]
+  - [has_participant, ludwig-mies-van-der-rohe, S1, 34, "主持自愿关闭。"]
+  - [followed_event, meyer-dismissal-1930, S1, 33, "三年后。"]
+
+- slug: hfg-closure-1968
+  t: event/closure
+  zh: 乌尔姆闭校（1968）
+  en: Closure of the HfG Ulm
+  role: subject
+  loc: 乌尔姆
+  dz: 1968 年州议会撤销全部资助，乌尔姆设计学院在抗议中关闭。
+  de: The 1968 closure of the HfG Ulm.
+  c:
+  - [时间, 1968 年 11 月。", S7, 21]
+  - [起因, 议会要求其并入乌尔姆工程学校的动议失败后，联邦补贴被取消，财政难以为继。", S7, 20]
+  - [结果, 州议会表决撤销全部资助，学校在抗议中关闭。", S7, 21]
+  r:
+  - [occurred_at, ulm, S7, 21, "乌尔姆。"]
+  - [dissolved, hfg-ulm, S7, 21, "闭校。"]
+
+- slug: bmc-closure-1957
+  t: event/closure
+  zh: 黑山闭校（1957）
+  en: Closure of Black Mountain College
+  role: subject
+  dz: 1957 年黑山学院因经费与学生流失关闭，1962 年清账完毕。
+  de: The 1957 closure of Black Mountain College.
+  c:
+  - [时间, 1957 年。", S8, 5]
+  - [起因, 经费问题；法院因债务下令停课，学生人数大减使学校无法维持。", S8, [5, 12]]
+  - [结果, 学校关闭；1962 年账目结清，债务偿清。", S8, [5, 13]]
+  r:
+  - [dissolved, black-mountain-college, S8, 5, "闭校。"]
+
+- slug: bauhaus-style
+  t: culture/style-culture
+  zh: 包豪斯风格
+  en: Bauhaus style
+  role: subject
+  dz: 以简洁几何形、去装饰与功能—形式协调为标志的设计取向，后成为现代设计最具影响力的潮流之一。
+  de: The design idiom of simple geometry, no ornament, and function-form harmony.
+  c:
+  - [核心主张, 以缺乏装饰、以及物或建筑的功能与其设计之间的协调为标志。", S1, 6]
+  - [影响, 该风格后来成为现代设计、现代主义建筑与建筑教育中最具影响力的潮流之一，并对艺术、建筑、平面设计、室内设计、工业设计与字体排印产生深远影响。", S1, [6, 7]]
+  r:
+  - [exemplified_by, bauhaus-dessau-building, S1, 6, "建筑代表。"]
+
+- slug: german-expressionism
+  t: culture/movement
+  zh: 德国表现主义
+  en: German Expressionism
+  role: subject
+  dz: 伊顿所倚重的艺术取向，在包豪斯早期占据主导，随伊顿去职而退潮。
+  de: The tendency Itten favoured in the school's early years.
+  c:
+  - [核心主张, 伊顿所偏好的德国表现主义，在「纯艺术」与「应用艺术」的持续争论中，某种程度上代表纯艺术一方。", S1, 21]
+  - [沿革, 其影响以康定斯基加入教职为顶点，以伊顿 1923 年末辞职为终点。", S1, 22]
+  r:
+  - [influenced, johannes-itten, S1, 21, "伊顿的教学取向。"]
+  - [opposed_to, neue-sachlichkeit, S1, 23, "1923 年后被后者取代。"]
+
+- slug: constructivism
+  t: culture/movement
+  zh: 构成主义
+  en: Constructivism
+  role: subject
+  dz: 莫霍利-纳吉所受的主要影响来源，主张技术与工业进入艺术。
+  de: The movement that shaped Moholy-Nagy.
+  c:
+  - [核心主张, 莫霍利-纳吉深受构成主义影响，并强烈主张把技术与工业整合进艺术。", S3, 3]
+  r:
+  - [influenced, laszlo-moholy-nagy, S3, 3, "主要影响来源。"]

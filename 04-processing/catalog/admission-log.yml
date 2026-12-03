@@ -1,0 +1,26 @@
+# 分类账：逐对象记录 admit / pending / reject
+# admit 者已建卡；pending 不建卡待决；reject 记入 pools/mention.yml
+version: 1
+batch: 2026-12-03
+scope: 02-sources/wiki-bauhaus-corpus 全 8 个来源
+counts:
+  admit: 83
+  pending: 1
+  reject: 2
+records:
+- object: 奥托·巴特宁（Otto Bartning）
+  verdict: reject
+  role: mention_only
+  reason: 仅在格罗皮乌斯所吸引的教员名单中被列举，来源未对其作任何超出姓名的陈述（断言问不过）。
+- object: 赫伯特·里德（Herbert Read）
+  verdict: reject
+  role: mention_only
+  reason: 仅作为汉普斯特德艺术家社群的关联者被提及，无独立陈述，且非任何正式关系的不可替代端点。
+- object: 露西娅·莫霍利（Lucia Moholy）
+  verdict: pending
+  role: actor
+  reason: 有「与莫霍利-纳吉共同实验物影照片」的实质陈述，但来源对其独立身份与活动范围未作界定（区分问未过）；暂不建卡，待补足后重判。
+- object: 其余 83 个对象
+  verdict: admit
+  role: subject / actor / context
+  reason: 均通过准入四问；逐卡记录见 03-knowledge/units/ 与 03-knowledge/evidence/。

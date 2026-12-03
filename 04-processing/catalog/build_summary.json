@@ -1,0 +1,1187 @@
+{
+ "entities": 83,
+ "claims": 226,
+ "evidence": 291,
+ "relations": 125,
+ "supported": 117,
+ "pending": 8,
+ "cards": [
+  {
+   "ku_id": "units/persons/walter-gropius",
+   "type": "person",
+   "sub_type": "architect",
+   "title": "瓦尔特·格罗皮乌斯（Walter Gropius）",
+   "claims": 13,
+   "evidence": 18,
+   "relations": 13,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S4"
+   ]
+  },
+  {
+   "ku_id": "units/persons/johannes-itten",
+   "type": "person",
+   "sub_type": "painter",
+   "title": "约翰内斯·伊顿（Johannes Itten）",
+   "claims": 12,
+   "evidence": 17,
+   "relations": 15,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S2"
+   ]
+  },
+  {
+   "ku_id": "units/persons/laszlo-moholy-nagy",
+   "type": "person",
+   "sub_type": "painter",
+   "title": "拉斯洛·莫霍利-纳吉（László Moholy-Nagy）",
+   "claims": 12,
+   "evidence": 14,
+   "relations": 11,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S3"
+   ]
+  },
+  {
+   "ku_id": "units/persons/josef-albers",
+   "type": "person",
+   "sub_type": "painter",
+   "title": "约瑟夫·阿尔伯斯（Josef Albers）",
+   "claims": 10,
+   "evidence": 21,
+   "relations": 10,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S5"
+   ]
+  },
+  {
+   "ku_id": "units/persons/paul-klee",
+   "type": "person",
+   "sub_type": "painter",
+   "title": "保罗·克利（Paul Klee）",
+   "claims": 4,
+   "evidence": 4,
+   "relations": 4,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S1",
+    "S2",
+    "S5",
+    "S3"
+   ]
+  },
+  {
+   "ku_id": "units/persons/wassily-kandinsky",
+   "type": "person",
+   "sub_type": "painter",
+   "title": "瓦西里·康定斯基（Wassily Kandinsky）",
+   "claims": 3,
+   "evidence": 3,
+   "relations": 1,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "ku_id": "units/persons/lyonel-feininger",
+   "type": "person",
+   "sub_type": "painter",
+   "title": "莱昂内尔·法宁格（Lyonel Feininger）",
+   "claims": 1,
+   "evidence": 1,
+   "relations": 1,
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "sources": [
+    "S2"
+   ]
+  },
+  {
+   "ku_id": "units/persons/gerhard-marcks",
+   "type": "person",
+   "sub_type": "sculptor",
+   "title": "格哈德·马尔克斯（Gerhard Marcks）",
+   "claims": 1,
+   "evidence": 1,
+   "relations": 1,
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "sources": [
+    "S2"
+   ]
+  },
+  {
+   "ku_id": "units/persons/gunta-stolzl",
+   "type": "person",
+   "sub_type": "craftsperson",
+   "title": "贡塔·施特尔茨尔（Gunta Stölzl）",
+   "claims": 2,
+   "evidence": 2,
+   "relations": 2,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "ku_id": "units/persons/hannes-meyer",
+   "type": "person",
+   "sub_type": "architect",
+   "title": "汉内斯·迈耶（Hannes Meyer）",
+   "claims": 3,
+   "evidence": 3,
+   "relations": 5,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "ku_id": "units/persons/ludwig-mies-van-der-rohe",
+   "type": "person",
+   "sub_type": "architect",
+   "title": "路德维希·密斯·凡德罗（Ludwig Mies van der Rohe）",
+   "claims": 6,
+   "evidence": 8,
+   "relations": 5,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S1",
+    "S4",
+    "S6"
+   ]
+  },
+  {
+   "ku_id": "units/persons/marcel-breuer",
+   "type": "person",
+   "sub_type": "designer",
+   "title": "马塞尔·布罗伊尔（Marcel Breuer）",
+   "claims": 2,
+   "evidence": 3,
+   "relations": 3,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "ku_id": "units/persons/max-bill",
+   "type": "person",
+   "sub_type": "architect",
+   "title": "马克斯·比尔（Max Bill）",
+   "claims": 4,
+   "evidence": 4,
+   "relations": 2,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S7"
+   ]
+  },
+  {
+   "ku_id": "units/persons/tomas-maldonado",
+   "type": "person",
+   "sub_type": "theorist",
+   "title": "托马斯·马尔多纳多（Tomás Maldonado）",
+   "claims": 3,
+   "evidence": 3,
+   "relations": 1,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S7"
+   ]
+  },
+  {
+   "ku_id": "units/persons/otl-aicher",
+   "type": "person",
+   "sub_type": "designer",
+   "title": "奥特·艾歇尔（Otl Aicher）",
+   "claims": 1,
+   "evidence": 1,
+   "relations": 1,
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "sources": [
+    "S7"
+   ]
+  },
+  {
+   "ku_id": "units/persons/inge-aicher-scholl",
+   "type": "person",
+   "sub_type": "educator",
+   "title": "英格·艾歇尔-肖尔（Inge Aicher-Scholl）",
+   "claims": 2,
+   "evidence": 2,
+   "relations": 2,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S7"
+   ]
+  },
+  {
+   "ku_id": "units/persons/peter-behrens",
+   "type": "person",
+   "sub_type": "architect",
+   "title": "彼得·贝伦斯（Peter Behrens）",
+   "claims": 3,
+   "evidence": 4,
+   "relations": 2,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S4",
+    "S6"
+   ]
+  },
+  {
+   "ku_id": "units/persons/hermann-muthesius",
+   "type": "person",
+   "sub_type": "administrator",
+   "title": "赫尔曼·穆特修斯（Hermann Muthesius）",
+   "claims": 2,
+   "evidence": 2,
+   "relations": 1,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S6"
+   ]
+  },
+  {
+   "ku_id": "units/persons/henry-van-de-velde",
+   "type": "person",
+   "sub_type": "architect",
+   "title": "亨利·范德维尔德（Henry van de Velde）",
+   "claims": 3,
+   "evidence": 3,
+   "relations": 2,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S6",
+    "S4"
+   ]
+  },
+  {
+   "ku_id": "units/persons/adolf-meyer",
+   "type": "person",
+   "sub_type": "architect",
+   "title": "阿道夫·迈耶（Adolf Meyer）",
+   "claims": 2,
+   "evidence": 3,
+   "relations": 2,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S4"
+   ]
+  },
+  {
+   "ku_id": "units/persons/mart-stam",
+   "type": "person",
+   "sub_type": "architect",
+   "title": "马特·施塔姆（Mart Stam）",
+   "claims": 3,
+   "evidence": 4,
+   "relations": 2,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "ku_id": "units/persons/friedrich-froebel",
+   "type": "person",
+   "sub_type": "theorist",
+   "title": "弗里德里希·福禄贝尔（Friedrich Fröbel）",
+   "claims": 2,
+   "evidence": 2,
+   "relations": 1,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S2"
+   ]
+  },
+  {
+   "ku_id": "units/persons/franz-cizek",
+   "type": "person",
+   "sub_type": "educator",
+   "title": "弗兰茨·齐泽克（Franz Cižek）",
+   "claims": 2,
+   "evidence": 2,
+   "relations": 1,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "ku_id": "units/persons/adolf-holzel",
+   "type": "person",
+   "sub_type": "painter",
+   "title": "阿道夫·霍尔茨尔（Adolf Hölzel）",
+   "claims": 2,
+   "evidence": 3,
+   "relations": 1,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S2"
+   ]
+  },
+  {
+   "ku_id": "units/persons/gertrud-grunow",
+   "type": "person",
+   "sub_type": "educator",
+   "title": "格特鲁德·格鲁诺（Gertrud Grunow）",
+   "claims": 2,
+   "evidence": 2,
+   "relations": 2,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S2"
+   ]
+  },
+  {
+   "ku_id": "units/persons/georg-muche",
+   "type": "person",
+   "sub_type": "painter",
+   "title": "格奥尔格·穆赫（Georg Muche）",
+   "claims": 2,
+   "evidence": 2,
+   "relations": 2,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S2"
+   ]
+  },
+  {
+   "ku_id": "units/persons/ernst-schneider",
+   "type": "person",
+   "sub_type": "educator",
+   "title": "恩斯特·施奈德（Ernst Schneider）",
+   "claims": 2,
+   "evidence": 3,
+   "relations": 1,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S2"
+   ]
+  },
+  {
+   "ku_id": "units/persons/william-johnstone",
+   "type": "person",
+   "sub_type": "painter",
+   "title": "威廉·约翰斯通（William Johnstone）",
+   "claims": 1,
+   "evidence": 1,
+   "relations": 1,
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "ku_id": "units/persons/john-andrew-rice",
+   "type": "person",
+   "sub_type": "educator",
+   "title": "约翰·安德鲁·赖斯（John Andrew Rice）",
+   "claims": 1,
+   "evidence": 2,
+   "relations": 1,
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "sources": [
+    "S8"
+   ]
+  },
+  {
+   "ku_id": "units/persons/anni-albers",
+   "type": "person",
+   "sub_type": "craftsperson",
+   "title": "安妮·阿尔伯斯（Anni Albers）",
+   "claims": 2,
+   "evidence": 2,
+   "relations": 2,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S5",
+    "S8"
+   ]
+  },
+  {
+   "ku_id": "units/persons/walter-paepcke",
+   "type": "person",
+   "sub_type": "industrialist",
+   "title": "瓦尔特·佩普克（Walter Paepcke）",
+   "claims": 2,
+   "evidence": 3,
+   "relations": 1,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S3"
+   ]
+  },
+  {
+   "ku_id": "units/persons/lilly-reich",
+   "type": "person",
+   "sub_type": "designer",
+   "title": "莉莉·赖希（Lilly Reich）",
+   "claims": 1,
+   "evidence": 1,
+   "relations": 1,
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "sources": [
+    "S6"
+   ]
+  },
+  {
+   "ku_id": "units/institutions/bauhaus",
+   "type": "institution",
+   "sub_type": "school",
+   "title": "包豪斯（国立包豪斯学校）（Staatliches Bauhaus）",
+   "claims": 9,
+   "evidence": 12,
+   "relations": 29,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "ku_id": "units/institutions/deutscher-werkbund",
+   "type": "institution",
+   "sub_type": "association",
+   "title": "德意志制造联盟（Deutscher Werkbund）",
+   "claims": 7,
+   "evidence": 9,
+   "relations": 7,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S6"
+   ]
+  },
+  {
+   "ku_id": "units/institutions/hfg-ulm",
+   "type": "institution",
+   "sub_type": "school",
+   "title": "乌尔姆设计学院（Hochschule für Gestaltung Ulm）",
+   "claims": 7,
+   "evidence": 10,
+   "relations": 10,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S7"
+   ]
+  },
+  {
+   "ku_id": "units/institutions/black-mountain-college",
+   "type": "institution",
+   "sub_type": "university",
+   "title": "黑山学院（Black Mountain College）",
+   "claims": 5,
+   "evidence": 6,
+   "relations": 5,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S8"
+   ]
+  },
+  {
+   "ku_id": "units/places/munich",
+   "type": "place",
+   "sub_type": "city",
+   "title": "慕尼黑（Munich）",
+   "claims": 1,
+   "evidence": 1,
+   "relations": 1,
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "sources": [
+    "S6"
+   ]
+  },
+  {
+   "ku_id": "units/institutions/new-bauhaus-chicago",
+   "type": "institution",
+   "sub_type": "school",
+   "title": "新包豪斯／芝加哥设计学院（New Bauhaus / Institute of Design）",
+   "claims": 3,
+   "evidence": 3,
+   "relations": 4,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S3"
+   ]
+  },
+  {
+   "ku_id": "units/institutions/scholl-foundation",
+   "type": "institution",
+   "sub_type": "foundation",
+   "title": "肖尔兄妹基金会（Geschwister-Scholl-Stiftung）",
+   "claims": 1,
+   "evidence": 1,
+   "relations": 2,
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "sources": [
+    "S7"
+   ]
+  },
+  {
+   "ku_id": "units/institutions/harvard-gsd",
+   "type": "institution",
+   "sub_type": "university",
+   "title": "哈佛大学设计研究生院（Harvard Graduate School of Design）",
+   "claims": 2,
+   "evidence": 3,
+   "relations": 2,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S4"
+   ]
+  },
+  {
+   "ku_id": "units/institutions/yale-university",
+   "type": "institution",
+   "sub_type": "university",
+   "title": "耶鲁大学（Yale University）",
+   "claims": 1,
+   "evidence": 2,
+   "relations": 1,
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "sources": [
+    "S5"
+   ]
+  },
+  {
+   "ku_id": "units/places/weimar",
+   "type": "place",
+   "sub_type": "city",
+   "title": "魏玛（Weimar）",
+   "claims": 2,
+   "evidence": 2,
+   "relations": 4,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "ku_id": "units/places/dessau",
+   "type": "place",
+   "sub_type": "city",
+   "title": "德绍（Dessau）",
+   "claims": 2,
+   "evidence": 3,
+   "relations": 4,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "ku_id": "units/places/berlin",
+   "type": "place",
+   "sub_type": "city",
+   "title": "柏林（Berlin）",
+   "claims": 1,
+   "evidence": 3,
+   "relations": 2,
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "ku_id": "units/places/bernau",
+   "type": "place",
+   "sub_type": "site",
+   "title": "贝尔瑙（Bernau bei Berlin）",
+   "claims": 1,
+   "evidence": 1,
+   "relations": 1,
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "ku_id": "units/places/tel-aviv",
+   "type": "place",
+   "sub_type": "city",
+   "title": "特拉维夫（Tel Aviv）",
+   "claims": 1,
+   "evidence": 1,
+   "relations": 0,
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "ku_id": "units/places/ulm",
+   "type": "place",
+   "sub_type": "city",
+   "title": "乌尔姆（Ulm）",
+   "claims": 1,
+   "evidence": 1,
+   "relations": 2,
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "sources": [
+    "S7"
+   ]
+  },
+  {
+   "ku_id": "units/places/chicago",
+   "type": "place",
+   "sub_type": "city",
+   "title": "芝加哥（Chicago）",
+   "claims": 1,
+   "evidence": 2,
+   "relations": 1,
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "sources": [
+    "S3"
+   ]
+  },
+  {
+   "ku_id": "units/buildings/haus-am-horn",
+   "type": "building",
+   "sub_type": "house",
+   "title": "号角屋（Haus am Horn）",
+   "claims": 2,
+   "evidence": 3,
+   "relations": 1,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "ku_id": "units/buildings/bauhaus-dessau-building",
+   "type": "building",
+   "sub_type": "school-building",
+   "title": "德绍包豪斯校舍（Bauhaus Dessau building）",
+   "claims": 3,
+   "evidence": 3,
+   "relations": 4,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S4",
+    "S1"
+   ]
+  },
+  {
+   "ku_id": "units/buildings/faguswerk",
+   "type": "building",
+   "sub_type": "factory",
+   "title": "法古斯工厂（Faguswerk）",
+   "claims": 3,
+   "evidence": 3,
+   "relations": 2,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S4"
+   ]
+  },
+  {
+   "ku_id": "units/buildings/adgb-trade-union-school",
+   "type": "building",
+   "sub_type": "school-building",
+   "title": "ADGB 工会学校（Bundesschule des ADGB）",
+   "claims": 1,
+   "evidence": 1,
+   "relations": 2,
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "ku_id": "units/works/wassily-chair",
+   "type": "work",
+   "sub_type": "furniture",
+   "title": "瓦西里椅（Wassily chair）",
+   "claims": 1,
+   "evidence": 2,
+   "relations": 2,
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "ku_id": "units/works/light-prop",
+   "type": "work",
+   "sub_type": "lighting",
+   "title": "光-空间调制器（Lichtrequisit einer elektrischen Bühne）",
+   "claims": 2,
+   "evidence": 2,
+   "relations": 2,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S3"
+   ]
+  },
+  {
+   "ku_id": "units/works/homage-to-the-square",
+   "type": "work",
+   "sub_type": "painting",
+   "title": "向方形致敬（Homage to the Square）",
+   "claims": 2,
+   "evidence": 3,
+   "relations": 1,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S5"
+   ]
+  },
+  {
+   "ku_id": "units/publications/bauhausbucher",
+   "type": "publication",
+   "sub_type": "series",
+   "title": "包豪斯丛书（Bauhausbücher）",
+   "claims": 1,
+   "evidence": 1,
+   "relations": 1,
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "ku_id": "units/publications/bauhaus-magazine",
+   "type": "publication",
+   "sub_type": "periodical",
+   "title": "《包豪斯》杂志（Bauhaus (magazine)）",
+   "claims": 1,
+   "evidence": 1,
+   "relations": 1,
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "ku_id": "units/publications/malerei-photographie-film",
+   "type": "publication",
+   "sub_type": "book",
+   "title": "《绘画、摄影、电影》（Malerei, Photographie, Film）",
+   "claims": 2,
+   "evidence": 2,
+   "relations": 2,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S3"
+   ]
+  },
+  {
+   "ku_id": "units/publications/the-new-vision",
+   "type": "publication",
+   "sub_type": "book",
+   "title": "《新视觉：从材料到建筑》（The New Vision, from Material to Architecture）",
+   "claims": 1,
+   "evidence": 1,
+   "relations": 2,
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "sources": [
+    "S3"
+   ]
+  },
+  {
+   "ku_id": "units/publications/the-art-of-color",
+   "type": "publication",
+   "sub_type": "book",
+   "title": "《色彩艺术》（The Art of Color）",
+   "claims": 1,
+   "evidence": 2,
+   "relations": 1,
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "sources": [
+    "S2"
+   ]
+  },
+  {
+   "ku_id": "units/publications/the-new-architecture-and-the-bauhaus",
+   "type": "publication",
+   "sub_type": "book",
+   "title": "《新建筑与包豪斯》（The New Architecture and the Bauhaus）",
+   "claims": 1,
+   "evidence": 1,
+   "relations": 1,
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "sources": [
+    "S4"
+   ]
+  },
+  {
+   "ku_id": "units/terms/vorkurs",
+   "type": "term",
+   "sub_type": "pedagogical-term",
+   "title": "预备课程（Vorkurs）",
+   "claims": 4,
+   "evidence": 5,
+   "relations": 6,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S1",
+    "S7"
+   ]
+  },
+  {
+   "ku_id": "units/terms/werklehre",
+   "type": "term",
+   "sub_type": "pedagogical-term",
+   "title": "技艺教学（Werklehre）",
+   "claims": 2,
+   "evidence": 2,
+   "relations": 1,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S5"
+   ]
+  },
+  {
+   "ku_id": "units/terms/neues-sehen",
+   "type": "term",
+   "sub_type": "aesthetic-term",
+   "title": "新视觉（Neues Sehen）",
+   "claims": 1,
+   "evidence": 1,
+   "relations": 3,
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "sources": [
+    "S3"
+   ]
+  },
+  {
+   "ku_id": "units/terms/basic-design",
+   "type": "term",
+   "sub_type": "pedagogical-term",
+   "title": "基础设计（Basic Design）",
+   "claims": 2,
+   "evidence": 2,
+   "relations": 2,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "ku_id": "units/concepts/gesamtkunstwerk",
+   "type": "concept",
+   "sub_type": "aesthetic-doctrine",
+   "title": "总体艺术作品（Gesamtkunstwerk）",
+   "claims": 1,
+   "evidence": 1,
+   "relations": 1,
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "ku_id": "units/concepts/neue-sachlichkeit",
+   "type": "concept",
+   "sub_type": "style-designation",
+   "title": "新即物主义（Neue Sachlichkeit）",
+   "claims": 2,
+   "evidence": 3,
+   "relations": 2,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "ku_id": "units/concepts/international-style",
+   "type": "concept",
+   "sub_type": "style-designation",
+   "title": "国际风格（International Style）",
+   "claims": 1,
+   "evidence": 1,
+   "relations": 1,
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "ku_id": "units/concepts/mazdaznan",
+   "type": "concept",
+   "sub_type": "worldview",
+   "title": "马兹达兹南（Mazdaznan）",
+   "claims": 2,
+   "evidence": 3,
+   "relations": 1,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S2"
+   ]
+  },
+  {
+   "ku_id": "units/concepts/ulm-model",
+   "type": "concept",
+   "sub_type": "pedagogical-doctrine",
+   "title": "乌尔姆模式（Ulm Model）",
+   "claims": 1,
+   "evidence": 1,
+   "relations": 1,
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "ku_id": "units/procedures/workshop-double-mastery",
+   "type": "procedure",
+   "sub_type": "workshop-procedure",
+   "title": "工坊双师制（form master and crafts master）",
+   "claims": 2,
+   "evidence": 3,
+   "relations": 2,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S5"
+   ]
+  },
+  {
+   "ku_id": "units/procedures/color-contrast-exercise",
+   "type": "procedure",
+   "sub_type": "teaching-procedure",
+   "title": "七种色彩对比练习（seven colour contrasts）",
+   "claims": 2,
+   "evidence": 2,
+   "relations": 2,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S2"
+   ]
+  },
+  {
+   "ku_id": "units/procedures/materials-and-form-course",
+   "type": "procedure",
+   "sub_type": "teaching-procedure",
+   "title": "材料与形式课程（materials and form course）",
+   "claims": 2,
+   "evidence": 3,
+   "relations": 4,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S8",
+    "S5"
+   ]
+  },
+  {
+   "ku_id": "units/events/founding-1919",
+   "type": "event",
+   "sub_type": "founding",
+   "title": "包豪斯创立（1919）（Founding of the Bauhaus）",
+   "claims": 4,
+   "evidence": 5,
+   "relations": 3,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "ku_id": "units/events/exhibition-1923",
+   "type": "event",
+   "sub_type": "exhibition",
+   "title": "包豪斯展览（1923）（Bauhaus exhibition of 1923）",
+   "claims": 3,
+   "evidence": 3,
+   "relations": 4,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "ku_id": "units/events/move-to-dessau-1925",
+   "type": "event",
+   "sub_type": "relocation",
+   "title": "迁校德绍（1925）（Move to Dessau）",
+   "claims": 3,
+   "evidence": 4,
+   "relations": 4,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "ku_id": "units/events/meyer-dismissal-1930",
+   "type": "event",
+   "sub_type": "dismissal",
+   "title": "迈耶去职（1930）（Dismissal of Hannes Meyer）",
+   "claims": 3,
+   "evidence": 4,
+   "relations": 4,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "ku_id": "units/events/closure-1933",
+   "type": "event",
+   "sub_type": "closure",
+   "title": "柏林闭校（1933）（Closure of the Berlin Bauhaus）",
+   "claims": 3,
+   "evidence": 5,
+   "relations": 3,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "ku_id": "units/events/hfg-closure-1968",
+   "type": "event",
+   "sub_type": "closure",
+   "title": "乌尔姆闭校（1968）（Closure of the HfG Ulm）",
+   "claims": 3,
+   "evidence": 3,
+   "relations": 2,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S7"
+   ]
+  },
+  {
+   "ku_id": "units/events/bmc-closure-1957",
+   "type": "event",
+   "sub_type": "closure",
+   "title": "黑山闭校（1957）（Closure of Black Mountain College）",
+   "claims": 3,
+   "evidence": 5,
+   "relations": 1,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S8"
+   ]
+  },
+  {
+   "ku_id": "units/cultures/bauhaus-style",
+   "type": "culture",
+   "sub_type": "style-culture",
+   "title": "包豪斯风格（Bauhaus style）",
+   "claims": 2,
+   "evidence": 3,
+   "relations": 3,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "ku_id": "units/cultures/german-expressionism",
+   "type": "culture",
+   "sub_type": "movement",
+   "title": "德国表现主义（German Expressionism）",
+   "claims": 2,
+   "evidence": 2,
+   "relations": 2,
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "ku_id": "units/cultures/constructivism",
+   "type": "culture",
+   "sub_type": "movement",
+   "title": "构成主义（Constructivism）",
+   "claims": 1,
+   "evidence": 1,
+   "relations": 1,
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "sources": [
+    "S3"
+   ]
+  }
+ ]
+}

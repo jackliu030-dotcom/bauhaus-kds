@@ -1,0 +1,528 @@
+# 语义著录 · 人物（Agent 判定层；渲染由 05-scripts/build_cards.py 完成）
+# 字段：[内容字段, 中文陈述, 来源, 行号(可多行), claim_scope(可选)]
+# 关系：[谓词, 目标 slug, 来源, 行号, 说明]
+entities:
+- slug: walter-gropius
+  t: person/architect
+  zh: 瓦尔特·格罗皮乌斯
+  en: Walter Gropius
+  role: subject
+  loc: 柏林
+  dz: 德裔美国建筑师，包豪斯创立者，现代主义建筑先驱，后主持哈佛设计研究生院。
+  de: German-American architect, founder of the Bauhaus and a pioneer of modernist architecture.
+  c:
+  - [生卒, "1883–1969。", S4, 2]
+  - [出生地, 柏林。格罗皮乌斯为家中第三子。", S4, 7]
+  - [身份, 德裔美国建筑师，包豪斯学校创立者，被公认为现代主义建筑的开创性大师之一。", S4, 2]
+  - [履历, 1908 年在慕尼黑与柏林修习建筑四学期后，入建筑师兼工业设计师彼得·贝伦斯的事务所工作。", S4, 8]
+  - [履历, 1910 年离开贝伦斯事务所，与同僚阿道夫·迈耶在柏林合伙开业。", S4, 10]
+  - [主要贡献, 与迈耶共同署名法古斯工厂；二人仅设计立面，其玻璃幕墙同时体现「形式反映功能」的现代主义原则与对工人健康条件的关切。", S4, [11, 12]]
+  - [履历, 1919 年出任合并后学校的主持人，并将该校改组为包豪斯。", S4, [15, 16]]
+  - [履历, 因魏玛的政治与财政困难，1925 年应德绍市之邀迁校。", S4, 17]
+  - [主要贡献, 1925–1926 年受德绍市委托设计新校舍。", S4, 18]
+  - [履历, 1928 年离开包豪斯，迁往柏林。", S4, 19]
+  - [流亡, 1934 年在麦克斯韦·弗莱协助下以赴意大利参加电影宣传节为名离开纳粹德国，转赴英国，加入汉普斯特德与赫伯特·里德相关的艺术家社群，即 Isokon 团体。", S4, [20, 21]]
+  - [履历, 1937 年 2 月抵美；1937–1952 年与布罗伊尔同赴麻省剑桥，在哈佛设计研究生院任教并合作项目，1938 年起任建筑系主任至 1952 年退休。", S4, [22, 23, 24]]
+  - [荣誉, 1959 年获美国建筑师协会金奖。", S4, 6]
+  r:
+  - [founder_of, bauhaus, S4, 15, "1919 年出任改组后学校的主持人。"]
+  - [designed, bauhaus-dessau-building, S4, 18, "1925–1926 年受德绍市委托。"]
+  - [designed, faguswerk, S4, 11, "与迈耶共同署名，仅设计立面。"]
+  - [taught_at, harvard-gsd, S4, 23, "1937–1952 年任教。"]
+  - [worked_under, peter-behrens, S4, 8, "1908 年入其事务所。"]
+  - [collaborated_with, adolf-meyer, S4, 10, "1910 年起在柏林合伙。"]
+  - [succeeded, henry-van-de-velde, S4, 15, "由范德维尔德推荐接任。"]
+  - [colleague_of, ludwig-mies-van-der-rohe, S4, 9, "1908 年前后同在贝伦斯事务所。"]
+  - [collaborated_with, marcel-breuer, S4, 23, "1937 年后在哈佛及多个项目上合作。"]
+  - [authored, the-new-architecture-and-the-bauhaus, S4, 25, "1935 年出版。"]
+
+- slug: johannes-itten
+  t: person/painter
+  zh: 约翰内斯·伊顿
+  en: Johannes Itten
+  role: subject
+  loc: 苏黎世
+  dz: 瑞士表现主义画家、设计师与教师，包豪斯预备课程的开创者，色彩理论的重要建构者。
+  de: Swiss expressionist painter and teacher who created the Bauhaus Vorkurs and its colour theory.
+  c:
+  - [生卒, "1888–1967。", S2, 2]
+  - [出生地, 瑞士苏德恩-林登。", S2, 4]
+  - [身份, 瑞士表现主义画家、设计师、教师、作家与理论家，与包豪斯相关。", S2, 2]
+  - [履历, 1904–1908 年受小学教师训练；1908 年起以幼儿园概念的创造者弗里德里希·福禄贝尔所发展的方法教学。", S2, [5, 6]]
+  - [师承, 在伯尔尼霍夫维尔师范学院随恩斯特·施奈德学习，此经历对其日后在包豪斯任师傅具奠基意义。", S2, 8]
+  - [教学主张, 采纳施奈德的原则：不个别纠正学生的创作，以免扼杀创造冲动；只挑选若干共同错误对全班统一纠正。", S2, [9, 10]]
+  - [师承, 深受阿道夫·霍尔茨尔与弗兰茨·齐泽克影响；自霍尔茨尔处采纳线、面、圆、螺旋等基本形作为创作起点，并以体操练习使学生放松。", S2, [12, 14]]
+  - [履历, 1919–1922 年在包豪斯任教，开创「预备课程」，教授材料特性、构图与色彩基础。", S2, 15]
+  - [主要贡献, 提出七种色彩对比并设计相应练习，包括色相对比、明度对比、冷暖对比、补色对比、同时对比、饱和度对比与面积对比。", S2, [16, 17]]
+  - [履历, 1923 年因与格罗皮乌斯在办学方向上的冲突辞职，随即由莫霍利-纳吉接替。", S2, 27]
+  - [信仰, 信奉源自美国的新琐罗亚斯德教派 Mazdaznan，严格素食并修习冥想，以此作为艺术灵感的来源。", S2, [24, 25]]
+  - [履历, 1926–1934 年在柏林自办小型艺术与建筑学校，格罗皮乌斯的前总建筑师恩斯特·诺伊费尔特亦于 1932–1934 年在此任教。", S2, 28]
+  r:
+  - [taught_at, bauhaus, S2, 15, "1919–1922 年主持预备课程。"]
+  - [influenced_by, friedrich-froebel, S2, 6, "1908 年起沿用其教学法。"]
+  - [influenced_by, franz-cizek, S2, 12, "自述深受其影响。"]
+  - [influenced_by, adolf-holzel, S2, 14, "采纳其基本形与放松练习。"]
+  - [student_of, ernst-schneider, S2, 8, "伯尔尼霍夫维尔师范学院。"]
+  - [teacher_of, josef-albers, S5, 12, "阿尔伯斯 1920 年修其预备课程。"]
+  - [invited, paul-klee, S2, 20, "1920 年邀其加入包豪斯。"]
+  - [invited, georg-muche, S2, 20, "1920 年邀其加入包豪斯。"]
+  - [invited, gertrud-grunow, S2, 18, "1919 年邀其开设和声理论课程。"]
+  - [preceded, laszlo-moholy-nagy, S2, 27, "辞职后由莫霍利-纳吉接替。"]
+  - [authored, the-art-of-color, S2, 21, "推演霍尔茨尔色轮。"]
+  - [devised, color-contrast-exercise, S2, 16, "设计七种对比练习。"]
+
+- slug: laszlo-moholy-nagy
+  t: person/painter
+  zh: 拉斯洛·莫霍利-纳吉
+  en: László Moholy-Nagy
+  role: subject
+  loc: 芝加哥
+  dz: 匈牙利画家与摄影家，包豪斯基础课程与金属工坊的改造者，芝加哥设计学院的创立者。
+  de: Hungarian painter and photographer who rewrote the Bauhaus foundation course and founded the Institute of Design in Chicago.
+  c:
+  - [身份, 匈牙利画家与摄影家，包豪斯教授；深受构成主义影响，主张技术、工业与艺术的结合。", S3, [2, 3]]
+  - [出生, 生于匈牙利 Bácsborsód，原名 László Weisz，出身犹太家庭。", S3, 8]
+  - [卒, 1946 年 11 月 24 日卒于芝加哥。", S3, 10]
+  - [履历, 1923 年应格罗皮乌斯之邀赴魏玛包豪斯任教。", S3, 11]
+  - [履历, 接替伊顿，与约瑟夫·阿尔伯斯共同主持基础课程；同时接替克利出任金属工坊主任。", S3, 12]
+  - [主张, 此举实际终结了学校的表现主义倾向，使其回归「设计与工业结合」的原初目标。", S3, 13]
+  - [履历, 1928 年离开包豪斯，在柏林开设自己的设计事务所。", S3, 14]
+  - [主要贡献, 与第一任妻子露西娅实验物影照片，即将物体置于感光纸上曝光的工艺。", S3, 16]
+  - [主要贡献, 在《绘画、摄影、电影》（1925）与《新视觉：从材料到建筑》（1932）中提出「Neues Sehen」（新视觉），主张相机能造出人眼所不能的观看方式。", S3, 17]
+  - [主要贡献, 1928–1930 年制作《光-空间调制器》（Lichtrequisit einer elektrischen Bühne），以运动部件使光投射产生变幻光影。", S3, 18]
+  - [履历, 1937 年经格罗皮乌斯推荐、应容器公司董事长瓦尔特·佩普克之邀赴芝加哥，出任新包豪斯创校校长。", S3, 19]
+  - [履历, 1938 年新包豪斯因经费困难关闭，1939 年 2 月以「芝加哥设计学校」复校；1944 年改称设计学院，1949 年并入伊利诺伊理工学院。", S3, [20, 21]]
+  r:
+  - [taught_at, bauhaus, S3, 11, "1923 年起任教。"]
+  - [succeeded, johannes-itten, S3, 12, "接替其主持基础课程。"]
+  - [collaborated_with, josef-albers, S3, 12, "共同主持基础课程。"]
+  - [succeeded, paul-klee, S3, 12, "接替其金属工坊主任一职。"]
+  - [founder_of, new-bauhaus-chicago, S3, 19, "1937 年任创校校长。"]
+  - [authored, malerei-photographie-film, S3, 22, "1925 年慕尼黑出版。"]
+  - [authored, the-new-vision, S3, 17, "1932 年出版。"]
+  - [created, light-prop, S3, 18, "1928–1930 年制作。"]
+  - [invited_by, walter-paepcke, S3, 19, "应其邀请赴芝加哥。"]
+
+- slug: josef-albers
+  t: person/painter
+  zh: 约瑟夫·阿尔伯斯
+  en: Josef Albers
+  role: subject
+  loc: 纽黑文
+  dz: 德裔美国艺术家与教育家，包豪斯基础课程与黑山学院、耶鲁设计教育的枢纽人物。
+  de: German-born American artist and educator, a hinge between the Bauhaus, Black Mountain College and Yale.
+  c:
+  - [生卒, "1888–1976。", S5, 2]
+  - [出生地, 德国威斯特法伦州博特罗普，出身天主教工匠家庭，少年时受玻璃雕刻、管道与布线等实用训练。", S5, [3, 10]]
+  - [身份, 德裔美国艺术家与教育家，被视为二十世纪美国最有影响的艺术教师之一。", S5, 2]
+  - [履历, 1920 年入魏玛包豪斯为学员，修伊顿的预备课程；1922 年以彩色玻璃制作者身份成为教员。", S5, [5, 12, 13]]
+  - [履历, 1923 年应格罗皮乌斯之邀，在设计系的预备课程「Werklehre」中教授手工艺原理，因出身该行当且具备相应训练。", S5, 14]
+  - [履历, 1925 年包豪斯迁德绍，同年升教授，并与该院学员、纺织艺术家安妮·弗莱施曼结婚。", S5, [6, 15]]
+  - [履历, 1933 年包豪斯在纳粹压力下关闭后赴美，同年 11 月入职黑山学院，主持绘画课程至 1949 年。", S5, [7, 17, 18]]
+  - [履历, 1950 年离开黑山，赴耶鲁大学主持设计系，对 Graphic Design 课程贡献显著。", S5, [8, 19]]
+  - [主要贡献, 1949 年起创作《向方形致敬》系列，以嵌套方形的色彩互动为唯一主题，并逐幅记录所用颜色。", S5, [9, 20, 21]]
+  - [教学主张, 「先实践后理论」，重经验而非事实知识，其教学要旨是「打开眼睛」。", S5, [22, 23, 24]]
+  r:
+  - [studied_at, bauhaus, S5, 12, "1920 年入预备课程。"]
+  - [taught_at, bauhaus, S5, 14, "1923 年起主持 Werklehre。"]
+  - [taught_at, black-mountain-college, S5, 18, "1933–1949 年。"]
+  - [taught_at, yale-university, S5, 19, "1950 年起主持设计系。"]
+  - [student_of, johannes-itten, S5, 12, "修其预备课程。"]
+  - [collaborated_with, paul-klee, S5, 16, "克利任形式师傅，阿尔伯斯任技艺师傅。"]
+  - [married, anni-albers, S5, 6, "1925 年结婚。"]
+  - [created, homage-to-the-square, S5, 20, "1949 年起。"]
+  - [devised, materials-and-form-course, S8, 10, "在黑山学院开设材料与形式课程。"]
+
+- slug: paul-klee
+  t: person/painter
+  zh: 保罗·克利
+  en: Paul Klee
+  role: subject
+  dz: 包豪斯教员，玻璃工坊「形式师傅」，其金属工坊主任一职后由莫霍利-纳吉接替。
+  de: Bauhaus master, form master of the glass workshop.
+  c:
+  - [身份, 包豪斯教员，为该校各时期的重要艺术家之一。", S1, 8]
+  - [履历, 1920 年应伊顿之邀加入包豪斯。", S2, 20]
+  - [履历, 在玻璃工坊任「形式师傅」，与任「技艺师傅」的阿尔伯斯合作数年。", S5, 16]
+  - [履历, 其金属工坊主任一职于 1923 年由莫霍利-纳吉接替。", S3, 12]
+  r:
+  - [taught_at, bauhaus, S2, 20, "1920 年受邀加入。"]
+  - [collaborated_with, josef-albers, S5, 16, "玻璃工坊形式／技艺师傅配对。"]
+
+- slug: wassily-kandinsky
+  t: person/painter
+  zh: 瓦西里·康定斯基
+  en: Wassily Kandinsky
+  role: subject
+  dz: 包豪斯教员，「青骑士」创始成员，其加入标志伊顿表现主义影响的顶点。
+  de: Bauhaus master and founding member of Der Blaue Reiter.
+  c:
+  - [身份, 包豪斯教员。", S1, 8]
+  - [履历, 作为「青骑士」创始成员加入包豪斯教职。", S1, 22]
+  - [语境, 其加入使伊顿所倚重的表现主义影响达到顶点，该影响随伊顿 1923 年末辞职而结束。", S1, 22]
+  r:
+  - [taught_at, bauhaus, S1, 22, "作为青骑士创始成员加入教职。"]
+
+- slug: lyonel-feininger
+  t: person/painter
+  zh: 莱昂内尔·法宁格
+  en: Lyonel Feininger
+  role: subject
+  dz: 德裔美国画家，魏玛包豪斯核心成员之一。
+  de: German-American painter, part of the core of the Weimar Bauhaus.
+  c:
+  - [身份, 德裔美国画家；与伊顿、马尔克斯同为魏玛包豪斯核心成员。", S2, 3]
+  r:
+  - [taught_at, bauhaus, S2, 3, "魏玛包豪斯核心成员。"]
+
+- slug: gerhard-marcks
+  t: person/sculptor
+  zh: 格哈德·马尔克斯
+  en: Gerhard Marcks
+  role: subject
+  dz: 德国雕塑家，魏玛包豪斯核心成员之一。
+  de: German sculptor, part of the core of the Weimar Bauhaus.
+  c:
+  - [身份, 德国雕塑家；与伊顿、法宁格同为魏玛包豪斯核心成员。", S2, 3]
+  r:
+  - [taught_at, bauhaus, S2, 3, "魏玛包豪斯核心成员。"]
+
+- slug: gunta-stolzl
+  t: person/craftsperson
+  zh: 贡塔·施特尔茨尔
+  en: Gunta Stölzl
+  role: subject
+  dz: 包豪斯纺织工坊织工与教员，1924 年协助伊顿创办 Ontos 织造工坊。
+  de: Bauhaus weaver and teacher.
+  c:
+  - [身份, 包豪斯教员，为该校各时期的重要艺术家之一。", S1, 8]
+  - [履历, 1924 年协助伊顿在苏黎世附近创办 Ontos 织造工坊。", S2, 23]
+  r:
+  - [taught_at, bauhaus, S1, 8, "纺织工坊。"]
+  - [collaborated_with, johannes-itten, S2, 23, "协助创办 Ontos 织造工坊。"]
+
+- slug: hannes-meyer
+  t: person/architect
+  zh: 汉内斯·迈耶
+  en: Hannes Meyer
+  role: subject
+  dz: 包豪斯第二任校长（1928–1930），为学校带来两项最重要的建筑委托。
+  de: Second director of the Bauhaus, 1928–1930.
+  c:
+  - [履历, 1928 年 2 月格罗皮乌斯辞职后出任包豪斯校长。", S1, 29]
+  - [主要贡献, 为包豪斯带来两项最重要的建筑委托，二者至今尚存：德绍市五栋公寓楼，以及柏林附近贝尔瑙的 ADGB 工会学校。", S1, 29]
+  - [履历, 1930 年夏被德绍市长弗里茨·黑塞解职。", S1, 30]
+  r:
+  - [director_of, bauhaus, S1, 29, "1928–1930 年。"]
+  - [designed, adgb-trade-union-school, S1, 29, "任内委托。"]
+  - [succeeded, walter-gropius, S1, 29, "格罗皮乌斯辞职后接任。"]
+
+- slug: ludwig-mies-van-der-rohe
+  t: person/architect
+  zh: 路德维希·密斯·凡德罗
+  en: Ludwig Mies van der Rohe
+  role: subject
+  dz: 包豪斯第三任校长（1930–1933），德意志制造联盟建筑主任。
+  de: Third director of the Bauhaus, 1930–1933.
+  c:
+  - [履历, 1930–1933 年任包豪斯校长，学校在其任内于纳粹压力下由校方自行关闭。", S1, 10]
+  - [履历, 1908 年前后与格罗皮乌斯、勒·柯布西耶同为贝伦斯事务所同事。", S4, 9]
+  - [履历, 任德意志制造联盟建筑主任。", S6, 14]
+  - [履历, 1930 年由德绍市长黑塞任命接任校长，随即将学校改为私立，并排除前校长迈耶的支持者。", S1, [15, 16]]
+  - [履历, 1932 年末自费租下柏林 Birkbusch 街 49 号一座废弃工厂作为新校舍。", S1, 32]
+  - [履历, 1933 年盖世太保关闭柏林校舍后，在获准复校的信件到达不久，与其余教职员商定自愿关闭学校。", S1, [33, 34]]
+  r:
+  - [director_of, bauhaus, S1, 15, "1930 年由黑塞任命。"]
+  - [colleague_of, walter-gropius, S4, 9, "1908 年前后同在贝伦斯事务所。"]
+  - [member_of, deutscher-werkbund, S6, 14, "任建筑主任。"]
+  - [succeeded, hannes-meyer, S1, 15, "接任其校长职位。"]
+
+- slug: marcel-breuer
+  t: person/designer
+  zh: 马塞尔·布罗伊尔
+  en: Marcel Breuer
+  role: subject
+  dz: 包豪斯家具设计代表人物，悬臂椅与瓦西里椅的设计者，后与格罗皮乌斯同赴哈佛。
+  de: Bauhaus furniture designer, author of the cantilever and Wassily chairs.
+  c:
+  - [主要贡献, 设计悬臂椅与瓦西里椅，为包豪斯在现代家具设计领域最重要的贡献之一。", S1, [48, 49]]
+  - [履历, 1937 年作为格罗皮乌斯的门生同赴麻省剑桥，在哈佛设计研究生院任教并合作多个项目，直至二人专业上分道。", S4, 23]
+  cf:
+  - 争点: 悬臂椅设计的首创归属。
+    异文: 布罗伊尔在德国就悬臂椅设计专利起诉马特·施塔姆并败诉；来源同时指出施塔姆与布罗伊尔各自独立发展该概念，施塔姆并未正式受聘于包豪斯。[S1，L50–L51]
+  r:
+  - [created, wassily-chair, S1, 49, "瓦西里椅。"]
+  - [taught_at, harvard-gsd, S4, 23, "1937 年起。"]
+  - [collaborated_with, walter-gropius, S4, 23, "哈佛及多个项目。"]
+
+- slug: max-bill
+  t: person/architect
+  zh: 马克斯·比尔
+  en: Max Bill
+  role: subject
+  dz: 包豪斯学员，乌尔姆设计学院首任校长，主张延续「英雄式」包豪斯传统。
+  de: Former Bauhaus student, first rector of the HfG Ulm.
+  c:
+  - [履历, 包豪斯学员；1953 年与 Inge Aicher-Scholl、Otl Aicher 共同创办乌尔姆设计学院，并任首任校长。", S7, 3]
+  - [主要贡献, 设计乌尔姆新校舍，1953 年动工，1955 年 10 月 2 日落成。", S7, 11]
+  - [履历, 1956 年因学术发展方向变动与教学路线分歧辞去校长。", S7, 12]
+  - [主张, 主张延续「英雄式」包豪斯传统，以工艺美术模式为基础，视艺术家的首要角色为产品开发中的赋形。", S7, 13]
+  r:
+  - [studied_at, bauhaus, S7, 3, "包豪斯学员。"]
+  - [co_founder_of, hfg-ulm, S7, 3, "1953 年共同创办并任首任校长。"]
+
+- slug: tomas-maldonado
+  t: person/theorist
+  zh: 托马斯·马尔多纳多
+  en: Tomás Maldonado
+  role: subject
+  dz: 乌尔姆设计学院第二阶段的主导者，将设计教育转向「操作科学」与符号学。
+  de: HfG Ulm theorist who turned design education toward operational science and semiotics.
+  c:
+  - [主张, 视设计过程为一个同时包含科学性思维与直觉性思维的系统。", S7, 14]
+  - [履历, 在其主导下，学院放弃比尔的艺术取向，提出作为「操作科学」的教育哲学，即以系统思维统合艺术与科学。", S7, 15]
+  - [主要贡献, 引入符号学研究。", S7, 19]
+  r:
+  - [taught_at, hfg-ulm, S7, 15, "主导 1956 年后的教学转向。"]
+
+- slug: otl-aicher
+  t: person/designer
+  zh: 奥特·艾歇尔
+  en: Otl Aicher
+  role: subject
+  dz: 乌尔姆设计学院共同创办人。
+  de: Co-founder of the HfG Ulm.
+  c:
+  - [履历, 1953 年与 Inge Aicher-Scholl、Max Bill 共同创办乌尔姆设计学院。", S7, 3]
+  r:
+  - [co_founder_of, hfg-ulm, S7, 3, "1953 年共同创办。"]
+
+- slug: inge-aicher-scholl
+  t: person/educator
+  zh: 英格·艾歇尔-肖尔
+  en: Inge Aicher-Scholl
+  role: subject
+  dz: 肖尔兄妹基金会创设者，乌尔姆设计学院共同创办人。
+  de: Founder of the Scholl Foundation and co-founder of the HfG Ulm.
+  c:
+  - [履历, 1950 年创设肖尔兄妹基金会，纪念 1943 年被纳粹处死的索菲与汉斯·肖尔。", S7, 9]
+  - [履历, 1953 年与 Otl Aicher、Max Bill 共同创办乌尔姆设计学院。", S7, 3]
+  r:
+  - [founder_of, scholl-foundation, S7, 9, "1950 年创设。"]
+  - [co_founder_of, hfg-ulm, S7, 3, "1953 年共同创办。"]
+
+- slug: peter-behrens
+  t: person/architect
+  zh: 彼得·贝伦斯
+  en: Peter Behrens
+  role: context
+  dz: 德国建筑师与工业设计师，德意志制造联盟创建者之一，格罗皮乌斯、密斯与勒·柯布西耶均曾在其事务所工作。
+  de: German architect and industrial designer, a founder of the Werkbund and employer of Gropius and Mies.
+  c:
+  - [身份, 建筑师与工业设计师，属最早一批功利主义学派成员。", S4, 8]
+  - [履历, 1907 年与奥尔布里希、里默施密德、布鲁诺·保罗等人共同创建德意志制造联盟。", S6, 7]
+  - [履历, 1908 年格罗皮乌斯入其事务所工作，当时同僚包括密斯·凡德罗、勒·柯布西耶与迪特里希·马尔克斯。", S4, [8, 9]]
+  r:
+  - [co_founder_of, deutscher-werkbund, S6, 7, "1907 年共同创建。"]
+  - [had_employee, walter-gropius, S4, 8, "1908 年格罗皮乌斯入其事务所。"]
+
+- slug: hermann-muthesius
+  t: person/administrator
+  zh: 赫尔曼·穆特修斯
+  en: Hermann Muthesius
+  role: context
+  dz: 德意志制造联盟的发起人，1905 年三卷本《英国住宅》的作者。
+  de: Instigator of the Deutscher Werkbund and author of The English House (1905).
+  c:
+  - [履历, 1907 年在慕尼黑发起成立德意志制造联盟。", S6, 7]
+  - [著作, 1905 年出版三卷本《英国住宅》，是对英国工艺美术运动实践经验的调查。", S6, 8]
+  r:
+  - [founder_of, deutscher-werkbund, S6, 7, "发起成立。"]
+
+- slug: henry-van-de-velde
+  t: person/architect
+  zh: 亨利·范德维尔德
+  en: Henry van de Velde
+  role: context
+  loc: 魏玛
+  dz: 比利时建筑师，德意志制造联盟成员，1919 年推荐格罗皮乌斯接任其职位。
+  de: Belgian architect, Werkbund member who recommended Gropius as his successor.
+  c:
+  - [身份, 比利时建筑师，与德意志制造联盟相关联。", S6, 11]
+  - [履历, 受制造联盟委托，为 1914 年科隆制造联盟展览设计剧场。", S6, 13]
+  - [履历, 其推荐使格罗皮乌斯最终于 1919 年获任命为该校主持人。", S4, 15]
+  r:
+  - [member_of, deutscher-werkbund, S6, 11, "关联建筑师。"]
+  - [preceded, walter-gropius, S4, 15, "推荐格罗皮乌斯接任。"]
+
+- slug: adolf-meyer
+  t: person/architect
+  zh: 阿道夫·迈耶
+  en: Adolf Meyer
+  role: actor
+  dz: 格罗皮乌斯的合伙人，法古斯工厂的共同设计者。
+  de: Gropius's partner and co-designer of the Fagus Factory.
+  c:
+  - [履历, 1910 年与离开贝伦斯事务所的格罗皮乌斯在柏林合伙开业。", S4, 10]
+  - [主要贡献, 与格罗皮乌斯共同署名法古斯工厂，二人仅设计立面。", S4, [11, 12]]
+  r:
+  - [collaborated_with, walter-gropius, S4, 10, "1910 年起合伙。"]
+  - [designed, faguswerk, S4, 11, "与格罗皮乌斯共同署名。"]
+
+- slug: mart-stam
+  t: person/architect
+  zh: 马特·施塔姆
+  en: Mart Stam
+  role: actor
+  dz: 荷兰建筑师与设计师，悬臂椅专利纠纷的一方，曾参与包豪斯 1923 年展览设计并客座授课。
+  de: Dutch architect, party to the cantilever chair patent dispute.
+  c:
+  - [身份, 荷兰建筑师与设计师。", S1, 50]
+  - [履历, 曾参与包豪斯 1923 年魏玛展览的设计，并于 1920 年代末在包豪斯客座授课，但未正式受聘于该校。", S1, 51]
+  - [争议, 与布罗伊尔各自独立发展悬臂概念，导致专利纠纷；布罗伊尔在德国起诉施塔姆并败诉。", S1, [50, 51]]
+  r:
+  - [guest_taught_at, bauhaus, S1, 51, "1920 年代末客座授课。"]
+
+- slug: friedrich-froebel
+  t: person/theorist
+  zh: 弗里德里希·福禄贝尔
+  en: Friedrich Fröbel
+  role: context
+  dz: 幼儿园概念的创造者，其教学法经伊顿进入包豪斯预备课程的知识谱系。
+  de: Creator of the kindergarten concept, whose method entered the Bauhaus through Itten.
+  c:
+  - [身份, 幼儿园（kindergarten）概念的创造者。", S2, 6]
+  - [影响, 伊顿自 1908 年起即以其发展出的方法教学。", S2, 6]
+  r:
+  - [influenced, johannes-itten, S2, 6, "1908 年起沿用其教学法。"]
+
+- slug: franz-cizek
+  t: person/educator
+  zh: 弗兰茨·齐泽克
+  en: Franz Cižek
+  role: context
+  dz: 维也纳儿童艺术教育者，伊顿教学思想的重要来源之一。
+  de: Viennese art educator, a major source of Itten's pedagogy.
+  c:
+  - [影响, 伊顿在教学中深受其观念影响。", S1, 19]
+  - [影响, 与霍尔茨尔并列为对伊顿影响最深者。", S2, 12]
+  r:
+  - [influenced, johannes-itten, S1, 19, "伊顿教学的主要影响来源。"]
+
+- slug: adolf-holzel
+  t: person/painter
+  zh: 阿道夫·霍尔茨尔
+  en: Adolf Hölzel
+  role: context
+  dz: 德国画家与色彩理论教师，伊顿基本形训练与色轮体系的直接来源。
+  de: German painter whose basic shapes and colour wheel Itten adopted.
+  c:
+  - [影响, 伊顿自其处采纳线、面、圆、螺旋等基本形作为创作起点，并以体操练习使学生放松。", S2, 14]
+  - [影响, 伊顿的《色彩艺术》即是对霍尔茨尔色轮的推演，其「色球」扩至十二色。", S2, [21, 22]]
+  r:
+  - [influenced, johannes-itten, S2, 14, "基本形训练与放松练习的来源。"]
+
+- slug: gertrud-grunow
+  t: person/educator
+  zh: 格特鲁德·格鲁诺
+  en: Gertrud Grunow
+  role: actor
+  dz: 1919 年应伊顿之邀在包豪斯开设「和声理论」课程，以音乐与放松技术开发创造力。
+  de: Taught the Bauhaus "theory of harmony" course from 1919.
+  c:
+  - [履历, 1919 年应伊顿之邀在包豪斯开设「和声理论」课程。", S2, 18]
+  - [方法, 该课程以音乐与放松技术提升学生的创造力。", S2, 19]
+  r:
+  - [taught_at, bauhaus, S2, 18, "1919 年起开设和声理论。"]
+  - [invited_by, johannes-itten, S2, 18, "应伊顿之邀。"]
+
+- slug: georg-muche
+  t: person/painter
+  zh: 格奥尔格·穆赫
+  en: Georg Muche
+  role: actor
+  dz: 1920 年应伊顿之邀加入包豪斯，后改宗 Mazdaznan。
+  de: Joined the Bauhaus in 1920 at Itten's invitation.
+  c:
+  - [履历, 1920 年应伊顿之邀加入包豪斯。", S2, 20]
+  - [信仰, 为改宗 Mazdaznan 的学生之一，其事成为伊顿与格罗皮乌斯冲突的一部分。", S2, 26]
+  r:
+  - [taught_at, bauhaus, S2, 20, "1920 年受邀加入。"]
+  - [invited_by, johannes-itten, S2, 20, "应伊顿之邀。"]
+
+- slug: ernst-schneider
+  t: person/educator
+  zh: 恩斯特·施奈德
+  en: Ernst Schneider
+  role: context
+  dz: 伯尔尼霍夫维尔师范学院教师，其「不个别纠错」原则成为伊顿教学法的核心。
+  de: Teacher at the Bern-Hofwil academy whose principles shaped Itten's method.
+  c:
+  - [身份, 伯尔尼霍夫维尔师范学院教师。", S2, 8]
+  - [影响, 伊顿在此随其学习，此经历对伊顿日后在包豪斯任师傅具奠基意义；伊顿采纳其「不个别纠正学生创作」的原则。", S2, [8, 9]]
+  r:
+  - [teacher_of, johannes-itten, S2, 8, "伊顿在此受教。"]
+
+- slug: william-johnstone
+  t: person/painter
+  zh: 威廉·约翰斯通
+  en: William Johnstone
+  role: context
+  dz: 英国画家与教师，在其推动下包豪斯式「Basic Design」基础课程进入英国艺术学校体系。
+  de: British painter and teacher through whom Bauhaus-derived Basic Design entered British art schools.
+  c:
+  - [影响, 主要在其影响下，受包豪斯影响的「Basic Design」基础课程被引入坎伯韦尔艺术学院与中央艺术与设计学校，并由此扩散至全国艺术学校，1960 年代初普及。", S1, 39]
+  r:
+  - [influenced, basic-design, S1, 39, "推动其进入英国艺术学校体系。"]
+
+- slug: john-andrew-rice
+  t: person/educator
+  zh: 约翰·安德鲁·赖斯
+  en: John Andrew Rice
+  role: actor
+  dz: 黑山学院创办人之一，1933 年因拒签效忠誓词被罗林斯学院解职。
+  de: Co-founder of Black Mountain College, dismissed from Rollins College in 1933.
+  c:
+  - [履历, 1933 年与西奥多·德赖尔、弗雷德里克·乔治亚、拉尔夫·朗斯伯里共同创办黑山学院；四人因拒签效忠誓词被罗林斯学院解职，该事件成为学术自由的标志性案例。", S8, [3, 6]]
+  r:
+  - [founder_of, black-mountain-college, S8, 3, "1933 年创办。"]
+
+- slug: anni-albers
+  t: person/craftsperson
+  zh: 安妮·阿尔伯斯
+  en: Anni Albers
+  role: actor
+  dz: 纺织艺术家，包豪斯学员，后在黑山学院教授织造与纺织品设计。
+  de: Textile artist who taught weaving at Black Mountain College.
+  c:
+  - [身份, 纺织艺术家，包豪斯学员，1925 年与约瑟夫·阿尔伯斯结婚。", S5, 6]
+  - [履历, 随夫赴美后，在黑山学院教授织造与纺织品设计。", S8, 8]
+  r:
+  - [taught_at, black-mountain-college, S8, 8, "教授织造与纺织品设计。"]
+  - [married, josef-albers, S5, 6, "1925 年结婚。"]
+
+- slug: walter-paepcke
+  t: person/industrialist
+  zh: 瓦尔特·佩普克
+  en: Walter Paepcke
+  role: actor
+  loc: 芝加哥
+  dz: 美国容器公司董事长，1937 年邀请莫霍利-纳吉赴芝加哥创办新包豪斯，并在其关闭后继续资助。
+  de: Chairman of the Container Corporation of America who brought Moholy-Nagy to Chicago.
+  c:
+  - [身份, 美国容器公司（Container Corporation of America）董事长。", S3, 19]
+  - [履历, 1937 年邀请莫霍利-纳吉赴芝加哥创办新包豪斯；1938 年该校因经费关闭后，在其持续支持下于 1939 年 2 月以芝加哥设计学校复校。", S3, [19, 20]]
+  r:
+  - [invited, laszlo-moholy-nagy, S3, 19, "1937 年邀请其赴芝加哥。"]
+
+- slug: lilly-reich
+  t: person/designer
+  zh: 莉莉·赖希
+  en: Lilly Reich
+  role: actor
+  dz: 1920 年成为德意志制造联盟首位女性理事（Director）。
+  de: First female director of the Deutscher Werkbund, 1920.
+  c:
+  - [履历, 1920 年成为德意志制造联盟首位女性理事（Director）。", S6, 15]
+  r:
+  - [member_of, deutscher-werkbund, S6, 15, "1920 年任理事。"]

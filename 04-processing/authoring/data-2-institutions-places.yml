@@ -1,0 +1,245 @@
+# 语义著录 · 机构与地点
+entities:
+- slug: bauhaus
+  t: institution/school
+  zh: 包豪斯（国立包豪斯学校）
+  en: Staatliches Bauhaus
+  role: subject
+  loc: 德绍
+  dz: 1919–1933 年间存在于魏玛、德绍、柏林三地的德国艺术学校，试图以手工艺与工业生产结合重构设计教育。
+  de: The German art school that operated from 1919 to 1933 and redefined design education.
+  c:
+  - [机构性质, 德国艺术学校，1919–1933 年间运作，结合手工艺与纯艺术；其设计方法试图把个人艺术视野与批量生产原则、功能要求统一起来。", S1, [2, 3]]
+  - [成立, 1919 年由建筑师瓦尔特·格罗皮乌斯在魏玛创立。", S1, 4]
+  - [内涵, 其立校理念是创造「总体艺术作品」，使一切艺术最终汇合。", S1, 5]
+  - [沿革, 三城三阶段：魏玛 1919–1925、德绍 1925–1932、柏林 1932–1933。", S1, 9]
+  - [沿革, 三任建筑师校长：格罗皮乌斯 1919–1928、迈耶 1928–1930、密斯·凡德罗 1930–1933。", S1, 10]
+  - [经费, 由社会民主党控制的图林根州政府资助。", S1, 40]
+  - [职能, 发行名为《包豪斯》的杂志，并出版「包豪斯丛书」。", S1, 41]
+  - [终止, 1933 年在纳粹政权的压力下由校方领导层自行关闭。", S1, [10, 34]]
+  - [语境, 迁址与换帅导致重心、技术、师资与政治立场不断变动；例如陶艺工坊在迁往德绍时被停办，尽管它曾是重要的收入来源。", S1, [13, 14]]
+  r:
+  - [located_in, weimar, S1, 4, "1919 年创立于魏玛。"]
+  - [published, bauhaus-magazine, S1, 41, "发行同名杂志。"]
+  - [published, bauhausbucher, S1, 41, "出版包豪斯丛书。"]
+  - [institutionalizes, vorkurs, S1, 18, "以预备课程作为入门制度。"]
+  - [applies, workshop-double-mastery, S5, 16, "形式师傅与技艺师傅配对。"]
+  - [exemplifies, bauhaus-style, S1, 6, "其风格成为现代设计最具影响力的潮流之一。"]
+  - [succeeded_by, new-bauhaus-chicago, S3, 19, "1937 年以「新包豪斯」名义在芝加哥重建。"]
+  - [succeeded_by, hfg-ulm, S1, 53, "1953 年在乌尔姆延续其传统。"]
+
+- slug: deutscher-werkbund
+  t: institution/association
+  zh: 德意志制造联盟
+  en: Deutscher Werkbund
+  role: subject
+  loc: 慕尼黑
+  dz: 1907 年成立的德国艺术家、建筑师、设计师与工业家联合组织，是包豪斯之前制度性整合工艺与工业的关键机构。
+  de: The 1907 German association that first institutionalised the union of craft and industry.
+  c:
+  - [机构性质, 1907 年成立的德国艺术家、建筑师、设计师与工业家联合组织。", S6, 2]
+  - [职能, 最初目的是建立产品制造商与设计专业者的伙伴关系，以提升德国企业在全球市场的竞争力。", S6, 4]
+  - [主张, 与其说是艺术运动，不如说是国家支持的努力：整合传统手工艺与工业批量生产技术，使德国在与英美竞争中取得立足点。", S6, 5]
+  - [格言, 「Vom Sofakissen zum Städtebau」（从沙发靠垫到城市建设），标示其关切范围。", S6, 6]
+  - [成立, 1907 年由奥尔布里希、彼得·贝伦斯、里默施密德、布鲁诺·保罗等人在慕尼黑、由穆特修斯推动成立。", S6, 7]
+  - [规模, "初创时为十二位建筑师与十二家企业；至 1914 年有会员 1,870 人，包括博物馆馆长。", S6, [9, 12]]
+  - [沿革, 存在至 1934 年宣告解散，二战后于 1950 年重建。", S6, [7, 17]]
+  r:
+  - [contributed_to, bauhaus, S6, 3, "被视为包豪斯创立前的重要环节。"]
+  - [located_in, munich, S6, 7, "1907 年成立于慕尼黑。"]
+
+- slug: hfg-ulm
+  t: institution/school
+  zh: 乌尔姆设计学院
+  en: Hochschule für Gestaltung Ulm
+  role: subject
+  loc: 乌尔姆
+  dz: 1953–1968 年运作的德国设计学院，先承接包豪斯传统，后转向系统思维与符号学，即「乌尔姆模式」。
+  de: The 1953–1968 German design school that carried the Bauhaus tradition into systems thinking.
+  c:
+  - [机构性质, 位于德国乌尔姆的设计学院。", S7, 2]
+  - [成立, 1953 年由 Inge Aicher-Scholl、Otl Aicher 与 Max Bill 创办，比尔为包豪斯出身的首任校长。", S7, 3]
+  - [职能, 1953–1968 年间设产品设计、视觉传达、工业化建筑、信息与电影制作四系，推行渐进的设计方法。", S7, 6]
+  - [主张, 以超越包豪斯「艺术—工艺—技术」整合的整体性、多学科视野获得国际声誉，把社会学、心理学、政治学、经济学、哲学与系统思维同美学、技术并置。", S7, [4, 5]]
+  - [沿革, 1956 年比尔辞职后，在马尔多纳多主导下放弃「艺术家」取向，提出作为「操作科学」的教育哲学。", S7, [12, 15]]
+  - [终止, 在议会要求其并入乌尔姆工程学校的动议失败后，联邦补贴被取消；同年 11 月州议会表决撤销全部资助，学校在抗议中关闭。", S7, [20, 21]]
+  - [语境, 其源头可追溯至肖尔兄妹基金会的倡议。", S7, 8]
+  r:
+  - [located_in, ulm, S7, 2, "位于乌尔姆。"]
+  - [succeeded_institution, bauhaus, S1, 53, "在包豪斯传统中创办。"]
+  - [institutionalizes, vorkurs, S7, 18, "第一年仍设基础设计课程。"]
+  - [part_of, scholl-foundation, S7, 8, "源自肖尔兄妹基金会倡议。"]
+
+- slug: black-mountain-college
+  t: institution/university
+  zh: 黑山学院
+  en: Black Mountain College
+  role: subject
+  loc: 北卡罗来纳州黑山
+  dz: 1933–1957 年运作的美国私立文理学院，因接纳包豪斯流亡艺术家而成为包豪斯教学法在美中转站。
+  de: The 1933–1957 American college that received Bauhaus émigrés and their pedagogy.
+  c:
+  - [机构性质, 位于美国北卡罗来纳州黑山的私立文理学院。", S8, 2]
+  - [成立, 1933 年由约翰·安德鲁·赖斯、西奥多·德赖尔等人创办。", S8, 3]
+  - [主张, 以约翰·杜威的教育哲学为组织原则，强调整体性学习，并把艺术置于博雅教育的中心。", S8, 4]
+  - [终止, 1957 年因经费问题关闭。", S8, 5]
+  - [语境, 1933 年纳粹关闭包豪斯后，该校许多教员离开欧洲赴美，其中一批落户黑山，最著名者为被选去主持艺术课程的约瑟夫·阿尔伯斯及其教授织造与纺织品设计的妻子安妮。", S8, [7, 8]]
+  r:
+  - [applies, materials-and-form-course, S8, 10, "阿尔伯斯主持的材料与形式课程为仅有的两项必修之一。"]
+  - [had_teacher, josef-albers, S8, 8, "被选去主持艺术课程。"]
+  - [had_teacher, anni-albers, S8, 8, "教授织造与纺织品设计。"]
+
+- slug: munich
+  t: place/city
+  zh: 慕尼黑
+  en: Munich
+  role: context
+  dz: 德意志制造联盟 1907 年的成立地。
+  de: Where the Deutscher Werkbund was founded in 1907.
+  c:
+  - [沿革, 德意志制造联盟 1907 年在此成立。", S6, 7]
+  r:
+  - [contains, deutscher-werkbund, S6, 7, "1907 年成立地。"]
+
+- slug: new-bauhaus-chicago
+  t: institution/school
+  zh: 新包豪斯／芝加哥设计学院
+  en: New Bauhaus / Institute of Design
+  role: subject
+  loc: 芝加哥
+  dz: 1937 年莫霍利-纳吉在芝加哥创办的设计学校，1949 年并入伊利诺伊理工学院，为美国首个设设计博士的机构。
+  de: Moholy-Nagy's Chicago school, later the Institute of Design at IIT.
+  c:
+  - [成立, 1937 年莫霍利-纳吉在芝加哥创办并任创校校长。", S3, 19]
+  - [沿革, 1938 年因经费困难关闭；1939 年 2 月以「芝加哥设计学校」复校。", S3, 20]
+  - [沿革, 1944 年改称设计学院；1949 年并入伊利诺伊理工学院，成为美国首个可授予设计博士学位的机构。", S3, 21]
+  r:
+  - [located_in, chicago, S3, 19, "设于芝加哥。"]
+  - [succeeded_institution, bauhaus, S3, 19, "以「新包豪斯」名义承接。"]
+  - [directed_by, laszlo-moholy-nagy, S3, 19, "莫霍利-纳吉任创校校长。"]
+
+- slug: scholl-foundation
+  t: institution/foundation
+  zh: 肖尔兄妹基金会
+  en: Geschwister-Scholl-Stiftung
+  role: actor
+  dz: 1950 年由 Inge Scholl 创设的基金会，纪念 1943 年被纳粹处死的肖尔兄妹，是乌尔姆设计学院的组织源头。
+  de: The foundation created in 1950 in memory of the Scholl siblings, from which the HfG Ulm arose.
+  c:
+  - [成立, 1950 年由 Inge Scholl 创设，纪念其兄妹索菲与汉斯·肖尔——1943 年被纳粹处死的「白玫瑰」抵抗组织成员。", S7, 9]
+  r:
+  - [has_part, hfg-ulm, S7, 8, "乌尔姆设计学院源于其倡议。"]
+
+- slug: harvard-gsd
+  t: institution/university
+  zh: 哈佛大学设计研究生院
+  en: Harvard Graduate School of Design
+  role: context
+  loc: 麻省剑桥
+  dz: 格罗皮乌斯与布罗伊尔 1937 年后的任教机构，包豪斯教学法进入美国建筑教育的主要通道。
+  de: Where Gropius and Breuer taught from 1937, the main channel of Bauhaus pedagogy into US architectural education.
+  c:
+  - [职能, 1937–1952 年格罗皮乌斯在此任教，并于 1938 年起任建筑系主任至 1952 年退休。", S4, [23, 24]]
+  - [职能, 布罗伊尔随格罗皮乌斯同赴该校任教，二人合作多个项目。", S4, 23]
+  r:
+  - [had_teacher, walter-gropius, S4, 23, "1937–1952 年。"]
+  - [had_teacher, marcel-breuer, S4, 23, "1937 年起。"]
+
+- slug: yale-university
+  t: institution/university
+  zh: 耶鲁大学
+  en: Yale University
+  role: context
+  loc: 纽黑文
+  dz: 阿尔伯斯 1950 年起主持设计系，包豪斯基础课程进入美国大学设计教育的第二站。
+  de: Where Albers headed the design department from 1950.
+  c:
+  - [职能, 1950 年阿尔伯斯赴该校主持设计系，对平面设计课程贡献显著。", S5, [8, 19]]
+  r:
+  - [had_teacher, josef-albers, S5, 19, "1950 年起主持设计系。"]
+
+- slug: weimar
+  t: place/city
+  zh: 魏玛
+  en: Weimar
+  role: context
+  dz: 德国图林根州城市，包豪斯 1919–1925 年校址。
+  de: The Thuringian city where the Bauhaus operated from 1919 to 1925.
+  c:
+  - [行政归属, 德国图林根州城市；包豪斯在此获得社民党控制的州政府支持。", S1, 40]
+  - [沿革, 包豪斯 1919–1925 年设于此。", S1, 9]
+  r:
+  - [contains, bauhaus, S1, 9, "1919–1925 年校址。"]
+
+- slug: dessau
+  t: place/city
+  zh: 德绍
+  en: Dessau
+  role: context
+  dz: 包豪斯 1925–1932 年校址，格罗皮乌斯设计的校舍与迈耶的公寓楼均在此。
+  de: The Bauhaus's second home, 1925–1932.
+  c:
+  - [沿革, 包豪斯 1925 年迁此，新设施于 1926 年末落成。", S1, [9, 28]]
+  - [沿革, 1932 年纳粹党接管安哈尔特自由州地方政府后，德绍校区被关闭。", S1, 17]
+  r:
+  - [contains, bauhaus, S1, 28, "1925 年迁入。"]
+  - [contains, bauhaus-dessau-building, S4, 18, "1925–1926 年建造。"]
+
+- slug: berlin
+  t: place/city
+  zh: 柏林
+  en: Berlin
+  role: context
+  dz: 包豪斯 1932–1933 年的最后校址，密斯自费租用废弃工厂。
+  de: The Bauhaus's last site, 1932–1933.
+  c:
+  - [沿革, 1932 年末密斯自费租下 Birkbusch 街 49 号废弃工厂作为新校舍；1933 年盖世太保将其关闭。", S1, [9, 32, 33]]
+  r:
+  - [contains, bauhaus, S1, 32, "1932 年末租用工厂作校舍。"]
+
+- slug: bernau
+  t: place/site
+  zh: 贝尔瑙
+  en: Bernau bei Berlin
+  role: context
+  dz: 柏林近郊，ADGB 工会学校所在地，迈耶任内两项重要委托之一。
+  de: Site of the ADGB Trade Union School near Berlin.
+  c:
+  - [沿革, 位于柏林附近，迈耶任内为包豪斯带来的 ADGB 工会学校建于此处，至今尚存。", S1, 29]
+  r:
+  - [contains, adgb-trade-union-school, S1, 29, "校址所在。"]
+
+- slug: tel-aviv
+  t: place/city
+  zh: 特拉维夫
+  en: Tel Aviv
+  role: context
+  dz: 犹太包豪斯建筑师移民所建「白城」，拥有全球密度最高的包豪斯国际建筑。
+  de: The "White City" with the world's highest concentration of Bauhaus international architecture.
+  c:
+  - [语境, 众多犹太包豪斯建筑师移民至此，使特拉维夫白城拥有世界上密度最高的包豪斯国际建筑。", S1, 12]
+  r: []
+
+- slug: ulm
+  t: place/city
+  zh: 乌尔姆
+  en: Ulm
+  role: context
+  dz: 德国城市，乌尔姆设计学院所在地。
+  de: The German city that hosted the HfG Ulm.
+  c:
+  - [沿革, 德国城市，乌尔姆设计学院设于此。", S7, 2]
+  r:
+  - [contains, hfg-ulm, S7, 2, "学院所在地。"]
+
+- slug: chicago
+  t: place/city
+  zh: 芝加哥
+  en: Chicago
+  role: context
+  dz: 莫霍利-纳吉 1937 年后重建包豪斯事业的美国城市。
+  de: Where Moholy-Nagy rebuilt the Bauhaus project from 1937.
+  c:
+  - [沿革, 1937 年莫霍利-纳吉移居芝加哥创办新包豪斯；1946 年 11 月 24 日卒于此。", S3, [10, 19]]
+  r:
+  - [contains, new-bauhaus-chicago, S3, 19, "新包豪斯设于此。"]

@@ -1,0 +1,2329 @@
+# 证据行级判读（evidence_id → claim_ids / stance / support_review）
+evd-walter-gropius-001:
+  claim_ids:
+  - claim-c389ad9ecb506bf9
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 2 行逐字支持该陈述。
+evd-walter-gropius-002:
+  claim_ids:
+  - claim-ffbab181175418dd
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 7 行逐字支持该陈述。
+evd-walter-gropius-003:
+  claim_ids:
+  - claim-500f070d6cb0e008
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 2 行逐字支持该陈述。
+evd-walter-gropius-004:
+  claim_ids:
+  - claim-0b043685ccecc3b5
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 8 行逐字支持该陈述。
+evd-walter-gropius-005:
+  claim_ids:
+  - claim-dcc364994ff1b442
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 10 行逐字支持该陈述。
+evd-walter-gropius-006:
+  claim_ids:
+  - claim-bfb502006e3e4f8e
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 11 行逐字支持该陈述。
+evd-walter-gropius-007:
+  claim_ids:
+  - claim-bfb502006e3e4f8e
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 12 行逐字支持该陈述。
+evd-walter-gropius-008:
+  claim_ids:
+  - claim-c5db134b480f86f3
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 15 行逐字支持该陈述。
+evd-walter-gropius-009:
+  claim_ids:
+  - claim-c5db134b480f86f3
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 16 行逐字支持该陈述。
+evd-walter-gropius-010:
+  claim_ids:
+  - claim-579ebe7451040c75
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 17 行逐字支持该陈述。
+evd-walter-gropius-011:
+  claim_ids:
+  - claim-53a516d961d1c42f
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 18 行逐字支持该陈述。
+evd-walter-gropius-012:
+  claim_ids:
+  - claim-23acf87993cebac3
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 19 行逐字支持该陈述。
+evd-walter-gropius-013:
+  claim_ids:
+  - claim-360357c7d931065d
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 20 行逐字支持该陈述。
+evd-walter-gropius-014:
+  claim_ids:
+  - claim-360357c7d931065d
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 21 行逐字支持该陈述。
+evd-walter-gropius-015:
+  claim_ids:
+  - claim-efca87a6ce2486f4
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 22 行逐字支持该陈述。
+evd-walter-gropius-016:
+  claim_ids:
+  - claim-efca87a6ce2486f4
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 23 行逐字支持该陈述。
+evd-walter-gropius-017:
+  claim_ids:
+  - claim-efca87a6ce2486f4
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 24 行逐字支持该陈述。
+evd-walter-gropius-018:
+  claim_ids:
+  - claim-33e1eb07e4829cdb
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 6 行逐字支持该陈述。
+evd-johannes-itten-001:
+  claim_ids:
+  - claim-cd17cd8b3462b0f1
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 2 行逐字支持该陈述。
+evd-johannes-itten-002:
+  claim_ids:
+  - claim-177b02985ffd7060
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 4 行逐字支持该陈述。
+evd-johannes-itten-003:
+  claim_ids:
+  - claim-a30d0c193e3bb936
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 2 行逐字支持该陈述。
+evd-johannes-itten-004:
+  claim_ids:
+  - claim-9661751a275f40b2
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 5 行逐字支持该陈述。
+evd-johannes-itten-005:
+  claim_ids:
+  - claim-9661751a275f40b2
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 6 行逐字支持该陈述。
+evd-johannes-itten-006:
+  claim_ids:
+  - claim-67ece9e156b7da85
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 8 行逐字支持该陈述。
+evd-johannes-itten-007:
+  claim_ids:
+  - claim-fec10040e873b8a0
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 9 行逐字支持该陈述。
+evd-johannes-itten-008:
+  claim_ids:
+  - claim-fec10040e873b8a0
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 10 行逐字支持该陈述。
+evd-johannes-itten-009:
+  claim_ids:
+  - claim-702764c8f6f896a9
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 12 行逐字支持该陈述。
+evd-johannes-itten-010:
+  claim_ids:
+  - claim-702764c8f6f896a9
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 14 行逐字支持该陈述。
+evd-johannes-itten-011:
+  claim_ids:
+  - claim-e0403b7f88d61cc8
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 15 行逐字支持该陈述。
+evd-johannes-itten-012:
+  claim_ids:
+  - claim-f7bee15245cfe5e3
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 16 行逐字支持该陈述。
+evd-johannes-itten-013:
+  claim_ids:
+  - claim-f7bee15245cfe5e3
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 17 行逐字支持该陈述。
+evd-johannes-itten-014:
+  claim_ids:
+  - claim-2a0e898bd91a5fdc
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 27 行逐字支持该陈述。
+evd-johannes-itten-015:
+  claim_ids:
+  - claim-cbe8f03c699bdff5
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 24 行逐字支持该陈述。
+evd-johannes-itten-016:
+  claim_ids:
+  - claim-cbe8f03c699bdff5
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 25 行逐字支持该陈述。
+evd-johannes-itten-017:
+  claim_ids:
+  - claim-f211017534a620de
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 28 行逐字支持该陈述。
+evd-laszlo-moholy-nagy-001:
+  claim_ids:
+  - claim-88b503ffe8027599
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S3 第 2 行逐字支持该陈述。
+evd-laszlo-moholy-nagy-002:
+  claim_ids:
+  - claim-88b503ffe8027599
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S3 第 3 行逐字支持该陈述。
+evd-laszlo-moholy-nagy-003:
+  claim_ids:
+  - claim-3859884eafaf4cbe
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S3 第 8 行逐字支持该陈述。
+evd-laszlo-moholy-nagy-004:
+  claim_ids:
+  - claim-00ecc9a6fdb119c2
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S3 第 10 行逐字支持该陈述。
+evd-laszlo-moholy-nagy-005:
+  claim_ids:
+  - claim-5c1bfd9875cf6dc9
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S3 第 11 行逐字支持该陈述。
+evd-laszlo-moholy-nagy-006:
+  claim_ids:
+  - claim-d017874c9a738cd0
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S3 第 12 行逐字支持该陈述。
+evd-laszlo-moholy-nagy-007:
+  claim_ids:
+  - claim-76c290e3c1020d44
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S3 第 13 行逐字支持该陈述。
+evd-laszlo-moholy-nagy-008:
+  claim_ids:
+  - claim-3055506e0f3c3bf4
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S3 第 14 行逐字支持该陈述。
+evd-laszlo-moholy-nagy-009:
+  claim_ids:
+  - claim-ea5c508862cc55bf
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S3 第 16 行逐字支持该陈述。
+evd-laszlo-moholy-nagy-010:
+  claim_ids:
+  - claim-ecb4564cea316ab5
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S3 第 17 行逐字支持该陈述。
+evd-laszlo-moholy-nagy-011:
+  claim_ids:
+  - claim-3602d53e55e591bd
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S3 第 18 行逐字支持该陈述。
+evd-laszlo-moholy-nagy-012:
+  claim_ids:
+  - claim-e2a219bdf8d66c6a
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S3 第 19 行逐字支持该陈述。
+evd-laszlo-moholy-nagy-013:
+  claim_ids:
+  - claim-de6c70babc5ab771
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S3 第 20 行逐字支持该陈述。
+evd-laszlo-moholy-nagy-014:
+  claim_ids:
+  - claim-de6c70babc5ab771
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S3 第 21 行逐字支持该陈述。
+evd-josef-albers-001:
+  claim_ids:
+  - claim-9f886ea56c9ecd90
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S5 第 2 行逐字支持该陈述。
+evd-josef-albers-002:
+  claim_ids:
+  - claim-46c8ff3412eecf48
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S5 第 3 行逐字支持该陈述。
+evd-josef-albers-003:
+  claim_ids:
+  - claim-46c8ff3412eecf48
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S5 第 10 行逐字支持该陈述。
+evd-josef-albers-004:
+  claim_ids:
+  - claim-2ab94181a5d44d85
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S5 第 2 行逐字支持该陈述。
+evd-josef-albers-005:
+  claim_ids:
+  - claim-9983701d59b73af9
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S5 第 5 行逐字支持该陈述。
+evd-josef-albers-006:
+  claim_ids:
+  - claim-9983701d59b73af9
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S5 第 12 行逐字支持该陈述。
+evd-josef-albers-007:
+  claim_ids:
+  - claim-9983701d59b73af9
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S5 第 13 行逐字支持该陈述。
+evd-josef-albers-008:
+  claim_ids:
+  - claim-c45dd2f5710f307c
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S5 第 14 行逐字支持该陈述。
+evd-josef-albers-009:
+  claim_ids:
+  - claim-70e5c797cbcae8d2
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S5 第 6 行逐字支持该陈述。
+evd-josef-albers-010:
+  claim_ids:
+  - claim-70e5c797cbcae8d2
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S5 第 15 行逐字支持该陈述。
+evd-josef-albers-011:
+  claim_ids:
+  - claim-1eeeee8047b4fa3a
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S5 第 7 行逐字支持该陈述。
+evd-josef-albers-012:
+  claim_ids:
+  - claim-1eeeee8047b4fa3a
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S5 第 17 行逐字支持该陈述。
+evd-josef-albers-013:
+  claim_ids:
+  - claim-1eeeee8047b4fa3a
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S5 第 18 行逐字支持该陈述。
+evd-josef-albers-014:
+  claim_ids:
+  - claim-e90b608836015f01
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S5 第 8 行逐字支持该陈述。
+evd-josef-albers-015:
+  claim_ids:
+  - claim-e90b608836015f01
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S5 第 19 行逐字支持该陈述。
+evd-josef-albers-016:
+  claim_ids:
+  - claim-8d6780b2456dd461
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S5 第 9 行逐字支持该陈述。
+evd-josef-albers-017:
+  claim_ids:
+  - claim-8d6780b2456dd461
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S5 第 20 行逐字支持该陈述。
+evd-josef-albers-018:
+  claim_ids:
+  - claim-8d6780b2456dd461
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S5 第 21 行逐字支持该陈述。
+evd-josef-albers-019:
+  claim_ids:
+  - claim-088e127627445184
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S5 第 22 行逐字支持该陈述。
+evd-josef-albers-020:
+  claim_ids:
+  - claim-088e127627445184
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S5 第 23 行逐字支持该陈述。
+evd-josef-albers-021:
+  claim_ids:
+  - claim-088e127627445184
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S5 第 24 行逐字支持该陈述。
+evd-paul-klee-001:
+  claim_ids:
+  - claim-c34dc0e7476642e6
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 8 行逐字支持该陈述。
+evd-paul-klee-002:
+  claim_ids:
+  - claim-7d0f53674cc3f8c3
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 20 行逐字支持该陈述。
+evd-paul-klee-003:
+  claim_ids:
+  - claim-a3c472ffaad528bc
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S5 第 16 行逐字支持该陈述。
+evd-paul-klee-004:
+  claim_ids:
+  - claim-726ba5e38a65cde8
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S3 第 12 行逐字支持该陈述。
+evd-wassily-kandinsky-001:
+  claim_ids:
+  - claim-2083e7cfbf87dad7
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 8 行逐字支持该陈述。
+evd-wassily-kandinsky-002:
+  claim_ids:
+  - claim-5830a0f67e3cae99
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 22 行逐字支持该陈述。
+evd-wassily-kandinsky-003:
+  claim_ids:
+  - claim-dc9c1f0e9f3218d4
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 22 行逐字支持该陈述。
+evd-lyonel-feininger-001:
+  claim_ids:
+  - claim-a7b44c13709d1394
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 3 行逐字支持该陈述。
+evd-gerhard-marcks-001:
+  claim_ids:
+  - claim-bd69d810bb351405
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 3 行逐字支持该陈述。
+evd-gunta-stolzl-001:
+  claim_ids:
+  - claim-829a0215d1e9ac95
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 8 行逐字支持该陈述。
+evd-gunta-stolzl-002:
+  claim_ids:
+  - claim-e0066d0ea0d47ab9
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 23 行逐字支持该陈述。
+evd-hannes-meyer-001:
+  claim_ids:
+  - claim-f1d01ccd31962e9b
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 29 行逐字支持该陈述。
+evd-hannes-meyer-002:
+  claim_ids:
+  - claim-455c5c8699fe5917
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 29 行逐字支持该陈述。
+evd-hannes-meyer-003:
+  claim_ids:
+  - claim-73c4fde658f0b79f
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 30 行逐字支持该陈述。
+evd-ludwig-mies-van-der-rohe-001:
+  claim_ids:
+  - claim-287ae0dabb67294f
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 10 行逐字支持该陈述。
+evd-ludwig-mies-van-der-rohe-002:
+  claim_ids:
+  - claim-7c67b9ef7115f886
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 9 行逐字支持该陈述。
+evd-ludwig-mies-van-der-rohe-003:
+  claim_ids:
+  - claim-0be2da9e84b63d26
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S6 第 14 行逐字支持该陈述。
+evd-ludwig-mies-van-der-rohe-004:
+  claim_ids:
+  - claim-c3d1ac8e97565b82
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 15 行逐字支持该陈述。
+evd-ludwig-mies-van-der-rohe-005:
+  claim_ids:
+  - claim-c3d1ac8e97565b82
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 16 行逐字支持该陈述。
+evd-ludwig-mies-van-der-rohe-006:
+  claim_ids:
+  - claim-a61261b7cca31478
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 32 行逐字支持该陈述。
+evd-ludwig-mies-van-der-rohe-007:
+  claim_ids:
+  - claim-b0a127cf4141fe78
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 33 行逐字支持该陈述。
+evd-ludwig-mies-van-der-rohe-008:
+  claim_ids:
+  - claim-b0a127cf4141fe78
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 34 行逐字支持该陈述。
+evd-marcel-breuer-001:
+  claim_ids:
+  - claim-d82887ba0216eba5
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 48 行逐字支持该陈述。
+evd-marcel-breuer-002:
+  claim_ids:
+  - claim-d82887ba0216eba5
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 49 行逐字支持该陈述。
+evd-marcel-breuer-003:
+  claim_ids:
+  - claim-137f888caeabe839
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 23 行逐字支持该陈述。
+evd-max-bill-001:
+  claim_ids:
+  - claim-9dafda7f86f02655
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S7 第 3 行逐字支持该陈述。
+evd-max-bill-002:
+  claim_ids:
+  - claim-72d46b9fd34469fb
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S7 第 11 行逐字支持该陈述。
+evd-max-bill-003:
+  claim_ids:
+  - claim-1181a761417239ba
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S7 第 12 行逐字支持该陈述。
+evd-max-bill-004:
+  claim_ids:
+  - claim-2be373af8efa468c
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S7 第 13 行逐字支持该陈述。
+evd-tomas-maldonado-001:
+  claim_ids:
+  - claim-fec30463a8c267ea
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S7 第 14 行逐字支持该陈述。
+evd-tomas-maldonado-002:
+  claim_ids:
+  - claim-7af9fe106a88c5cb
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S7 第 15 行逐字支持该陈述。
+evd-tomas-maldonado-003:
+  claim_ids:
+  - claim-f6e8f3f936bf4ef1
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S7 第 19 行逐字支持该陈述。
+evd-otl-aicher-001:
+  claim_ids:
+  - claim-1baa84f0672eb1dd
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S7 第 3 行逐字支持该陈述。
+evd-inge-aicher-scholl-001:
+  claim_ids:
+  - claim-c4e82d6ee8b4cac0
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S7 第 9 行逐字支持该陈述。
+evd-inge-aicher-scholl-002:
+  claim_ids:
+  - claim-97a4deb3968cc8a8
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S7 第 3 行逐字支持该陈述。
+evd-peter-behrens-001:
+  claim_ids:
+  - claim-a27f1c163f29d055
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 8 行逐字支持该陈述。
+evd-peter-behrens-002:
+  claim_ids:
+  - claim-fcb156e343d70821
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S6 第 7 行逐字支持该陈述。
+evd-peter-behrens-003:
+  claim_ids:
+  - claim-12caa9d9b6b129bb
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 8 行逐字支持该陈述。
+evd-peter-behrens-004:
+  claim_ids:
+  - claim-12caa9d9b6b129bb
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 9 行逐字支持该陈述。
+evd-hermann-muthesius-001:
+  claim_ids:
+  - claim-ec862d907a18f2be
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S6 第 7 行逐字支持该陈述。
+evd-hermann-muthesius-002:
+  claim_ids:
+  - claim-ee6c1948c82644f2
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S6 第 8 行逐字支持该陈述。
+evd-henry-van-de-velde-001:
+  claim_ids:
+  - claim-d55b714710653f99
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S6 第 11 行逐字支持该陈述。
+evd-henry-van-de-velde-002:
+  claim_ids:
+  - claim-e48d6e95be639685
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S6 第 13 行逐字支持该陈述。
+evd-henry-van-de-velde-003:
+  claim_ids:
+  - claim-31ee1d400bfc150f
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 15 行逐字支持该陈述。
+evd-adolf-meyer-001:
+  claim_ids:
+  - claim-f9879faf7f5b2af1
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 10 行逐字支持该陈述。
+evd-adolf-meyer-002:
+  claim_ids:
+  - claim-c986ee45f22fc157
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 11 行逐字支持该陈述。
+evd-adolf-meyer-003:
+  claim_ids:
+  - claim-c986ee45f22fc157
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 12 行逐字支持该陈述。
+evd-mart-stam-001:
+  claim_ids:
+  - claim-97b68c1870fb9d0b
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 50 行逐字支持该陈述。
+evd-mart-stam-002:
+  claim_ids:
+  - claim-892b74e224b68142
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 51 行逐字支持该陈述。
+evd-mart-stam-003:
+  claim_ids:
+  - claim-748e87883345c4f9
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 50 行逐字支持该陈述。
+evd-mart-stam-004:
+  claim_ids:
+  - claim-748e87883345c4f9
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 51 行逐字支持该陈述。
+evd-friedrich-froebel-001:
+  claim_ids:
+  - claim-b0115e85def0572a
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 6 行逐字支持该陈述。
+evd-friedrich-froebel-002:
+  claim_ids:
+  - claim-c792cf80504da3e3
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 6 行逐字支持该陈述。
+evd-franz-cizek-001:
+  claim_ids:
+  - claim-2a9caa94f265d1fa
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 19 行逐字支持该陈述。
+evd-franz-cizek-002:
+  claim_ids:
+  - claim-9cd4c9dc36e5759f
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 12 行逐字支持该陈述。
+evd-adolf-holzel-001:
+  claim_ids:
+  - claim-447afe6de69f9afa
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 14 行逐字支持该陈述。
+evd-adolf-holzel-002:
+  claim_ids:
+  - claim-f4c756b736a3855c
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 21 行逐字支持该陈述。
+evd-adolf-holzel-003:
+  claim_ids:
+  - claim-f4c756b736a3855c
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 22 行逐字支持该陈述。
+evd-gertrud-grunow-001:
+  claim_ids:
+  - claim-334fc88019040251
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 18 行逐字支持该陈述。
+evd-gertrud-grunow-002:
+  claim_ids:
+  - claim-e5226dd3d23444ae
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 19 行逐字支持该陈述。
+evd-georg-muche-001:
+  claim_ids:
+  - claim-7ece7b3ff87b2348
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 20 行逐字支持该陈述。
+evd-georg-muche-002:
+  claim_ids:
+  - claim-4403d10a4b3f8378
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 26 行逐字支持该陈述。
+evd-ernst-schneider-001:
+  claim_ids:
+  - claim-eba7f788b1dfeb22
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 8 行逐字支持该陈述。
+evd-ernst-schneider-002:
+  claim_ids:
+  - claim-8b24f7e89d83bf2e
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 8 行逐字支持该陈述。
+evd-ernst-schneider-003:
+  claim_ids:
+  - claim-8b24f7e89d83bf2e
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 9 行逐字支持该陈述。
+evd-william-johnstone-001:
+  claim_ids:
+  - claim-131510a58beffd10
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 39 行逐字支持该陈述。
+evd-john-andrew-rice-001:
+  claim_ids:
+  - claim-8866c2c307c617dd
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S8 第 3 行逐字支持该陈述。
+evd-john-andrew-rice-002:
+  claim_ids:
+  - claim-8866c2c307c617dd
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S8 第 6 行逐字支持该陈述。
+evd-anni-albers-001:
+  claim_ids:
+  - claim-83ff9c7048c243b6
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S5 第 6 行逐字支持该陈述。
+evd-anni-albers-002:
+  claim_ids:
+  - claim-5ad5552a4a7cb65e
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S8 第 8 行逐字支持该陈述。
+evd-walter-paepcke-001:
+  claim_ids:
+  - claim-5b14d973ccb5d05a
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S3 第 19 行逐字支持该陈述。
+evd-walter-paepcke-002:
+  claim_ids:
+  - claim-b59987a320b9783a
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S3 第 19 行逐字支持该陈述。
+evd-walter-paepcke-003:
+  claim_ids:
+  - claim-b59987a320b9783a
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S3 第 20 行逐字支持该陈述。
+evd-lilly-reich-001:
+  claim_ids:
+  - claim-67b92c00a95fef55
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S6 第 15 行逐字支持该陈述。
+evd-bauhaus-001:
+  claim_ids:
+  - claim-fcf03b84882ce9b7
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 2 行逐字支持该陈述。
+evd-bauhaus-002:
+  claim_ids:
+  - claim-fcf03b84882ce9b7
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 3 行逐字支持该陈述。
+evd-bauhaus-003:
+  claim_ids:
+  - claim-e86ab9118726c7ac
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 4 行逐字支持该陈述。
+evd-bauhaus-004:
+  claim_ids:
+  - claim-44238ce21e5b525f
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 5 行逐字支持该陈述。
+evd-bauhaus-005:
+  claim_ids:
+  - claim-889ef001eab60652
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 9 行逐字支持该陈述。
+evd-bauhaus-006:
+  claim_ids:
+  - claim-a3011aa23e7ef5c3
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 10 行逐字支持该陈述。
+evd-bauhaus-007:
+  claim_ids:
+  - claim-1eb385de3fcbaa5b
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 40 行逐字支持该陈述。
+evd-bauhaus-008:
+  claim_ids:
+  - claim-b775a6463a03c2c1
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 41 行逐字支持该陈述。
+evd-bauhaus-009:
+  claim_ids:
+  - claim-31bd484ca5b55bab
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 10 行逐字支持该陈述。
+evd-bauhaus-010:
+  claim_ids:
+  - claim-31bd484ca5b55bab
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 34 行逐字支持该陈述。
+evd-bauhaus-011:
+  claim_ids:
+  - claim-a1e945df7f12cfdf
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 13 行逐字支持该陈述。
+evd-bauhaus-012:
+  claim_ids:
+  - claim-a1e945df7f12cfdf
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 14 行逐字支持该陈述。
+evd-deutscher-werkbund-001:
+  claim_ids:
+  - claim-c7c7009bde062f4b
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S6 第 2 行逐字支持该陈述。
+evd-deutscher-werkbund-002:
+  claim_ids:
+  - claim-c941743e3a6b199a
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S6 第 4 行逐字支持该陈述。
+evd-deutscher-werkbund-003:
+  claim_ids:
+  - claim-c0423ca45fdddbcc
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S6 第 5 行逐字支持该陈述。
+evd-deutscher-werkbund-004:
+  claim_ids:
+  - claim-cb69e4fe2836f59c
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S6 第 6 行逐字支持该陈述。
+evd-deutscher-werkbund-005:
+  claim_ids:
+  - claim-a1634b403c82ae9d
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S6 第 7 行逐字支持该陈述。
+evd-deutscher-werkbund-006:
+  claim_ids:
+  - claim-fbb265eb103ef87c
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S6 第 9 行逐字支持该陈述。
+evd-deutscher-werkbund-007:
+  claim_ids:
+  - claim-fbb265eb103ef87c
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S6 第 12 行逐字支持该陈述。
+evd-deutscher-werkbund-008:
+  claim_ids:
+  - claim-d8f54e08a87d3fc0
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S6 第 7 行逐字支持该陈述。
+evd-deutscher-werkbund-009:
+  claim_ids:
+  - claim-d8f54e08a87d3fc0
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S6 第 17 行逐字支持该陈述。
+evd-hfg-ulm-001:
+  claim_ids:
+  - claim-87a7e806b0dc6230
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S7 第 2 行逐字支持该陈述。
+evd-hfg-ulm-002:
+  claim_ids:
+  - claim-2f53c8a4a1c74e00
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S7 第 3 行逐字支持该陈述。
+evd-hfg-ulm-003:
+  claim_ids:
+  - claim-76271de1e1f29501
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S7 第 6 行逐字支持该陈述。
+evd-hfg-ulm-004:
+  claim_ids:
+  - claim-711fefd36e087f70
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S7 第 4 行逐字支持该陈述。
+evd-hfg-ulm-005:
+  claim_ids:
+  - claim-711fefd36e087f70
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S7 第 5 行逐字支持该陈述。
+evd-hfg-ulm-006:
+  claim_ids:
+  - claim-9036a334a2d50c58
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S7 第 12 行逐字支持该陈述。
+evd-hfg-ulm-007:
+  claim_ids:
+  - claim-9036a334a2d50c58
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S7 第 15 行逐字支持该陈述。
+evd-hfg-ulm-008:
+  claim_ids:
+  - claim-0a05638f8cd76541
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S7 第 20 行逐字支持该陈述。
+evd-hfg-ulm-009:
+  claim_ids:
+  - claim-0a05638f8cd76541
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S7 第 21 行逐字支持该陈述。
+evd-hfg-ulm-010:
+  claim_ids:
+  - claim-5240b446c0f76d26
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S7 第 8 行逐字支持该陈述。
+evd-black-mountain-college-001:
+  claim_ids:
+  - claim-bddcecad23017738
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S8 第 2 行逐字支持该陈述。
+evd-black-mountain-college-002:
+  claim_ids:
+  - claim-ba4828fe3144e830
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S8 第 3 行逐字支持该陈述。
+evd-black-mountain-college-003:
+  claim_ids:
+  - claim-eac9c191f02b69c6
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S8 第 4 行逐字支持该陈述。
+evd-black-mountain-college-004:
+  claim_ids:
+  - claim-3f564cff1df507aa
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S8 第 5 行逐字支持该陈述。
+evd-black-mountain-college-005:
+  claim_ids:
+  - claim-87a365fb1c49a88a
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S8 第 7 行逐字支持该陈述。
+evd-black-mountain-college-006:
+  claim_ids:
+  - claim-87a365fb1c49a88a
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S8 第 8 行逐字支持该陈述。
+evd-munich-001:
+  claim_ids:
+  - claim-768cbc1822b5d64f
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S6 第 7 行逐字支持该陈述。
+evd-new-bauhaus-chicago-001:
+  claim_ids:
+  - claim-17768b1dead8905f
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S3 第 19 行逐字支持该陈述。
+evd-new-bauhaus-chicago-002:
+  claim_ids:
+  - claim-5027a73dafc0e35f
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S3 第 20 行逐字支持该陈述。
+evd-new-bauhaus-chicago-003:
+  claim_ids:
+  - claim-1cbf68e738b492c4
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S3 第 21 行逐字支持该陈述。
+evd-scholl-foundation-001:
+  claim_ids:
+  - claim-2b01aa684fd8044d
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S7 第 9 行逐字支持该陈述。
+evd-harvard-gsd-001:
+  claim_ids:
+  - claim-8d30f4ba0a90fb68
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 23 行逐字支持该陈述。
+evd-harvard-gsd-002:
+  claim_ids:
+  - claim-8d30f4ba0a90fb68
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 24 行逐字支持该陈述。
+evd-harvard-gsd-003:
+  claim_ids:
+  - claim-6bebf1bc59cdc445
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 23 行逐字支持该陈述。
+evd-yale-university-001:
+  claim_ids:
+  - claim-1a1c3f02772c5f8a
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S5 第 8 行逐字支持该陈述。
+evd-yale-university-002:
+  claim_ids:
+  - claim-1a1c3f02772c5f8a
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S5 第 19 行逐字支持该陈述。
+evd-weimar-001:
+  claim_ids:
+  - claim-ba136825c27cd1fa
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 40 行逐字支持该陈述。
+evd-weimar-002:
+  claim_ids:
+  - claim-00867271984cbbc3
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 9 行逐字支持该陈述。
+evd-dessau-001:
+  claim_ids:
+  - claim-6f7ac11350bd1f22
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 9 行逐字支持该陈述。
+evd-dessau-002:
+  claim_ids:
+  - claim-6f7ac11350bd1f22
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 28 行逐字支持该陈述。
+evd-dessau-003:
+  claim_ids:
+  - claim-203125bcdab7d1c5
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 17 行逐字支持该陈述。
+evd-berlin-001:
+  claim_ids:
+  - claim-63e9f162c282c214
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 9 行逐字支持该陈述。
+evd-berlin-002:
+  claim_ids:
+  - claim-63e9f162c282c214
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 32 行逐字支持该陈述。
+evd-berlin-003:
+  claim_ids:
+  - claim-63e9f162c282c214
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 33 行逐字支持该陈述。
+evd-bernau-001:
+  claim_ids:
+  - claim-3c2e341ccf3fac8d
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 29 行逐字支持该陈述。
+evd-tel-aviv-001:
+  claim_ids:
+  - claim-4a2b96d58bf23034
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 12 行逐字支持该陈述。
+evd-ulm-001:
+  claim_ids:
+  - claim-51da1dba3fa7fbb3
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S7 第 2 行逐字支持该陈述。
+evd-chicago-001:
+  claim_ids:
+  - claim-039fd0070993f8c5
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S3 第 10 行逐字支持该陈述。
+evd-chicago-002:
+  claim_ids:
+  - claim-039fd0070993f8c5
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S3 第 19 行逐字支持该陈述。
+evd-haus-am-horn-001:
+  claim_ids:
+  - claim-3151aae292465b08
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 27 行逐字支持该陈述。
+evd-haus-am-horn-002:
+  claim_ids:
+  - claim-11f4df41a5be2cc2
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 26 行逐字支持该陈述。
+evd-haus-am-horn-003:
+  claim_ids:
+  - claim-11f4df41a5be2cc2
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 27 行逐字支持该陈述。
+evd-bauhaus-dessau-building-001:
+  claim_ids:
+  - claim-b90c0d059bef6e56
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 18 行逐字支持该陈述。
+evd-bauhaus-dessau-building-002:
+  claim_ids:
+  - claim-361ddcc83f536f64
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 46 行逐字支持该陈述。
+evd-bauhaus-dessau-building-003:
+  claim_ids:
+  - claim-9bc9e4dd78e94fd3
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 28 行逐字支持该陈述。
+evd-faguswerk-001:
+  claim_ids:
+  - claim-1d9b03b886f24f4b
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 11 行逐字支持该陈述。
+evd-faguswerk-002:
+  claim_ids:
+  - claim-439508c04f60cf73
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 12 行逐字支持该陈述。
+evd-faguswerk-003:
+  claim_ids:
+  - claim-bdb7548e2e9d5632
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 13 行逐字支持该陈述。
+evd-adgb-trade-union-school-001:
+  claim_ids:
+  - claim-3a2cd5f655de5239
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 29 行逐字支持该陈述。
+evd-wassily-chair-001:
+  claim_ids:
+  - claim-62d2880e1c9c4125
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 48 行逐字支持该陈述。
+evd-wassily-chair-002:
+  claim_ids:
+  - claim-62d2880e1c9c4125
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 49 行逐字支持该陈述。
+evd-light-prop-001:
+  claim_ids:
+  - claim-e3f2bad40904be56
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S3 第 18 行逐字支持该陈述。
+evd-light-prop-002:
+  claim_ids:
+  - claim-69126d7cdaebdcb0
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S3 第 18 行逐字支持该陈述。
+evd-homage-to-the-square-001:
+  claim_ids:
+  - claim-9792a3e56453564c
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S5 第 9 行逐字支持该陈述。
+evd-homage-to-the-square-002:
+  claim_ids:
+  - claim-9792a3e56453564c
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S5 第 20 行逐字支持该陈述。
+evd-homage-to-the-square-003:
+  claim_ids:
+  - claim-ed3be83b5666b73c
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S5 第 21 行逐字支持该陈述。
+evd-bauhausbucher-001:
+  claim_ids:
+  - claim-ef9d94f0dda7398d
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 41 行逐字支持该陈述。
+evd-bauhaus-magazine-001:
+  claim_ids:
+  - claim-3011f3a1a341b28c
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 41 行逐字支持该陈述。
+evd-malerei-photographie-film-001:
+  claim_ids:
+  - claim-eb7c2e09c0cf2d88
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S3 第 22 行逐字支持该陈述。
+evd-malerei-photographie-film-002:
+  claim_ids:
+  - claim-c68f8a2baab64add
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S3 第 17 行逐字支持该陈述。
+evd-the-new-vision-001:
+  claim_ids:
+  - claim-01c4455f0c5817ac
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S3 第 17 行逐字支持该陈述。
+evd-the-art-of-color-001:
+  claim_ids:
+  - claim-9f14076d3daa716f
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 21 行逐字支持该陈述。
+evd-the-art-of-color-002:
+  claim_ids:
+  - claim-9f14076d3daa716f
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 22 行逐字支持该陈述。
+evd-the-new-architecture-and-the-bauhaus-001:
+  claim_ids:
+  - claim-ab11de38d9d9b09d
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 25 行逐字支持该陈述。
+evd-vorkurs-001:
+  claim_ids:
+  - claim-ee854f9b0e6c8e95
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 18 行逐字支持该陈述。
+evd-vorkurs-002:
+  claim_ids:
+  - claim-c2945fb79e6f152d
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 36 行逐字支持该陈述。
+evd-vorkurs-003:
+  claim_ids:
+  - claim-c2945fb79e6f152d
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 37 行逐字支持该陈述。
+evd-vorkurs-004:
+  claim_ids:
+  - claim-0d4575223701332e
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 23 行逐字支持该陈述。
+evd-vorkurs-005:
+  claim_ids:
+  - claim-2d747fa68eee2250
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S7 第 18 行逐字支持该陈述。
+evd-werklehre-001:
+  claim_ids:
+  - claim-f31f0b7006ef3b1d
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S5 第 14 行逐字支持该陈述。
+evd-werklehre-002:
+  claim_ids:
+  - claim-78116f5adfd7290d
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S5 第 14 行逐字支持该陈述。
+evd-neues-sehen-001:
+  claim_ids:
+  - claim-470bf2dcc35b117d
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S3 第 17 行逐字支持该陈述。
+evd-basic-design-001:
+  claim_ids:
+  - claim-d095b00ab34005b1
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 39 行逐字支持该陈述。
+evd-basic-design-002:
+  claim_ids:
+  - claim-a3e716533b92dcfc
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 38 行逐字支持该陈述。
+evd-gesamtkunstwerk-001:
+  claim_ids:
+  - claim-a8585878a3776aab
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 5 行逐字支持该陈述。
+evd-neue-sachlichkeit-001:
+  claim_ids:
+  - claim-ea52172f21043971
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 23 行逐字支持该陈述。
+evd-neue-sachlichkeit-002:
+  claim_ids:
+  - claim-6257c93911f2f0ac
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 23 行逐字支持该陈述。
+evd-neue-sachlichkeit-003:
+  claim_ids:
+  - claim-6257c93911f2f0ac
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 25 行逐字支持该陈述。
+evd-international-style-001:
+  claim_ids:
+  - claim-b79601b27dc491f8
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 11 行逐字支持该陈述。
+evd-mazdaznan-001:
+  claim_ids:
+  - claim-55538fc4951afb26
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 24 行逐字支持该陈述。
+evd-mazdaznan-002:
+  claim_ids:
+  - claim-55538fc4951afb26
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 25 行逐字支持该陈述。
+evd-mazdaznan-003:
+  claim_ids:
+  - claim-38345743293971ff
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 26 行逐字支持该陈述。
+evd-ulm-model-001:
+  claim_ids:
+  - claim-5841eb977d35c3e8
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 55 行逐字支持该陈述。
+evd-workshop-double-mastery-001:
+  claim_ids:
+  - claim-1159e9aa98826960
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S5 第 16 行逐字支持该陈述。
+evd-workshop-double-mastery-002:
+  claim_ids:
+  - claim-9873755145f4ad39
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S5 第 13 行逐字支持该陈述。
+evd-workshop-double-mastery-003:
+  claim_ids:
+  - claim-9873755145f4ad39
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S5 第 16 行逐字支持该陈述。
+evd-color-contrast-exercise-001:
+  claim_ids:
+  - claim-23412893ed8025ce
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 17 行逐字支持该陈述。
+evd-color-contrast-exercise-002:
+  claim_ids:
+  - claim-1e599c663a039d02
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S2 第 16 行逐字支持该陈述。
+evd-materials-and-form-course-001:
+  claim_ids:
+  - claim-2cd673e99194b98f
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S8 第 10 行逐字支持该陈述。
+evd-materials-and-form-course-002:
+  claim_ids:
+  - claim-b016cd459ae3663e
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S5 第 22 行逐字支持该陈述。
+evd-materials-and-form-course-003:
+  claim_ids:
+  - claim-b016cd459ae3663e
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S5 第 23 行逐字支持该陈述。
+evd-founding-1919-001:
+  claim_ids:
+  - claim-51efd8e3a9557fa1
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 4 行逐字支持该陈述。
+evd-founding-1919-002:
+  claim_ids:
+  - claim-a1c2bd736688d2cb
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 4 行逐字支持该陈述。
+evd-founding-1919-003:
+  claim_ids:
+  - claim-da99e0ec5b03b4bb
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 4 行逐字支持该陈述。
+evd-founding-1919-004:
+  claim_ids:
+  - claim-9c55abe03a68230c
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 2 行逐字支持该陈述。
+evd-founding-1919-005:
+  claim_ids:
+  - claim-9c55abe03a68230c
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 3 行逐字支持该陈述。
+evd-exhibition-1923-001:
+  claim_ids:
+  - claim-372804097d1797e8
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 27 行逐字支持该陈述。
+evd-exhibition-1923-002:
+  claim_ids:
+  - claim-9ad2de290a0d872e
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 26 行逐字支持该陈述。
+evd-exhibition-1923-003:
+  claim_ids:
+  - claim-b41c8bbd49968f54
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 27 行逐字支持该陈述。
+evd-move-to-dessau-1925-001:
+  claim_ids:
+  - claim-80e120f1b691a174
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 28 行逐字支持该陈述。
+evd-move-to-dessau-1925-002:
+  claim_ids:
+  - claim-84998f515f3dc8d4
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S4 第 17 行逐字支持该陈述。
+evd-move-to-dessau-1925-003:
+  claim_ids:
+  - claim-b75c4e6fb83237f2
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 14 行逐字支持该陈述。
+evd-move-to-dessau-1925-004:
+  claim_ids:
+  - claim-b75c4e6fb83237f2
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 28 行逐字支持该陈述。
+evd-meyer-dismissal-1930-001:
+  claim_ids:
+  - claim-10522dfe2da7be69
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 30 行逐字支持该陈述。
+evd-meyer-dismissal-1930-002:
+  claim_ids:
+  - claim-46a76ffc9e7aa5ea
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 15 行逐字支持该陈述。
+evd-meyer-dismissal-1930-003:
+  claim_ids:
+  - claim-6e855bd8090b05ad
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 15 行逐字支持该陈述。
+evd-meyer-dismissal-1930-004:
+  claim_ids:
+  - claim-6e855bd8090b05ad
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 16 行逐字支持该陈述。
+evd-closure-1933-001:
+  claim_ids:
+  - claim-f722bd44666c4b28
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 33 行逐字支持该陈述。
+evd-closure-1933-002:
+  claim_ids:
+  - claim-72517aa67b1086fe
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 33 行逐字支持该陈述。
+evd-closure-1933-003:
+  claim_ids:
+  - claim-72517aa67b1086fe
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 34 行逐字支持该陈述。
+evd-closure-1933-004:
+  claim_ids:
+  - claim-e0bdca824160c2d2
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 10 行逐字支持该陈述。
+evd-closure-1933-005:
+  claim_ids:
+  - claim-e0bdca824160c2d2
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 35 行逐字支持该陈述。
+evd-hfg-closure-1968-001:
+  claim_ids:
+  - claim-31a226dfe64b3cf4
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S7 第 21 行逐字支持该陈述。
+evd-hfg-closure-1968-002:
+  claim_ids:
+  - claim-51c1c785481e7bdd
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S7 第 20 行逐字支持该陈述。
+evd-hfg-closure-1968-003:
+  claim_ids:
+  - claim-0a94e3f8d8299219
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S7 第 21 行逐字支持该陈述。
+evd-bmc-closure-1957-001:
+  claim_ids:
+  - claim-86774142fb7f8aee
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S8 第 5 行逐字支持该陈述。
+evd-bmc-closure-1957-002:
+  claim_ids:
+  - claim-f4e019e0d3cab54e
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S8 第 5 行逐字支持该陈述。
+evd-bmc-closure-1957-003:
+  claim_ids:
+  - claim-f4e019e0d3cab54e
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S8 第 12 行逐字支持该陈述。
+evd-bmc-closure-1957-004:
+  claim_ids:
+  - claim-9517efb80fc3bc0e
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S8 第 5 行逐字支持该陈述。
+evd-bmc-closure-1957-005:
+  claim_ids:
+  - claim-9517efb80fc3bc0e
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S8 第 13 行逐字支持该陈述。
+evd-bauhaus-style-001:
+  claim_ids:
+  - claim-4b70c2ac25a41cfb
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 6 行逐字支持该陈述。
+evd-bauhaus-style-002:
+  claim_ids:
+  - claim-bc249f6fbb361b12
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 6 行逐字支持该陈述。
+evd-bauhaus-style-003:
+  claim_ids:
+  - claim-bc249f6fbb361b12
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 7 行逐字支持该陈述。
+evd-german-expressionism-001:
+  claim_ids:
+  - claim-20b53edfdaee763a
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 21 行逐字支持该陈述。
+evd-german-expressionism-002:
+  claim_ids:
+  - claim-e1d6aea97c36735e
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S1 第 22 行逐字支持该陈述。
+evd-constructivism-001:
+  claim_ids:
+  - claim-73db7dc7cdf36293
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S3 第 3 行逐字支持该陈述。

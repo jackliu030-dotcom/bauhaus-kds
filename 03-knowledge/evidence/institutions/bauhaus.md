@@ -1,0 +1,18 @@
+# units/institutions/bauhaus · 证据表
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-bauhaus-001 | units/institutions/bauhaus | 机构性质 | S1 | L2 | The Staatliches Bauhaus, commonly known as the Bauhaus (German for 'building house'), was a German art school operational from 1919 to 1933 that combined crafts and the fine arts. | entity_identity_only | wikimedia | 2026-12-03 |
+| evd-bauhaus-002 | units/institutions/bauhaus | 机构性质 | S1 | L3 | The school became famous for its approach to design, which attempted to unify individual artistic vision with the principles of mass production and emphasis on function. | entity_identity_only | wikimedia | 2026-12-03 |
+| evd-bauhaus-003 | units/institutions/bauhaus | 成立 | S1 | L4 | The Bauhaus was founded by architect Walter Gropius in Weimar. | basic_fact | wikimedia | 2026-12-03 |
+| evd-bauhaus-004 | units/institutions/bauhaus | 内涵 | S1 | L5 | It was grounded in the idea of creating a Gesamtkunstwerk ("comprehensive artwork") in which all the arts would eventually be brought together. | interpretive_claim | wikimedia | 2026-12-03 |
+| evd-bauhaus-005 | units/institutions/bauhaus | 沿革 | S1 | L9 | The school existed in three German cities—Weimar, from 1919 to 1925, Dessau, from 1925 to 1932, and Berlin, from 1932 to 1933. | source_claim | wikimedia | 2026-12-03 |
+| evd-bauhaus-006 | units/institutions/bauhaus | 沿革 | S1 | L10 | During this period, it had three architect-directors: Walter Gropius from 1919 to 1928; Hannes Meyer from 1928 to 1930; and Ludwig Mies van der Rohe from 1930 until 1933, when the school was closed by its own leadership under pressure from the Nazi regime, having been painted as a centre of communist intellectualism. | source_claim | wikimedia | 2026-12-03 |
+| evd-bauhaus-007 | units/institutions/bauhaus | 经费 | S1 | L40 | Bauhaus was funded by the state government of Thuringia, which was controlled by the Social Democratic Party. | source_claim | wikimedia | 2026-12-03 |
+| evd-bauhaus-008 | units/institutions/bauhaus | 职能 | S1 | L41 | The Bauhaus issued a magazine called Bauhaus and a series of books called "Bauhausbücher". | source_claim | wikimedia | 2026-12-03 |
+| evd-bauhaus-009 | units/institutions/bauhaus | 终止 | S1 | L10 | During this period, it had three architect-directors: Walter Gropius from 1919 to 1928; Hannes Meyer from 1928 to 1930; and Ludwig Mies van der Rohe from 1930 until 1933, when the school was closed by its own leadership under pressure from the Nazi regime, having been painted as a centre of communist intellectualism. | basic_fact | wikimedia | 2026-12-03 |
+| evd-bauhaus-010 | units/institutions/bauhaus | 终止 | S1 | L34 | However, shortly after receiving a letter permitting the opening of the Bauhaus, Mies and the other faculty agreed to voluntarily shut down the school. | basic_fact | wikimedia | 2026-12-03 |
+| evd-bauhaus-011 | units/institutions/bauhaus | 语境 | S1 | L13 | The changes of venue and leadership resulted in a constant shifting of focus, technique, instructors, and politics. | interpretive_claim | wikimedia | 2026-12-03 |
+| evd-bauhaus-012 | units/institutions/bauhaus | 语境 | S1 | L14 | For example, the pottery shop was discontinued when the school moved from Weimar to Dessau, even though it had been an important revenue source. | interpretive_claim | wikimedia | 2026-12-03 |
+
+> 引文为该来源文件对应行的逐字原文，未改写、未反译。

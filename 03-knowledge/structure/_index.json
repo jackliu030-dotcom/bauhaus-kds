@@ -1,0 +1,206 @@
+{
+ "generated": "2026-12-03",
+ "counts": {
+  "topics": 6,
+  "themes": 3,
+  "dimensions": 2,
+  "domains": 1
+ },
+ "layers": {
+  "topics": [
+   {
+    "slug": "vorkurs-sources",
+    "title": "预备课程的知识来源",
+    "question": "包豪斯预备课程的教学法，从哪些十九世纪与维也纳的教育先例中转译而来？",
+    "members": [
+     "friedrich-froebel",
+     "franz-cizek",
+     "adolf-holzel",
+     "ernst-schneider",
+     "johannes-itten",
+     "vorkurs",
+     "color-contrast-exercise",
+     "mazdaznan"
+    ],
+    "finding": "预备课程并非包豪斯的原创发明，其三个构件各有出处：基本形训练与放松练习来自霍尔茨尔，不个别纠错的课堂纪律来自施奈德，以儿童艺术为起点的观念来自齐泽克，而齐泽克本人承自福禄贝尔的幼儿园方法。包豪斯做的是把这套「手工—感知」训练移植到工业设计教育，而非发明它。",
+    "path": "topics/vorkurs-sources.md"
+   },
+   {
+    "slug": "vorkurs-rewrites",
+    "title": "预备课程的两次改写",
+    "question": "1923 年之后，预备课程如何从表现主义转向新即物主义，并在转写中失去与获得什么？",
+    "members": [
+     "johannes-itten",
+     "laszlo-moholy-nagy",
+     "josef-albers",
+     "paul-klee",
+     "wassily-kandinsky",
+     "german-expressionism",
+     "neue-sachlichkeit",
+     "vorkurs",
+     "werklehre",
+     "workshop-double-mastery"
+    ],
+    "finding": "第一次改写（1923，莫霍利-纳吉）是取向置换：表现主义的直觉训练被新即物主义的材料—技术训练取代。第二次改写（1923 起，阿尔伯斯主持 Werklehre）是分工固化：形式与技艺被拆成两个师傅岗位，课程因此可被复制、被外传——这正是它后来能整体移植到黑山学院的原因。",
+    "path": "topics/vorkurs-rewrites.md"
+   },
+   {
+    "slug": "institution-prehistory",
+    "title": "制度前史：从制造联盟到包豪斯",
+    "question": "包豪斯所继承的制度模型与人员网络，在 1907–1919 年间是如何形成的？",
+    "members": [
+     "deutscher-werkbund",
+     "hermann-muthesius",
+     "peter-behrens",
+     "henry-van-de-velde",
+     "walter-gropius",
+     "adolf-meyer",
+     "faguswerk",
+     "munich"
+    ],
+    "finding": "包豪斯的组织形态在 1919 年前已具备：制造联盟提供了「工艺—工业」的合法性话语，贝伦斯事务所提供了跨媒介的协作范式，范德维尔德提供了职位继承的通道。格罗皮乌斯是这三条线的交点，而非起点。",
+    "path": "topics/institution-prehistory.md"
+   },
+   {
+    "slug": "politics-and-relocation",
+    "title": "政治压力下的迁址与闭校",
+    "question": "从魏玛到德绍、柏林，政治条件如何逐层压缩学校的课程自主与经费来源？",
+    "members": [
+     "bauhaus",
+     "weimar",
+     "dessau",
+     "berlin",
+     "hannes-meyer",
+     "ludwig-mies-van-der-rohe",
+     "founding-1919",
+     "exhibition-1923",
+     "move-to-dessau-1925",
+     "meyer-dismissal-1930",
+     "closure-1933",
+     "haus-am-horn"
+    ],
+    "finding": "三次迁址并非同质。魏玛的压缩是「经费换展示」——1923 年展览是被附加的条件；德绍的压缩是「人事换方向」——1930 年解职迈耶直接改变师资结构；柏林的压缩是「存在本身被否定」——1933 年已无课程可谈。把三段合并叙述，会掩盖压力的不同作用点。",
+    "path": "topics/politics-and-relocation.md"
+   },
+   {
+    "slug": "exile-reinstitutionalization",
+    "title": "流亡与再制度化",
+    "question": "包豪斯教学法离开德国后，在哪些机构中被重新制度化，又各自偏离了原初设定？",
+    "members": [
+     "black-mountain-college",
+     "harvard-gsd",
+     "yale-university",
+     "new-bauhaus-chicago",
+     "hfg-ulm",
+     "josef-albers",
+     "anni-albers",
+     "laszlo-moholy-nagy",
+     "walter-gropius",
+     "marcel-breuer",
+     "max-bill",
+     "tomas-maldonado",
+     "materials-and-form-course",
+     "ulm-model",
+     "basic-design",
+     "william-johnstone",
+     "chicago",
+     "ulm"
+    ],
+    "finding": "三条再制度化路径的偏离方向不同。黑山—耶鲁路径把课程压缩为「材料与形式」一项必修，代价是丢掉工坊；芝加哥路径保留工坊与工业接口，代价是经费脆弱（1938 年即倒闭一次）；乌尔姆路径保留课程但更换知识基础，以符号学与系统思维替代形式训练。所谓「包豪斯传统」在这三条线上所指并不相同。",
+    "path": "topics/exile-reinstitutionalization.md"
+   },
+   {
+    "slug": "workshop-knowledge",
+    "title": "工坊的物质知识",
+    "question": "工坊中的师徒分工如何把「材料经验」编码为可传授、可专利化的知识？",
+    "members": [
+     "workshop-double-mastery",
+     "paul-klee",
+     "josef-albers",
+     "wassily-chair",
+     "marcel-breuer",
+     "mart-stam",
+     "light-prop",
+     "neues-sehen",
+     "gunta-stolzl",
+     "homage-to-the-square"
+    ],
+    "finding": "双师制把「形式判断」与「工艺可行性」拆给两个人，这一拆分使工坊产出同时具备可传授的规则与可申请专利的技术。悬臂椅的专利纠纷正落在这条缝上：施塔姆与布罗伊尔各自独立得出同一概念，说明该知识此时已具备「多中心同时生成」的特征。",
+    "path": "topics/workshop-knowledge.md"
+   }
+  ],
+  "themes": [
+   {
+    "slug": "pedagogy-transfer",
+    "title": "教学法的迁移与改写",
+    "question": "一套教学法在跨机构、跨国迁移时，哪些构件被保留、哪些被替换？",
+    "members": [
+     "vorkurs-sources",
+     "vorkurs-rewrites",
+     "exile-reinstitutionalization"
+    ],
+    "finding": "三次迁移中，被保留的始终是「第一年基础课」这一制度位置；被替换的是其知识内容（表现主义→新即物主义→材料与形式→系统思维）。制度位置比知识内容更耐久。",
+    "path": "themes/pedagogy-transfer.md"
+   },
+   {
+    "slug": "institution-politics",
+    "title": "制度与政治的耦合",
+    "question": "政治条件通过哪些具体机制作用于教学机构？",
+    "members": [
+     "institution-prehistory",
+     "politics-and-relocation"
+    ],
+    "finding": "政治从不直接改写课程，它改写经费、聘期与人事，课程随之改变。三个作用点分别是资助方（州政府）、聘期（六个月合同）、任免权（市长解职校长）。",
+    "path": "themes/institution-politics.md"
+   },
+   {
+    "slug": "material-encoding",
+    "title": "物质实践的知识编码",
+    "question": "造物经验如何被写成可传授的规则？",
+    "members": [
+     "workshop-knowledge",
+     "vorkurs-rewrites"
+    ],
+    "finding": "编码发生在两个层面：课堂层面（色彩对比被编成七组练习）与工坊层面（形式／技艺被编成两个岗位）。前者可写成教科书，后者只能靠师徒配置复制——这解释了为何课程能被抄走，工坊不能。",
+    "path": "themes/material-encoding.md"
+   }
+  ],
+  "dimensions": [
+   {
+    "slug": "transfer-path",
+    "title": "知识迁移的路径",
+    "question": "知识经由人、文本还是制度位置完成迁移？",
+    "members": [
+     "pedagogy-transfer",
+     "material-encoding"
+    ],
+    "finding": "三者并存且有替代关系：人（流亡教员）最快但最不稳定；文本（《新视觉》《色彩艺术》）最持久但丢失操作细节；制度位置（第一年基础课）最稳定，且能承载被替换过的内容。",
+    "path": "dimensions/transfer-path.md"
+   },
+   {
+    "slug": "survival-condition",
+    "title": "制度存续的条件",
+    "question": "一个设计教育机构要持续存在，最少需要满足哪些条件？",
+    "members": [
+     "institution-politics",
+     "pedagogy-transfer"
+    ],
+    "finding": "从本库六个机构的终止记录看，终止原因集中在经费与政治许可两项，无一项因「教学质量」终止。存续条件的排序是：经费 > 政治许可 > 师资 > 课程。",
+    "path": "dimensions/survival-condition.md"
+   }
+  ],
+  "domains": [
+   {
+    "slug": "design-education-as-transfer",
+    "title": "设计教育作为知识迁移的制度史",
+    "question": "现代设计教育的历史，能否被重述为「教学法在机构间迁移并被制度条件改写」的历史？",
+    "members": [
+     "transfer-path",
+     "survival-condition"
+    ],
+    "finding": "本库支持一个较弱但可检验的命题：包豪斯之后各机构所共享的不是一套内容，而是一个制度位置（第一年基础课）加一套师资配置方式（双师或单一主持）。内容的差异远大于通常叙述所承认的程度。",
+    "path": "domains/design-education-as-transfer.md"
+   }
+  ]
+ }
+}

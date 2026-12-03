@@ -1,0 +1,384 @@
+# 受控谓词表（唯一机器事实源）
+# domain / range 为强制表；未列入的谓词不得使用。
+# inverse 用于双向渲染与图谱规范化。
+predicates:
+  - id: founder_of
+    zh: 创立
+    domain: [person]
+    range: [institution]
+    inverse: founded_by
+  - id: founded_by
+    zh: 由…创立
+    domain: [institution]
+    range: [person]
+    inverse: founder_of
+  - id: co_founder_of
+    zh: 共同创立
+    domain: [person]
+    range: [institution]
+    inverse: co_founded_by
+  - id: co_founded_by
+    zh: 由…共同创立
+    domain: [institution]
+    range: [person]
+    inverse: co_founder_of
+  - id: director_of
+    zh: 主持
+    domain: [person]
+    range: [institution]
+    inverse: directed_by
+  - id: directed_by
+    zh: 由…主持
+    domain: [institution]
+    range: [person]
+    inverse: director_of
+  - id: taught_at
+    zh: 任教于
+    domain: [person]
+    range: [institution]
+    inverse: had_teacher
+  - id: had_teacher
+    zh: 有教员
+    domain: [institution]
+    range: [person]
+    inverse: taught_at
+  - id: studied_at
+    zh: 就读于
+    domain: [person]
+    range: [institution]
+    inverse: had_student
+  - id: had_student
+    zh: 有学员
+    domain: [institution]
+    range: [person]
+    inverse: studied_at
+  - id: member_of
+    zh: 成员
+    domain: [person]
+    range: [institution]
+    inverse: has_member
+  - id: has_member
+    zh: 有成员
+    domain: [institution]
+    range: [person]
+    inverse: member_of
+  - id: employed_by
+    zh: 受雇于
+    domain: [person]
+    range: [institution]
+    inverse: employed
+  - id: employed
+    zh: 聘用
+    domain: [institution]
+    range: [person]
+    inverse: employed_by
+  - id: succeeded
+    zh: 接任
+    domain: [person]
+    range: [person]
+    inverse: preceded
+  - id: preceded
+    zh: 前任
+    domain: [person]
+    range: [person]
+    inverse: succeeded
+  - id: replaced
+    zh: 取代
+    domain: [person]
+    range: [person]
+    inverse: replaced_by
+  - id: replaced_by
+    zh: 被…取代
+    domain: [person]
+    range: [person]
+    inverse: replaced
+  - id: invited
+    zh: 邀请
+    domain: [person]
+    range: [person]
+    inverse: invited_by
+  - id: invited_by
+    zh: 受…邀请
+    domain: [person]
+    range: [person]
+    inverse: invited
+  - id: student_of
+    zh: 师承
+    domain: [person]
+    range: [person]
+    inverse: teacher_of
+  - id: teacher_of
+    zh: 授业
+    domain: [person]
+    range: [person]
+    inverse: student_of
+  - id: colleague_of
+    zh: 同事
+    domain: [person]
+    range: [person]
+    inverse: colleague_of
+  - id: collaborated_with
+    zh: 合作
+    domain: [person]
+    range: [person]
+    inverse: collaborated_with
+  - id: married
+    zh: 配偶
+    domain: [person]
+    range: [person]
+    inverse: married
+  - id: influenced
+    zh: 影响
+    domain: [person, concept, term, culture]
+    range: [person, concept, term, culture]
+    inverse: influenced_by
+  - id: influenced_by
+    zh: 受影响于
+    domain: [person, concept, term, culture]
+    range: [person, concept, term, culture]
+    inverse: influenced
+  - id: designed
+    zh: 设计
+    domain: [person]
+    range: [work, building]
+    inverse: designed_by
+  - id: designed_by
+    zh: 由…设计
+    domain: [work, building]
+    range: [person]
+    inverse: designed
+  - id: created
+    zh: 创作
+    domain: [person]
+    range: [work]
+    inverse: created_by
+  - id: created_by
+    zh: 由…创作
+    domain: [work]
+    range: [person]
+    inverse: created
+  - id: authored
+    zh: 著
+    domain: [person]
+    range: [publication]
+    inverse: authored_by
+  - id: authored_by
+    zh: 由…著
+    domain: [publication]
+    range: [person]
+    inverse: authored
+  - id: located_in
+    zh: 位于
+    domain: [institution, building, work, place]
+    range: [place]
+    inverse: contains
+  - id: contains
+    zh: 含
+    domain: [place]
+    range: [institution, building, work]
+    inverse: located_in
+  - id: part_of
+    zh: 隶属
+    domain: [institution]
+    range: [institution]
+    inverse: has_part
+  - id: has_part
+    zh: 下设
+    domain: [institution]
+    range: [institution]
+    inverse: part_of
+  - id: succeeded_by
+    zh: 由…承续
+    domain: [institution]
+    range: [institution]
+    inverse: succeeded_institution
+  - id: succeeded_institution
+    zh: 承续自
+    domain: [institution]
+    range: [institution]
+    inverse: succeeded_by
+  - id: dissolved_in
+    zh: 解散于
+    domain: [institution]
+    range: [event]
+    inverse: dissolved
+  - id: dissolved
+    zh: 解散了
+    domain: [event]
+    range: [institution]
+    inverse: dissolved_in
+  - id: occurred_at
+    zh: 发生于
+    domain: [event]
+    range: [place]
+    inverse: hosted
+  - id: hosted
+    zh: 发生地
+    domain: [place]
+    range: [event]
+    inverse: occurred_at
+  - id: has_participant
+    zh: 参与者
+    domain: [event]
+    range: [person]
+    inverse: participated_in
+  - id: participated_in
+    zh: 参与
+    domain: [person]
+    range: [event]
+    inverse: has_participant
+  - id: preceded_event
+    zh: 先于
+    domain: [event]
+    range: [event]
+    inverse: followed_event
+  - id: followed_event
+    zh: 后于
+    domain: [event]
+    range: [event]
+    inverse: preceded_event
+  - id: exemplifies
+    zh: 体现
+    domain: [work, building, institution, culture]
+    range: [concept, term, culture]
+    inverse: exemplified_by
+  - id: exemplified_by
+    zh: 体现于
+    domain: [concept, term, culture]
+    range: [work, building, institution, culture]
+    inverse: exemplifies
+  - id: expresses
+    zh: 表达
+    domain: [work, publication, building, term]
+    range: [concept, term, culture]
+    inverse: expressed_by
+  - id: expressed_by
+    zh: 表达于
+    domain: [concept, term, culture]
+    range: [work, publication, building, term]
+    inverse: expresses
+  - id: institutionalizes
+    zh: 制度化
+    domain: [institution]
+    range: [concept, procedure, term]
+    inverse: institutionalized_by
+  - id: institutionalized_by
+    zh: 制度化为
+    domain: [concept, procedure, term]
+    range: [institution]
+    inverse: institutionalizes
+  - id: applies
+    zh: 采用
+    domain: [institution]
+    range: [procedure]
+    inverse: applied_at
+  - id: applied_at
+    zh: 施行于
+    domain: [procedure]
+    range: [institution]
+    inverse: applies
+  - id: teaches
+    zh: 教授
+    domain: [procedure]
+    range: [term, concept]
+    inverse: taught_by
+  - id: taught_by
+    zh: 由…教授
+    domain: [term, concept]
+    range: [procedure]
+    inverse: teaches
+  - id: defined_in
+    zh: 定义于
+    domain: [term, concept]
+    range: [publication]
+    inverse: defines
+  - id: defines
+    zh: 定义了
+    domain: [publication]
+    range: [term, concept]
+    inverse: defined_in
+  - id: published_by
+    zh: 由…刊行
+    domain: [publication]
+    range: [institution]
+    inverse: published
+  - id: published
+    zh: 刊行
+    domain: [institution]
+    range: [publication]
+    inverse: published_by
+  - id: derived_from
+    zh: 源自
+    domain: [concept, term, procedure]
+    range: [concept, term, procedure]
+    inverse: source_of
+  - id: source_of
+    zh: 衍生出
+    domain: [concept, term, procedure]
+    range: [concept, term, procedure]
+    inverse: derived_from
+  - id: opposed_to
+    zh: 对立于
+    domain: [concept, culture]
+    range: [concept, culture]
+    inverse: opposed_to
+  - id: worked_under
+    zh: 任职于…门下
+    domain: [person]
+    range: [person]
+    inverse: had_employee
+  - id: had_employee
+    zh: 有下属
+    domain: [person]
+    range: [person]
+    inverse: worked_under
+  - id: emigrated_to
+    zh: 移居
+    domain: [person]
+    range: [place]
+    inverse: received
+  - id: received
+    zh: 接纳
+    domain: [place]
+    range: [person]
+    inverse: emigrated_to
+  - id: based_in
+    zh: 居于
+    domain: [person, institution]
+    range: [place]
+    inverse: base_of
+  - id: base_of
+    zh: 所在地
+    domain: [place]
+    range: [person, institution]
+    inverse: based_in
+  - id: guest_taught_at
+    zh: 客座授课于
+    domain: [person]
+    range: [institution]
+    inverse: had_guest_teacher
+  - id: had_guest_teacher
+    zh: 有客座教员
+    domain: [institution]
+    range: [person]
+    inverse: guest_taught_at
+  - id: contributed_to
+    zh: 促成
+    domain: [institution, person, concept]
+    range: [institution, concept]
+    inverse: contributed_by
+  - id: contributed_by
+    zh: 受…促成
+    domain: [institution, concept]
+    range: [institution, person, concept]
+    inverse: contributed_to
+  - id: devised
+    zh: 设计（工序）
+    domain: [person]
+    range: [procedure]
+    inverse: devised_by
+  - id: devised_by
+    zh: 由…设计
+    domain: [procedure]
+    range: [person]
+    inverse: devised

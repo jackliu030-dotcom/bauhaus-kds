@@ -1,0 +1,25 @@
+# 候选关系池：有陈述支撑、但当前证据不足以放行的关系（P8）
+# 规则：谓词缺口或证据不足时进池，攒够 5 条或跨 3 个来源再评估；不得为连边而造端点。
+candidates:
+- subject: tel-aviv
+  predicate: 待定（建议 influenced_by / contains）
+  object: bauhaus
+  evidence: S1 L12 仅陈述犹太包豪斯建筑师移民至此，未给出机构层面的承接关系。
+  status: open
+  note: 该知识元当前零关系边，属关系缺口而非陈述缺口。
+- subject: international-style
+  predicate: 待定
+  object: harvard-gsd
+  evidence: S1 L11 称包豪斯核心人物在美成为国际风格前卫代表，但未把「国际风格」与具体院系绑定。
+  status: open
+- subject: workshop-double-mastery
+  predicate: 待定
+  object: hfg-ulm
+  evidence: S7 只说明乌尔姆第一年设基础设计课程，未说明是否延续双师制。
+  status: open
+- subject: mart-stam
+  predicate: 待定（专利争议类）
+  object: marcel-breuer
+  evidence: S1 L50–L51 明确记载专利诉讼，但现有谓词表无「诉讼／争议」类谓词，且该关系属对抗性关系，暂不入正式边。
+  status: open
+  note: 已以 conflicts 字段记录在 marcel-breuer 卡内，保留异文。

@@ -1,0 +1,23 @@
+# units/persons/johannes-itten · 证据表
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-johannes-itten-001 | units/persons/johannes-itten | 生卒 | S2 | L2 | Johannes Itten (11 November 1888 – 25 March 1967) was a Swiss expressionist painter, designer, teacher, writer and theorist associated with the Bauhaus (Staatliches Bauhaus) school. | basic_fact | wikimedia | 2026-12-03 |
+| evd-johannes-itten-002 | units/persons/johannes-itten | 出生地 | S2 | L4 | He was born in Südern-Linden, Switzerland. | basic_fact | wikimedia | 2026-12-03 |
+| evd-johannes-itten-003 | units/persons/johannes-itten | 身份 | S2 | L2 | Johannes Itten (11 November 1888 – 25 March 1967) was a Swiss expressionist painter, designer, teacher, writer and theorist associated with the Bauhaus (Staatliches Bauhaus) school. | entity_identity_only | wikimedia | 2026-12-03 |
+| evd-johannes-itten-004 | units/persons/johannes-itten | 履历 | S2 | L5 | From 1904 to 1908 he trained as an elementary school teacher. | source_claim | wikimedia | 2026-12-03 |
+| evd-johannes-itten-005 | units/persons/johannes-itten | 履历 | S2 | L6 | Beginning in 1908 he taught using methods developed by the creator of the kindergarten concept, Friedrich Fröbel, and was exposed to the ideas of psychoanalysis. | source_claim | wikimedia | 2026-12-03 |
+| evd-johannes-itten-006 | units/persons/johannes-itten | 师承 | S2 | L8 | Itten's studies at the Bern-Hofwil Teachers' Academy with Ernst Schneider proved seminal for his later work as a master at the Bauhaus. | source_claim | wikimedia | 2026-12-03 |
+| evd-johannes-itten-007 | units/persons/johannes-itten | 教学主张 | S2 | L9 | Itten adopted principles espoused by Schneider, including the practice of not correcting his students' creative work on an individual basis, for fear that this would crush the creative impulse. | interpretive_claim | wikimedia | 2026-12-03 |
+| evd-johannes-itten-008 | units/persons/johannes-itten | 教学主张 | S2 | L10 | Rather, he selected certain common mistakes to correct for the class as a whole. | interpretive_claim | wikimedia | 2026-12-03 |
+| evd-johannes-itten-009 | units/persons/johannes-itten | 师承 | S2 | L12 | He was heavily influenced by Adolf Hölzel and Franz Cižek. | source_claim | wikimedia | 2026-12-03 |
+| evd-johannes-itten-010 | units/persons/johannes-itten | 师承 | S2 | L14 | From Hölzel, Itten adopted a series of basic shapes (the line, the plane, the circle, the spiral) as a means from which to begin creation, and the use of gymnastic exercises to relax his students and prepare them for the experiences that were to occur in the class. | source_claim | wikimedia | 2026-12-03 |
+| evd-johannes-itten-011 | units/persons/johannes-itten | 履历 | S2 | L15 | From 1919 to 1922, Itten taught at the Bauhaus, developing the innovative "preliminary course" which was to teach students the basics of material characteristics, composition, and color. | source_claim | wikimedia | 2026-12-03 |
+| evd-johannes-itten-012 | units/persons/johannes-itten | 主要贡献 | S2 | L16 | Itten theorized seven types of color contrast and devised exercises to teach them. | source_claim | wikimedia | 2026-12-03 |
+| evd-johannes-itten-013 | units/persons/johannes-itten | 主要贡献 | S2 | L17 | His color contrasts included (1) contrast by hue, (2) contrast by value, (3) contrast by temperature, (4) contrast by complements (neutralization), (5) simultaneous contrast (from Chevreul), (6) contrast by saturation (mixtures with gray), and (7) contrast by extension (from Goethe). | source_claim | wikimedia | 2026-12-03 |
+| evd-johannes-itten-014 | units/persons/johannes-itten | 履历 | S2 | L27 | The rift led to Itten's resignation from the Bauhaus and his prompt replacement by László Moholy-Nagy in 1923. | source_claim | wikimedia | 2026-12-03 |
+| evd-johannes-itten-015 | units/persons/johannes-itten | 信仰 | S2 | L24 | Itten was a follower of Mazdaznan, a neo-Zoroastrian religion founded in the United States. | source_claim | wikimedia | 2026-12-03 |
+| evd-johannes-itten-016 | units/persons/johannes-itten | 信仰 | S2 | L25 | He observed a strict vegetarian diet and practiced meditation as a means to develop inner understanding and intuition, which was for him the principal source of artistic inspiration and practice. | source_claim | wikimedia | 2026-12-03 |
+| evd-johannes-itten-017 | units/persons/johannes-itten | 履历 | S2 | L28 | From 1926 to 1934 he had a small art and architecture school in Berlin, in which Ernst Neufert, the former chief-architect of Walter Gropius at the Bauhaus, taught as well from 1932 to 1934. | source_claim | wikimedia | 2026-12-03 |
+
+> 引文为该来源文件对应行的逐字原文，未改写、未反译。

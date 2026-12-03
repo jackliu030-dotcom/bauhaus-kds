@@ -1,0 +1,1942 @@
+{
+ "generated": "2026-12-03",
+ "total": 83,
+ "by_type": {
+  "building": 4,
+  "concept": 5,
+  "culture": 3,
+  "event": 7,
+  "institution": 8,
+  "person": 32,
+  "place": 8,
+  "procedure": 3,
+  "publication": 6,
+  "term": 4,
+  "work": 3
+ },
+ "by_status": {
+  "source_backed": 83
+ },
+ "units": [
+  {
+   "ku_id": "units/buildings/adgb-trade-union-school",
+   "slug": "adgb-trade-union-school",
+   "type": "building",
+   "sub_type": "school-building",
+   "role": "subject",
+   "title": "ADGB 工会学校（Bundesschule des ADGB）",
+   "name_en": "Bundesschule des ADGB",
+   "location": "贝尔瑙",
+   "sources": [
+    "S1"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "evidence_rows": 1,
+   "relations": 2,
+   "relation_targets": [
+    "bernau",
+    "hannes-meyer"
+   ],
+   "path": "units/buildings/adgb-trade-union-school.md"
+  },
+  {
+   "ku_id": "units/buildings/bauhaus-dessau-building",
+   "slug": "bauhaus-dessau-building",
+   "type": "building",
+   "sub_type": "school-building",
+   "role": "subject",
+   "title": "德绍包豪斯校舍（Bauhaus Dessau building）",
+   "name_en": "Bauhaus Dessau building",
+   "location": "德绍",
+   "sources": [
+    "S4",
+    "S1"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 3,
+   "relations": 4,
+   "relation_targets": [
+    "bauhaus-style",
+    "dessau",
+    "international-style",
+    "walter-gropius"
+   ],
+   "path": "units/buildings/bauhaus-dessau-building.md"
+  },
+  {
+   "ku_id": "units/buildings/faguswerk",
+   "slug": "faguswerk",
+   "type": "building",
+   "sub_type": "factory",
+   "role": "subject",
+   "title": "法古斯工厂（Faguswerk）",
+   "name_en": "Faguswerk",
+   "location": "阿尔费尔德",
+   "sources": [
+    "S4"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 3,
+   "relations": 2,
+   "relation_targets": [
+    "adolf-meyer",
+    "walter-gropius"
+   ],
+   "path": "units/buildings/faguswerk.md"
+  },
+  {
+   "ku_id": "units/buildings/haus-am-horn",
+   "slug": "haus-am-horn",
+   "type": "building",
+   "sub_type": "house",
+   "role": "subject",
+   "title": "号角屋（Haus am Horn）",
+   "name_en": "Haus am Horn",
+   "location": "魏玛",
+   "sources": [
+    "S1"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 3,
+   "relations": 1,
+   "relation_targets": [
+    "weimar"
+   ],
+   "path": "units/buildings/haus-am-horn.md"
+  },
+  {
+   "ku_id": "units/concepts/gesamtkunstwerk",
+   "slug": "gesamtkunstwerk",
+   "type": "concept",
+   "sub_type": "aesthetic-doctrine",
+   "role": "subject",
+   "title": "总体艺术作品（Gesamtkunstwerk）",
+   "name_en": "Gesamtkunstwerk",
+   "location": null,
+   "sources": [
+    "S1"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "evidence_rows": 1,
+   "relations": 1,
+   "relation_targets": [
+    "bauhaus"
+   ],
+   "path": "units/concepts/gesamtkunstwerk.md"
+  },
+  {
+   "ku_id": "units/concepts/international-style",
+   "slug": "international-style",
+   "type": "concept",
+   "sub_type": "style-designation",
+   "role": "subject",
+   "title": "国际风格（International Style）",
+   "name_en": "International Style",
+   "location": null,
+   "sources": [
+    "S1"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "evidence_rows": 1,
+   "relations": 1,
+   "relation_targets": [
+    "bauhaus-dessau-building"
+   ],
+   "path": "units/concepts/international-style.md"
+  },
+  {
+   "ku_id": "units/concepts/mazdaznan",
+   "slug": "mazdaznan",
+   "type": "concept",
+   "sub_type": "worldview",
+   "role": "subject",
+   "title": "马兹达兹南（Mazdaznan）",
+   "name_en": "Mazdaznan",
+   "location": null,
+   "sources": [
+    "S2"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 3,
+   "relations": 1,
+   "relation_targets": [
+    "johannes-itten"
+   ],
+   "path": "units/concepts/mazdaznan.md"
+  },
+  {
+   "ku_id": "units/concepts/neue-sachlichkeit",
+   "slug": "neue-sachlichkeit",
+   "type": "concept",
+   "sub_type": "style-designation",
+   "role": "subject",
+   "title": "新即物主义（Neue Sachlichkeit）",
+   "name_en": "Neue Sachlichkeit",
+   "location": null,
+   "sources": [
+    "S1"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 3,
+   "relations": 2,
+   "relation_targets": [
+    "german-expressionism",
+    "vorkurs"
+   ],
+   "path": "units/concepts/neue-sachlichkeit.md"
+  },
+  {
+   "ku_id": "units/concepts/ulm-model",
+   "slug": "ulm-model",
+   "type": "concept",
+   "sub_type": "pedagogical-doctrine",
+   "role": "subject",
+   "title": "乌尔姆模式（Ulm Model）",
+   "name_en": "Ulm Model",
+   "location": null,
+   "sources": [
+    "S1"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "evidence_rows": 1,
+   "relations": 1,
+   "relation_targets": [
+    "hfg-ulm"
+   ],
+   "path": "units/concepts/ulm-model.md"
+  },
+  {
+   "ku_id": "units/cultures/bauhaus-style",
+   "slug": "bauhaus-style",
+   "type": "culture",
+   "sub_type": "style-culture",
+   "role": "subject",
+   "title": "包豪斯风格（Bauhaus style）",
+   "name_en": "Bauhaus style",
+   "location": null,
+   "sources": [
+    "S1"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 3,
+   "relations": 3,
+   "relation_targets": [
+    "bauhaus",
+    "bauhaus-dessau-building",
+    "wassily-chair"
+   ],
+   "path": "units/cultures/bauhaus-style.md"
+  },
+  {
+   "ku_id": "units/cultures/constructivism",
+   "slug": "constructivism",
+   "type": "culture",
+   "sub_type": "movement",
+   "role": "subject",
+   "title": "构成主义（Constructivism）",
+   "name_en": "Constructivism",
+   "location": null,
+   "sources": [
+    "S3"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "evidence_rows": 1,
+   "relations": 1,
+   "relation_targets": [
+    "laszlo-moholy-nagy"
+   ],
+   "path": "units/cultures/constructivism.md"
+  },
+  {
+   "ku_id": "units/cultures/german-expressionism",
+   "slug": "german-expressionism",
+   "type": "culture",
+   "sub_type": "movement",
+   "role": "subject",
+   "title": "德国表现主义（German Expressionism）",
+   "name_en": "German Expressionism",
+   "location": null,
+   "sources": [
+    "S1"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 2,
+   "relations": 2,
+   "relation_targets": [
+    "johannes-itten",
+    "neue-sachlichkeit"
+   ],
+   "path": "units/cultures/german-expressionism.md"
+  },
+  {
+   "ku_id": "units/events/bmc-closure-1957",
+   "slug": "bmc-closure-1957",
+   "type": "event",
+   "sub_type": "closure",
+   "role": "subject",
+   "title": "黑山闭校（1957）（Closure of Black Mountain College）",
+   "name_en": "Closure of Black Mountain College",
+   "location": null,
+   "sources": [
+    "S8"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 5,
+   "relations": 1,
+   "relation_targets": [
+    "black-mountain-college"
+   ],
+   "path": "units/events/bmc-closure-1957.md"
+  },
+  {
+   "ku_id": "units/events/closure-1933",
+   "slug": "closure-1933",
+   "type": "event",
+   "sub_type": "closure",
+   "role": "subject",
+   "title": "柏林闭校（1933）（Closure of the Berlin Bauhaus）",
+   "name_en": "Closure of the Berlin Bauhaus",
+   "location": "柏林",
+   "sources": [
+    "S1"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 5,
+   "relations": 3,
+   "relation_targets": [
+    "berlin",
+    "ludwig-mies-van-der-rohe",
+    "meyer-dismissal-1930"
+   ],
+   "path": "units/events/closure-1933.md"
+  },
+  {
+   "ku_id": "units/events/exhibition-1923",
+   "slug": "exhibition-1923",
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "title": "包豪斯展览（1923）（Bauhaus exhibition of 1923）",
+   "name_en": "Bauhaus exhibition of 1923",
+   "location": "魏玛",
+   "sources": [
+    "S1"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 3,
+   "relations": 4,
+   "relation_targets": [
+    "founding-1919",
+    "mart-stam",
+    "move-to-dessau-1925",
+    "weimar"
+   ],
+   "path": "units/events/exhibition-1923.md"
+  },
+  {
+   "ku_id": "units/events/founding-1919",
+   "slug": "founding-1919",
+   "type": "event",
+   "sub_type": "founding",
+   "role": "subject",
+   "title": "包豪斯创立（1919）（Founding of the Bauhaus）",
+   "name_en": "Founding of the Bauhaus",
+   "location": "魏玛",
+   "sources": [
+    "S1"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 5,
+   "relations": 3,
+   "relation_targets": [
+    "exhibition-1923",
+    "walter-gropius",
+    "weimar"
+   ],
+   "path": "units/events/founding-1919.md"
+  },
+  {
+   "ku_id": "units/events/hfg-closure-1968",
+   "slug": "hfg-closure-1968",
+   "type": "event",
+   "sub_type": "closure",
+   "role": "subject",
+   "title": "乌尔姆闭校（1968）（Closure of the HfG Ulm）",
+   "name_en": "Closure of the HfG Ulm",
+   "location": "乌尔姆",
+   "sources": [
+    "S7"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 3,
+   "relations": 2,
+   "relation_targets": [
+    "hfg-ulm",
+    "ulm"
+   ],
+   "path": "units/events/hfg-closure-1968.md"
+  },
+  {
+   "ku_id": "units/events/meyer-dismissal-1930",
+   "slug": "meyer-dismissal-1930",
+   "type": "event",
+   "sub_type": "dismissal",
+   "role": "subject",
+   "title": "迈耶去职（1930）（Dismissal of Hannes Meyer）",
+   "name_en": "Dismissal of Hannes Meyer",
+   "location": "德绍",
+   "sources": [
+    "S1"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 4,
+   "relations": 4,
+   "relation_targets": [
+    "closure-1933",
+    "dessau",
+    "hannes-meyer",
+    "move-to-dessau-1925"
+   ],
+   "path": "units/events/meyer-dismissal-1930.md"
+  },
+  {
+   "ku_id": "units/events/move-to-dessau-1925",
+   "slug": "move-to-dessau-1925",
+   "type": "event",
+   "sub_type": "relocation",
+   "role": "subject",
+   "title": "迁校德绍（1925）（Move to Dessau）",
+   "name_en": "Move to Dessau",
+   "location": "德绍",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 4,
+   "relations": 4,
+   "relation_targets": [
+    "dessau",
+    "exhibition-1923",
+    "meyer-dismissal-1930",
+    "walter-gropius"
+   ],
+   "path": "units/events/move-to-dessau-1925.md"
+  },
+  {
+   "ku_id": "units/institutions/bauhaus",
+   "slug": "bauhaus",
+   "type": "institution",
+   "sub_type": "school",
+   "role": "subject",
+   "title": "包豪斯（国立包豪斯学校）（Staatliches Bauhaus）",
+   "name_en": "Staatliches Bauhaus",
+   "location": "德绍",
+   "sources": [
+    "S1"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 12,
+   "relations": 29,
+   "relation_targets": [
+    "bauhaus-magazine",
+    "bauhaus-style",
+    "bauhausbucher",
+    "berlin",
+    "color-contrast-exercise",
+    "dessau",
+    "deutscher-werkbund",
+    "georg-muche",
+    "gerhard-marcks",
+    "gertrud-grunow",
+    "gesamtkunstwerk",
+    "gunta-stolzl",
+    "hannes-meyer",
+    "hfg-ulm",
+    "johannes-itten",
+    "josef-albers",
+    "laszlo-moholy-nagy",
+    "ludwig-mies-van-der-rohe",
+    "lyonel-feininger",
+    "mart-stam",
+    "max-bill",
+    "new-bauhaus-chicago",
+    "paul-klee",
+    "vorkurs",
+    "walter-gropius",
+    "wassily-kandinsky",
+    "weimar",
+    "workshop-double-mastery"
+   ],
+   "path": "units/institutions/bauhaus.md"
+  },
+  {
+   "ku_id": "units/institutions/black-mountain-college",
+   "slug": "black-mountain-college",
+   "type": "institution",
+   "sub_type": "university",
+   "role": "subject",
+   "title": "黑山学院（Black Mountain College）",
+   "name_en": "Black Mountain College",
+   "location": "北卡罗来纳州黑山",
+   "sources": [
+    "S8"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 6,
+   "relations": 5,
+   "relation_targets": [
+    "anni-albers",
+    "bmc-closure-1957",
+    "john-andrew-rice",
+    "josef-albers",
+    "materials-and-form-course"
+   ],
+   "path": "units/institutions/black-mountain-college.md"
+  },
+  {
+   "ku_id": "units/institutions/deutscher-werkbund",
+   "slug": "deutscher-werkbund",
+   "type": "institution",
+   "sub_type": "association",
+   "role": "subject",
+   "title": "德意志制造联盟（Deutscher Werkbund）",
+   "name_en": "Deutscher Werkbund",
+   "location": "慕尼黑",
+   "sources": [
+    "S6"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 9,
+   "relations": 7,
+   "relation_targets": [
+    "bauhaus",
+    "henry-van-de-velde",
+    "hermann-muthesius",
+    "lilly-reich",
+    "ludwig-mies-van-der-rohe",
+    "munich",
+    "peter-behrens"
+   ],
+   "path": "units/institutions/deutscher-werkbund.md"
+  },
+  {
+   "ku_id": "units/institutions/harvard-gsd",
+   "slug": "harvard-gsd",
+   "type": "institution",
+   "sub_type": "university",
+   "role": "context",
+   "title": "哈佛大学设计研究生院（Harvard Graduate School of Design）",
+   "name_en": "Harvard Graduate School of Design",
+   "location": "麻省剑桥",
+   "sources": [
+    "S4"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 3,
+   "relations": 2,
+   "relation_targets": [
+    "marcel-breuer",
+    "walter-gropius"
+   ],
+   "path": "units/institutions/harvard-gsd.md"
+  },
+  {
+   "ku_id": "units/institutions/hfg-ulm",
+   "slug": "hfg-ulm",
+   "type": "institution",
+   "sub_type": "school",
+   "role": "subject",
+   "title": "乌尔姆设计学院（Hochschule für Gestaltung Ulm）",
+   "name_en": "Hochschule für Gestaltung Ulm",
+   "location": "乌尔姆",
+   "sources": [
+    "S7"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 10,
+   "relations": 10,
+   "relation_targets": [
+    "bauhaus",
+    "hfg-closure-1968",
+    "inge-aicher-scholl",
+    "max-bill",
+    "otl-aicher",
+    "scholl-foundation",
+    "tomas-maldonado",
+    "ulm",
+    "ulm-model",
+    "vorkurs"
+   ],
+   "path": "units/institutions/hfg-ulm.md"
+  },
+  {
+   "ku_id": "units/institutions/new-bauhaus-chicago",
+   "slug": "new-bauhaus-chicago",
+   "type": "institution",
+   "sub_type": "school",
+   "role": "subject",
+   "title": "新包豪斯／芝加哥设计学院（New Bauhaus / Institute of Design）",
+   "name_en": "New Bauhaus / Institute of Design",
+   "location": "芝加哥",
+   "sources": [
+    "S3"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 3,
+   "relations": 4,
+   "relation_targets": [
+    "bauhaus",
+    "chicago",
+    "laszlo-moholy-nagy"
+   ],
+   "path": "units/institutions/new-bauhaus-chicago.md"
+  },
+  {
+   "ku_id": "units/institutions/scholl-foundation",
+   "slug": "scholl-foundation",
+   "type": "institution",
+   "sub_type": "foundation",
+   "role": "actor",
+   "title": "肖尔兄妹基金会（Geschwister-Scholl-Stiftung）",
+   "name_en": "Geschwister-Scholl-Stiftung",
+   "location": null,
+   "sources": [
+    "S7"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "evidence_rows": 1,
+   "relations": 2,
+   "relation_targets": [
+    "hfg-ulm",
+    "inge-aicher-scholl"
+   ],
+   "path": "units/institutions/scholl-foundation.md"
+  },
+  {
+   "ku_id": "units/institutions/yale-university",
+   "slug": "yale-university",
+   "type": "institution",
+   "sub_type": "university",
+   "role": "context",
+   "title": "耶鲁大学（Yale University）",
+   "name_en": "Yale University",
+   "location": "纽黑文",
+   "sources": [
+    "S5"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "evidence_rows": 2,
+   "relations": 1,
+   "relation_targets": [
+    "josef-albers"
+   ],
+   "path": "units/institutions/yale-university.md"
+  },
+  {
+   "ku_id": "units/persons/adolf-holzel",
+   "slug": "adolf-holzel",
+   "type": "person",
+   "sub_type": "painter",
+   "role": "context",
+   "title": "阿道夫·霍尔茨尔（Adolf Hölzel）",
+   "name_en": "Adolf Hölzel",
+   "location": null,
+   "sources": [
+    "S2"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 3,
+   "relations": 1,
+   "relation_targets": [
+    "johannes-itten"
+   ],
+   "path": "units/persons/adolf-holzel.md"
+  },
+  {
+   "ku_id": "units/persons/adolf-meyer",
+   "slug": "adolf-meyer",
+   "type": "person",
+   "sub_type": "architect",
+   "role": "actor",
+   "title": "阿道夫·迈耶（Adolf Meyer）",
+   "name_en": "Adolf Meyer",
+   "location": null,
+   "sources": [
+    "S4"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 3,
+   "relations": 3,
+   "relation_targets": [
+    "faguswerk",
+    "walter-gropius"
+   ],
+   "path": "units/persons/adolf-meyer.md"
+  },
+  {
+   "ku_id": "units/persons/anni-albers",
+   "slug": "anni-albers",
+   "type": "person",
+   "sub_type": "craftsperson",
+   "role": "actor",
+   "title": "安妮·阿尔伯斯（Anni Albers）",
+   "name_en": "Anni Albers",
+   "location": null,
+   "sources": [
+    "S5",
+    "S8"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 2,
+   "relations": 3,
+   "relation_targets": [
+    "black-mountain-college",
+    "josef-albers"
+   ],
+   "path": "units/persons/anni-albers.md"
+  },
+  {
+   "ku_id": "units/persons/ernst-schneider",
+   "slug": "ernst-schneider",
+   "type": "person",
+   "sub_type": "educator",
+   "role": "context",
+   "title": "恩斯特·施奈德（Ernst Schneider）",
+   "name_en": "Ernst Schneider",
+   "location": null,
+   "sources": [
+    "S2"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 3,
+   "relations": 1,
+   "relation_targets": [
+    "johannes-itten"
+   ],
+   "path": "units/persons/ernst-schneider.md"
+  },
+  {
+   "ku_id": "units/persons/franz-cizek",
+   "slug": "franz-cizek",
+   "type": "person",
+   "sub_type": "educator",
+   "role": "context",
+   "title": "弗兰茨·齐泽克（Franz Cižek）",
+   "name_en": "Franz Cižek",
+   "location": null,
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 2,
+   "relations": 1,
+   "relation_targets": [
+    "johannes-itten"
+   ],
+   "path": "units/persons/franz-cizek.md"
+  },
+  {
+   "ku_id": "units/persons/friedrich-froebel",
+   "slug": "friedrich-froebel",
+   "type": "person",
+   "sub_type": "theorist",
+   "role": "context",
+   "title": "弗里德里希·福禄贝尔（Friedrich Fröbel）",
+   "name_en": "Friedrich Fröbel",
+   "location": null,
+   "sources": [
+    "S2"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 2,
+   "relations": 1,
+   "relation_targets": [
+    "johannes-itten"
+   ],
+   "path": "units/persons/friedrich-froebel.md"
+  },
+  {
+   "ku_id": "units/persons/georg-muche",
+   "slug": "georg-muche",
+   "type": "person",
+   "sub_type": "painter",
+   "role": "actor",
+   "title": "格奥尔格·穆赫（Georg Muche）",
+   "name_en": "Georg Muche",
+   "location": null,
+   "sources": [
+    "S2"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 2,
+   "relations": 2,
+   "relation_targets": [
+    "bauhaus",
+    "johannes-itten"
+   ],
+   "path": "units/persons/georg-muche.md"
+  },
+  {
+   "ku_id": "units/persons/gerhard-marcks",
+   "slug": "gerhard-marcks",
+   "type": "person",
+   "sub_type": "sculptor",
+   "role": "subject",
+   "title": "格哈德·马尔克斯（Gerhard Marcks）",
+   "name_en": "Gerhard Marcks",
+   "location": null,
+   "sources": [
+    "S2"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "evidence_rows": 1,
+   "relations": 1,
+   "relation_targets": [
+    "bauhaus"
+   ],
+   "path": "units/persons/gerhard-marcks.md"
+  },
+  {
+   "ku_id": "units/persons/gertrud-grunow",
+   "slug": "gertrud-grunow",
+   "type": "person",
+   "sub_type": "educator",
+   "role": "actor",
+   "title": "格特鲁德·格鲁诺（Gertrud Grunow）",
+   "name_en": "Gertrud Grunow",
+   "location": null,
+   "sources": [
+    "S2"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 2,
+   "relations": 2,
+   "relation_targets": [
+    "bauhaus",
+    "johannes-itten"
+   ],
+   "path": "units/persons/gertrud-grunow.md"
+  },
+  {
+   "ku_id": "units/persons/gunta-stolzl",
+   "slug": "gunta-stolzl",
+   "type": "person",
+   "sub_type": "craftsperson",
+   "role": "subject",
+   "title": "贡塔·施特尔茨尔（Gunta Stölzl）",
+   "name_en": "Gunta Stölzl",
+   "location": null,
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 2,
+   "relations": 2,
+   "relation_targets": [
+    "bauhaus",
+    "johannes-itten"
+   ],
+   "path": "units/persons/gunta-stolzl.md"
+  },
+  {
+   "ku_id": "units/persons/hannes-meyer",
+   "slug": "hannes-meyer",
+   "type": "person",
+   "sub_type": "architect",
+   "role": "subject",
+   "title": "汉内斯·迈耶（Hannes Meyer）",
+   "name_en": "Hannes Meyer",
+   "location": null,
+   "sources": [
+    "S1"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 3,
+   "relations": 5,
+   "relation_targets": [
+    "adgb-trade-union-school",
+    "bauhaus",
+    "ludwig-mies-van-der-rohe",
+    "meyer-dismissal-1930",
+    "walter-gropius"
+   ],
+   "path": "units/persons/hannes-meyer.md"
+  },
+  {
+   "ku_id": "units/persons/henry-van-de-velde",
+   "slug": "henry-van-de-velde",
+   "type": "person",
+   "sub_type": "architect",
+   "role": "context",
+   "title": "亨利·范德维尔德（Henry van de Velde）",
+   "name_en": "Henry van de Velde",
+   "location": "魏玛",
+   "sources": [
+    "S6",
+    "S4"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 3,
+   "relations": 2,
+   "relation_targets": [
+    "deutscher-werkbund",
+    "walter-gropius"
+   ],
+   "path": "units/persons/henry-van-de-velde.md"
+  },
+  {
+   "ku_id": "units/persons/hermann-muthesius",
+   "slug": "hermann-muthesius",
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "context",
+   "title": "赫尔曼·穆特修斯（Hermann Muthesius）",
+   "name_en": "Hermann Muthesius",
+   "location": null,
+   "sources": [
+    "S6"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 2,
+   "relations": 1,
+   "relation_targets": [
+    "deutscher-werkbund"
+   ],
+   "path": "units/persons/hermann-muthesius.md"
+  },
+  {
+   "ku_id": "units/persons/inge-aicher-scholl",
+   "slug": "inge-aicher-scholl",
+   "type": "person",
+   "sub_type": "educator",
+   "role": "subject",
+   "title": "英格·艾歇尔-肖尔（Inge Aicher-Scholl）",
+   "name_en": "Inge Aicher-Scholl",
+   "location": null,
+   "sources": [
+    "S7"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 2,
+   "relations": 2,
+   "relation_targets": [
+    "hfg-ulm",
+    "scholl-foundation"
+   ],
+   "path": "units/persons/inge-aicher-scholl.md"
+  },
+  {
+   "ku_id": "units/persons/johannes-itten",
+   "slug": "johannes-itten",
+   "type": "person",
+   "sub_type": "painter",
+   "role": "subject",
+   "title": "约翰内斯·伊顿（Johannes Itten）",
+   "name_en": "Johannes Itten",
+   "location": "苏黎世",
+   "sources": [
+    "S2"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 17,
+   "relations": 15,
+   "relation_targets": [
+    "adolf-holzel",
+    "bauhaus",
+    "color-contrast-exercise",
+    "ernst-schneider",
+    "franz-cizek",
+    "friedrich-froebel",
+    "georg-muche",
+    "german-expressionism",
+    "gertrud-grunow",
+    "gunta-stolzl",
+    "josef-albers",
+    "laszlo-moholy-nagy",
+    "mazdaznan",
+    "paul-klee",
+    "the-art-of-color"
+   ],
+   "path": "units/persons/johannes-itten.md"
+  },
+  {
+   "ku_id": "units/persons/john-andrew-rice",
+   "slug": "john-andrew-rice",
+   "type": "person",
+   "sub_type": "educator",
+   "role": "actor",
+   "title": "约翰·安德鲁·赖斯（John Andrew Rice）",
+   "name_en": "John Andrew Rice",
+   "location": null,
+   "sources": [
+    "S8"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "evidence_rows": 2,
+   "relations": 1,
+   "relation_targets": [
+    "black-mountain-college"
+   ],
+   "path": "units/persons/john-andrew-rice.md"
+  },
+  {
+   "ku_id": "units/persons/josef-albers",
+   "slug": "josef-albers",
+   "type": "person",
+   "sub_type": "painter",
+   "role": "subject",
+   "title": "约瑟夫·阿尔伯斯（Josef Albers）",
+   "name_en": "Josef Albers",
+   "location": "纽黑文",
+   "sources": [
+    "S5"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 21,
+   "relations": 12,
+   "relation_targets": [
+    "anni-albers",
+    "bauhaus",
+    "black-mountain-college",
+    "homage-to-the-square",
+    "johannes-itten",
+    "laszlo-moholy-nagy",
+    "materials-and-form-course",
+    "paul-klee",
+    "yale-university"
+   ],
+   "path": "units/persons/josef-albers.md"
+  },
+  {
+   "ku_id": "units/persons/laszlo-moholy-nagy",
+   "slug": "laszlo-moholy-nagy",
+   "type": "person",
+   "sub_type": "painter",
+   "role": "subject",
+   "title": "拉斯洛·莫霍利-纳吉（László Moholy-Nagy）",
+   "name_en": "László Moholy-Nagy",
+   "location": "芝加哥",
+   "sources": [
+    "S3"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 14,
+   "relations": 11,
+   "relation_targets": [
+    "bauhaus",
+    "constructivism",
+    "johannes-itten",
+    "josef-albers",
+    "light-prop",
+    "malerei-photographie-film",
+    "new-bauhaus-chicago",
+    "paul-klee",
+    "the-new-vision",
+    "walter-paepcke"
+   ],
+   "path": "units/persons/laszlo-moholy-nagy.md"
+  },
+  {
+   "ku_id": "units/persons/lilly-reich",
+   "slug": "lilly-reich",
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "title": "莉莉·赖希（Lilly Reich）",
+   "name_en": "Lilly Reich",
+   "location": null,
+   "sources": [
+    "S6"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "evidence_rows": 1,
+   "relations": 1,
+   "relation_targets": [
+    "deutscher-werkbund"
+   ],
+   "path": "units/persons/lilly-reich.md"
+  },
+  {
+   "ku_id": "units/persons/ludwig-mies-van-der-rohe",
+   "slug": "ludwig-mies-van-der-rohe",
+   "type": "person",
+   "sub_type": "architect",
+   "role": "subject",
+   "title": "路德维希·密斯·凡德罗（Ludwig Mies van der Rohe）",
+   "name_en": "Ludwig Mies van der Rohe",
+   "location": null,
+   "sources": [
+    "S1",
+    "S4",
+    "S6"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 8,
+   "relations": 6,
+   "relation_targets": [
+    "bauhaus",
+    "closure-1933",
+    "deutscher-werkbund",
+    "hannes-meyer",
+    "walter-gropius"
+   ],
+   "path": "units/persons/ludwig-mies-van-der-rohe.md"
+  },
+  {
+   "ku_id": "units/persons/lyonel-feininger",
+   "slug": "lyonel-feininger",
+   "type": "person",
+   "sub_type": "painter",
+   "role": "subject",
+   "title": "莱昂内尔·法宁格（Lyonel Feininger）",
+   "name_en": "Lyonel Feininger",
+   "location": null,
+   "sources": [
+    "S2"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "evidence_rows": 1,
+   "relations": 1,
+   "relation_targets": [
+    "bauhaus"
+   ],
+   "path": "units/persons/lyonel-feininger.md"
+  },
+  {
+   "ku_id": "units/persons/marcel-breuer",
+   "slug": "marcel-breuer",
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "title": "马塞尔·布罗伊尔（Marcel Breuer）",
+   "name_en": "Marcel Breuer",
+   "location": null,
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 3,
+   "relations": 4,
+   "relation_targets": [
+    "harvard-gsd",
+    "walter-gropius",
+    "wassily-chair"
+   ],
+   "path": "units/persons/marcel-breuer.md"
+  },
+  {
+   "ku_id": "units/persons/mart-stam",
+   "slug": "mart-stam",
+   "type": "person",
+   "sub_type": "architect",
+   "role": "actor",
+   "title": "马特·施塔姆（Mart Stam）",
+   "name_en": "Mart Stam",
+   "location": null,
+   "sources": [
+    "S1"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 4,
+   "relations": 2,
+   "relation_targets": [
+    "bauhaus",
+    "exhibition-1923"
+   ],
+   "path": "units/persons/mart-stam.md"
+  },
+  {
+   "ku_id": "units/persons/max-bill",
+   "slug": "max-bill",
+   "type": "person",
+   "sub_type": "architect",
+   "role": "subject",
+   "title": "马克斯·比尔（Max Bill）",
+   "name_en": "Max Bill",
+   "location": null,
+   "sources": [
+    "S7"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 4,
+   "relations": 2,
+   "relation_targets": [
+    "bauhaus",
+    "hfg-ulm"
+   ],
+   "path": "units/persons/max-bill.md"
+  },
+  {
+   "ku_id": "units/persons/otl-aicher",
+   "slug": "otl-aicher",
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "title": "奥特·艾歇尔（Otl Aicher）",
+   "name_en": "Otl Aicher",
+   "location": null,
+   "sources": [
+    "S7"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "evidence_rows": 1,
+   "relations": 1,
+   "relation_targets": [
+    "hfg-ulm"
+   ],
+   "path": "units/persons/otl-aicher.md"
+  },
+  {
+   "ku_id": "units/persons/paul-klee",
+   "slug": "paul-klee",
+   "type": "person",
+   "sub_type": "painter",
+   "role": "subject",
+   "title": "保罗·克利（Paul Klee）",
+   "name_en": "Paul Klee",
+   "location": null,
+   "sources": [
+    "S1",
+    "S2",
+    "S5",
+    "S3"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 4,
+   "relations": 5,
+   "relation_targets": [
+    "bauhaus",
+    "johannes-itten",
+    "josef-albers",
+    "laszlo-moholy-nagy"
+   ],
+   "path": "units/persons/paul-klee.md"
+  },
+  {
+   "ku_id": "units/persons/peter-behrens",
+   "slug": "peter-behrens",
+   "type": "person",
+   "sub_type": "architect",
+   "role": "context",
+   "title": "彼得·贝伦斯（Peter Behrens）",
+   "name_en": "Peter Behrens",
+   "location": null,
+   "sources": [
+    "S4",
+    "S6"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 4,
+   "relations": 2,
+   "relation_targets": [
+    "deutscher-werkbund",
+    "walter-gropius"
+   ],
+   "path": "units/persons/peter-behrens.md"
+  },
+  {
+   "ku_id": "units/persons/tomas-maldonado",
+   "slug": "tomas-maldonado",
+   "type": "person",
+   "sub_type": "theorist",
+   "role": "subject",
+   "title": "托马斯·马尔多纳多（Tomás Maldonado）",
+   "name_en": "Tomás Maldonado",
+   "location": null,
+   "sources": [
+    "S7"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 3,
+   "relations": 1,
+   "relation_targets": [
+    "hfg-ulm"
+   ],
+   "path": "units/persons/tomas-maldonado.md"
+  },
+  {
+   "ku_id": "units/persons/walter-gropius",
+   "slug": "walter-gropius",
+   "type": "person",
+   "sub_type": "architect",
+   "role": "subject",
+   "title": "瓦尔特·格罗皮乌斯（Walter Gropius）",
+   "name_en": "Walter Gropius",
+   "location": "柏林",
+   "sources": [
+    "S4"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 18,
+   "relations": 16,
+   "relation_targets": [
+    "adolf-meyer",
+    "bauhaus",
+    "bauhaus-dessau-building",
+    "faguswerk",
+    "founding-1919",
+    "hannes-meyer",
+    "harvard-gsd",
+    "henry-van-de-velde",
+    "ludwig-mies-van-der-rohe",
+    "marcel-breuer",
+    "move-to-dessau-1925",
+    "peter-behrens",
+    "the-new-architecture-and-the-bauhaus"
+   ],
+   "path": "units/persons/walter-gropius.md"
+  },
+  {
+   "ku_id": "units/persons/walter-paepcke",
+   "slug": "walter-paepcke",
+   "type": "person",
+   "sub_type": "industrialist",
+   "role": "actor",
+   "title": "瓦尔特·佩普克（Walter Paepcke）",
+   "name_en": "Walter Paepcke",
+   "location": "芝加哥",
+   "sources": [
+    "S3"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 3,
+   "relations": 1,
+   "relation_targets": [
+    "laszlo-moholy-nagy"
+   ],
+   "path": "units/persons/walter-paepcke.md"
+  },
+  {
+   "ku_id": "units/persons/wassily-kandinsky",
+   "slug": "wassily-kandinsky",
+   "type": "person",
+   "sub_type": "painter",
+   "role": "subject",
+   "title": "瓦西里·康定斯基（Wassily Kandinsky）",
+   "name_en": "Wassily Kandinsky",
+   "location": null,
+   "sources": [
+    "S1"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 3,
+   "relations": 1,
+   "relation_targets": [
+    "bauhaus"
+   ],
+   "path": "units/persons/wassily-kandinsky.md"
+  },
+  {
+   "ku_id": "units/persons/william-johnstone",
+   "slug": "william-johnstone",
+   "type": "person",
+   "sub_type": "painter",
+   "role": "context",
+   "title": "威廉·约翰斯通（William Johnstone）",
+   "name_en": "William Johnstone",
+   "location": null,
+   "sources": [
+    "S1"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "evidence_rows": 1,
+   "relations": 1,
+   "relation_targets": [
+    "basic-design"
+   ],
+   "path": "units/persons/william-johnstone.md"
+  },
+  {
+   "ku_id": "units/places/berlin",
+   "slug": "berlin",
+   "type": "place",
+   "sub_type": "city",
+   "role": "context",
+   "title": "柏林（Berlin）",
+   "name_en": "Berlin",
+   "location": null,
+   "sources": [
+    "S1"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "evidence_rows": 3,
+   "relations": 2,
+   "relation_targets": [
+    "bauhaus",
+    "closure-1933"
+   ],
+   "path": "units/places/berlin.md"
+  },
+  {
+   "ku_id": "units/places/bernau",
+   "slug": "bernau",
+   "type": "place",
+   "sub_type": "site",
+   "role": "context",
+   "title": "贝尔瑙（Bernau bei Berlin）",
+   "name_en": "Bernau bei Berlin",
+   "location": null,
+   "sources": [
+    "S1"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "evidence_rows": 1,
+   "relations": 1,
+   "relation_targets": [
+    "adgb-trade-union-school"
+   ],
+   "path": "units/places/bernau.md"
+  },
+  {
+   "ku_id": "units/places/chicago",
+   "slug": "chicago",
+   "type": "place",
+   "sub_type": "city",
+   "role": "context",
+   "title": "芝加哥（Chicago）",
+   "name_en": "Chicago",
+   "location": null,
+   "sources": [
+    "S3"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "evidence_rows": 2,
+   "relations": 1,
+   "relation_targets": [
+    "new-bauhaus-chicago"
+   ],
+   "path": "units/places/chicago.md"
+  },
+  {
+   "ku_id": "units/places/dessau",
+   "slug": "dessau",
+   "type": "place",
+   "sub_type": "city",
+   "role": "context",
+   "title": "德绍（Dessau）",
+   "name_en": "Dessau",
+   "location": null,
+   "sources": [
+    "S1"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 3,
+   "relations": 4,
+   "relation_targets": [
+    "bauhaus",
+    "bauhaus-dessau-building",
+    "meyer-dismissal-1930",
+    "move-to-dessau-1925"
+   ],
+   "path": "units/places/dessau.md"
+  },
+  {
+   "ku_id": "units/places/munich",
+   "slug": "munich",
+   "type": "place",
+   "sub_type": "city",
+   "role": "context",
+   "title": "慕尼黑（Munich）",
+   "name_en": "Munich",
+   "location": null,
+   "sources": [
+    "S6"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "evidence_rows": 1,
+   "relations": 1,
+   "relation_targets": [
+    "deutscher-werkbund"
+   ],
+   "path": "units/places/munich.md"
+  },
+  {
+   "ku_id": "units/places/tel-aviv",
+   "slug": "tel-aviv",
+   "type": "place",
+   "sub_type": "city",
+   "role": "context",
+   "title": "特拉维夫（Tel Aviv）",
+   "name_en": "Tel Aviv",
+   "location": null,
+   "sources": [
+    "S1"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "evidence_rows": 1,
+   "relations": 0,
+   "relation_targets": [],
+   "path": "units/places/tel-aviv.md"
+  },
+  {
+   "ku_id": "units/places/ulm",
+   "slug": "ulm",
+   "type": "place",
+   "sub_type": "city",
+   "role": "context",
+   "title": "乌尔姆（Ulm）",
+   "name_en": "Ulm",
+   "location": null,
+   "sources": [
+    "S7"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "evidence_rows": 1,
+   "relations": 2,
+   "relation_targets": [
+    "hfg-closure-1968",
+    "hfg-ulm"
+   ],
+   "path": "units/places/ulm.md"
+  },
+  {
+   "ku_id": "units/places/weimar",
+   "slug": "weimar",
+   "type": "place",
+   "sub_type": "city",
+   "role": "context",
+   "title": "魏玛（Weimar）",
+   "name_en": "Weimar",
+   "location": null,
+   "sources": [
+    "S1"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 2,
+   "relations": 4,
+   "relation_targets": [
+    "bauhaus",
+    "exhibition-1923",
+    "founding-1919",
+    "haus-am-horn"
+   ],
+   "path": "units/places/weimar.md"
+  },
+  {
+   "ku_id": "units/procedures/color-contrast-exercise",
+   "slug": "color-contrast-exercise",
+   "type": "procedure",
+   "sub_type": "teaching-procedure",
+   "role": "subject",
+   "title": "七种色彩对比练习（seven colour contrasts）",
+   "name_en": "seven colour contrasts",
+   "location": null,
+   "sources": [
+    "S2"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 2,
+   "relations": 2,
+   "relation_targets": [
+    "bauhaus",
+    "johannes-itten"
+   ],
+   "path": "units/procedures/color-contrast-exercise.md"
+  },
+  {
+   "ku_id": "units/procedures/materials-and-form-course",
+   "slug": "materials-and-form-course",
+   "type": "procedure",
+   "sub_type": "teaching-procedure",
+   "role": "subject",
+   "title": "材料与形式课程（materials and form course）",
+   "name_en": "materials and form course",
+   "location": null,
+   "sources": [
+    "S8",
+    "S5"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 3,
+   "relations": 4,
+   "relation_targets": [
+    "black-mountain-college",
+    "josef-albers",
+    "vorkurs",
+    "workshop-double-mastery"
+   ],
+   "path": "units/procedures/materials-and-form-course.md"
+  },
+  {
+   "ku_id": "units/procedures/workshop-double-mastery",
+   "slug": "workshop-double-mastery",
+   "type": "procedure",
+   "sub_type": "workshop-procedure",
+   "role": "subject",
+   "title": "工坊双师制（form master and crafts master）",
+   "name_en": "form master and crafts master",
+   "location": null,
+   "sources": [
+    "S5"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 3,
+   "relations": 2,
+   "relation_targets": [
+    "bauhaus",
+    "materials-and-form-course"
+   ],
+   "path": "units/procedures/workshop-double-mastery.md"
+  },
+  {
+   "ku_id": "units/publications/bauhaus-magazine",
+   "slug": "bauhaus-magazine",
+   "type": "publication",
+   "sub_type": "periodical",
+   "role": "subject",
+   "title": "《包豪斯》杂志（Bauhaus (magazine)）",
+   "name_en": "Bauhaus (magazine)",
+   "location": null,
+   "sources": [
+    "S1"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "evidence_rows": 1,
+   "relations": 1,
+   "relation_targets": [
+    "bauhaus"
+   ],
+   "path": "units/publications/bauhaus-magazine.md"
+  },
+  {
+   "ku_id": "units/publications/bauhausbucher",
+   "slug": "bauhausbucher",
+   "type": "publication",
+   "sub_type": "series",
+   "role": "subject",
+   "title": "包豪斯丛书（Bauhausbücher）",
+   "name_en": "Bauhausbücher",
+   "location": null,
+   "sources": [
+    "S1"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "evidence_rows": 1,
+   "relations": 1,
+   "relation_targets": [
+    "bauhaus"
+   ],
+   "path": "units/publications/bauhausbucher.md"
+  },
+  {
+   "ku_id": "units/publications/malerei-photographie-film",
+   "slug": "malerei-photographie-film",
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "title": "《绘画、摄影、电影》（Malerei, Photographie, Film）",
+   "name_en": "Malerei, Photographie, Film",
+   "location": null,
+   "sources": [
+    "S3"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 2,
+   "relations": 2,
+   "relation_targets": [
+    "laszlo-moholy-nagy",
+    "neues-sehen"
+   ],
+   "path": "units/publications/malerei-photographie-film.md"
+  },
+  {
+   "ku_id": "units/publications/the-art-of-color",
+   "slug": "the-art-of-color",
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "title": "《色彩艺术》（The Art of Color）",
+   "name_en": "The Art of Color",
+   "location": null,
+   "sources": [
+    "S2"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "evidence_rows": 2,
+   "relations": 1,
+   "relation_targets": [
+    "johannes-itten"
+   ],
+   "path": "units/publications/the-art-of-color.md"
+  },
+  {
+   "ku_id": "units/publications/the-new-architecture-and-the-bauhaus",
+   "slug": "the-new-architecture-and-the-bauhaus",
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "title": "《新建筑与包豪斯》（The New Architecture and the Bauhaus）",
+   "name_en": "The New Architecture and the Bauhaus",
+   "location": null,
+   "sources": [
+    "S4"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "evidence_rows": 1,
+   "relations": 1,
+   "relation_targets": [
+    "walter-gropius"
+   ],
+   "path": "units/publications/the-new-architecture-and-the-bauhaus.md"
+  },
+  {
+   "ku_id": "units/publications/the-new-vision",
+   "slug": "the-new-vision",
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "title": "《新视觉：从材料到建筑》（The New Vision, from Material to Architecture）",
+   "name_en": "The New Vision, from Material to Architecture",
+   "location": null,
+   "sources": [
+    "S3"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "evidence_rows": 1,
+   "relations": 2,
+   "relation_targets": [
+    "laszlo-moholy-nagy",
+    "neues-sehen"
+   ],
+   "path": "units/publications/the-new-vision.md"
+  },
+  {
+   "ku_id": "units/terms/basic-design",
+   "slug": "basic-design",
+   "type": "term",
+   "sub_type": "pedagogical-term",
+   "role": "subject",
+   "title": "基础设计（Basic Design）",
+   "name_en": "Basic Design",
+   "location": null,
+   "sources": [
+    "S1"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 2,
+   "relations": 2,
+   "relation_targets": [
+    "vorkurs",
+    "william-johnstone"
+   ],
+   "path": "units/terms/basic-design.md"
+  },
+  {
+   "ku_id": "units/terms/neues-sehen",
+   "slug": "neues-sehen",
+   "type": "term",
+   "sub_type": "aesthetic-term",
+   "role": "subject",
+   "title": "新视觉（Neues Sehen）",
+   "name_en": "Neues Sehen",
+   "location": null,
+   "sources": [
+    "S3"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "evidence_rows": 1,
+   "relations": 3,
+   "relation_targets": [
+    "light-prop",
+    "malerei-photographie-film",
+    "the-new-vision"
+   ],
+   "path": "units/terms/neues-sehen.md"
+  },
+  {
+   "ku_id": "units/terms/vorkurs",
+   "slug": "vorkurs",
+   "type": "term",
+   "sub_type": "pedagogical-term",
+   "role": "subject",
+   "title": "预备课程（Vorkurs）",
+   "name_en": "Vorkurs",
+   "location": null,
+   "sources": [
+    "S1",
+    "S7"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 5,
+   "relations": 6,
+   "relation_targets": [
+    "basic-design",
+    "bauhaus",
+    "hfg-ulm",
+    "materials-and-form-course",
+    "neue-sachlichkeit",
+    "werklehre"
+   ],
+   "path": "units/terms/vorkurs.md"
+  },
+  {
+   "ku_id": "units/terms/werklehre",
+   "slug": "werklehre",
+   "type": "term",
+   "sub_type": "pedagogical-term",
+   "role": "subject",
+   "title": "技艺教学（Werklehre）",
+   "name_en": "Werklehre",
+   "location": null,
+   "sources": [
+    "S5"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 2,
+   "relations": 1,
+   "relation_targets": [
+    "vorkurs"
+   ],
+   "path": "units/terms/werklehre.md"
+  },
+  {
+   "ku_id": "units/works/homage-to-the-square",
+   "slug": "homage-to-the-square",
+   "type": "work",
+   "sub_type": "painting",
+   "role": "subject",
+   "title": "向方形致敬（Homage to the Square）",
+   "name_en": "Homage to the Square",
+   "location": null,
+   "sources": [
+    "S5"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 3,
+   "relations": 1,
+   "relation_targets": [
+    "josef-albers"
+   ],
+   "path": "units/works/homage-to-the-square.md"
+  },
+  {
+   "ku_id": "units/works/light-prop",
+   "slug": "light-prop",
+   "type": "work",
+   "sub_type": "lighting",
+   "role": "subject",
+   "title": "光-空间调制器（Lichtrequisit einer elektrischen Bühne）",
+   "name_en": "Lichtrequisit einer elektrischen Bühne",
+   "location": null,
+   "sources": [
+    "S3"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "medium",
+   "evidence_rows": 2,
+   "relations": 2,
+   "relation_targets": [
+    "laszlo-moholy-nagy",
+    "neues-sehen"
+   ],
+   "path": "units/works/light-prop.md"
+  },
+  {
+   "ku_id": "units/works/wassily-chair",
+   "slug": "wassily-chair",
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "title": "瓦西里椅（Wassily chair）",
+   "name_en": "Wassily chair",
+   "location": null,
+   "sources": [
+    "S1"
+   ],
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "evidence_rows": 2,
+   "relations": 2,
+   "relation_targets": [
+    "bauhaus-style",
+    "marcel-breuer"
+   ],
+   "path": "units/works/wassily-chair.md"
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+# 来源登记表（只追加）
+# doc_id 即卡片 sources[].doc_id；independence_group 决定状态派生上限。
+version: 1
+created: 2026-12-03
+sources:
+  S1:
+    kind: web
+    title: Bauhaus（English Wikipedia）
+    path: 02-sources/wiki-bauhaus-corpus/S1-bauhaus.md
+    url: https://en.wikipedia.org/wiki/Bauhaus
+    text_start_line: 2
+    text_end_line: 55
+    mode: 按需摘引
+    independence_group: wikimedia
+    accessed_date: 2026-12-03
+    note: 导言、历史分期、预备课程、影响各节逐句摘录；未覆盖全文，故标记为「按需摘引」。
+  S2:
+    kind: web
+    title: Johannes Itten（English Wikipedia）
+    path: 02-sources/wiki-bauhaus-corpus/S2-johannes-itten.md
+    url: https://en.wikipedia.org/wiki/Johannes_Itten
+    text_start_line: 2
+    text_end_line: 31
+    mode: 按需摘引
+    independence_group: wikimedia
+    accessed_date: 2026-12-03
+    note: 生平、教学法、色彩理论、离职原因各段逐句摘录。
+  S3:
+    kind: web
+    title: László Moholy-Nagy（English Wikipedia）
+    path: 02-sources/wiki-bauhaus-corpus/S3-moholy-nagy.md
+    url: https://en.wikipedia.org/wiki/L%C3%A1szl%C3%B3_Moholy-Nagy
+    text_start_line: 2
+    text_end_line: 23
+    mode: 按需摘引
+    independence_group: wikimedia
+    accessed_date: 2026-12-03
+    note: 导言、包豪斯任职、著作、芝加哥时期逐句摘录。
+  S4:
+    kind: web
+    title: Walter Gropius（English Wikipedia）
+    path: 02-sources/wiki-bauhaus-corpus/S4-walter-gropius.md
+    url: https://en.wikipedia.org/wiki/Walter_Gropius
+    text_start_line: 2
+    text_end_line: 26
+    mode: 按需摘引
+    independence_group: wikimedia
+    accessed_date: 2026-12-03
+    note: 生平、贝伦斯事务所、法古斯工厂、包豪斯、哈佛各节逐句摘录。
+  S5:
+    kind: web
+    title: Josef Albers（English Wikipedia）
+    path: 02-sources/wiki-bauhaus-corpus/S5-josef-albers.md
+    url: https://en.wikipedia.org/wiki/Josef_Albers
+    text_start_line: 2
+    text_end_line: 24
+    mode: 按需摘引
+    independence_group: wikimedia
+    accessed_date: 2026-12-03
+    note: 生平、包豪斯任教、黑山与耶鲁、教学主张逐句摘录。
+  S6:
+    kind: web
+    title: Deutscher Werkbund（English Wikipedia）
+    path: 02-sources/wiki-bauhaus-corpus/S6-deutscher-werkbund.md
+    url: https://en.wikipedia.org/wiki/Deutscher_Werkbund
+    text_start_line: 2
+    text_end_line: 17
+    mode: 按需摘引
+    independence_group: wikimedia
+    accessed_date: 2026-12-03
+    note: 导言、成立、成员规模、大事年表逐句摘录。
+  S7:
+    kind: web
+    title: Ulm School of Design（English Wikipedia）
+    path: 02-sources/wiki-bauhaus-corpus/S7-hfg-ulm.md
+    url: https://en.wikipedia.org/wiki/Ulm_School_of_Design
+    text_start_line: 2
+    text_end_line: 21
+    mode: 按需摘引
+    independence_group: wikimedia
+    accessed_date: 2026-12-03
+    note: 导言、创办、课程、转向、闭校各段逐句摘录。
+  S8:
+    kind: web
+    title: Black Mountain College（English Wikipedia）
+    path: 02-sources/wiki-bauhaus-corpus/S8-black-mountain-college.md
+    url: https://en.wikipedia.org/wiki/Black_Mountain_College
+    text_start_line: 2
+    text_end_line: 13
+    mode: 按需摘引
+    independence_group: wikimedia
+    accessed_date: 2026-12-03
+    note: 导言、创办、包豪斯教员流入、课程与闭校逐句摘录。

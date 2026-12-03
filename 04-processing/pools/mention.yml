@@ -1,0 +1,17 @@
+# mention 表：不建卡、仅记录出现位置的对象（P8：进池，不删除、可复活）
+mentions:
+- name: 奥托·巴特宁（Otto Bartning）
+  source: S4
+  span: L16
+  quote: It was this academy which Gropius transformed into the world-famous Bauhaus (a.k.a. Gropius School of Arts), attracting a faculty that included Paul Klee, Johannes Itten, Josef Albers, Herbert Bayer, László Moholy-Nagy, Otto Bartning and Wassily Kandinsky.
+  note: 名单式提及。若后续来源给出其课程或作品陈述，可复活建卡。
+- name: 赫伯特·里德（Herbert Read）
+  source: S4
+  span: L21
+  quote: He lived and worked in the artists' community associated with Herbert Read in Hampstead, London, as part of the Isokon group.
+  note: 关联式提及，无独立陈述。
+- name: 约翰·杜威（John Dewey）
+  source: S8
+  span: L4
+  quote: The college was ideologically organized around John Dewey's educational philosophy, which emphasized holistic learning and the study of art as central to a liberal arts education.
+  note: 观念来源式提及；其哲学以观念卡形式在库外，本库暂不建人物卡，避免仅凭一句转述建端点。
