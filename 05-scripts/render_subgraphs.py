@@ -56,9 +56,15 @@ def main():
         for e in g["edges"]:
             if e["subject"] in keep and e["object"] in keep:
                 G.add_edge(e["subject"], e["object"])
+        pend = [(e["subject"], e["object"]) for e in g.get("pending_edges", [])
+                if e["subject"] in keep and e["object"] in keep
+                and not G.has_edge(e["subject"], e["object"])]
         pos = nx.spring_layout(G, k=0.95, iterations=400, seed=7)
-        fig_w, fig_h = 10.4, 7.0
+        fig_w, fig_h = (11.2, 7.6) if len(keep) > 18 else (10.4, 7.0)
         plt.figure(figsize=(fig_w, fig_h), dpi=300)
+        for u, v in pend:
+            plt.plot([pos[u][0], pos[v][0]], [pos[u][1], pos[v][1]],
+                     color="#a98a5f", lw=1.0, alpha=0.6, ls=(0, (4, 4)), zorder=1)
         for u, v in G.edges():
             plt.plot([pos[u][0], pos[v][0]], [pos[u][1], pos[v][1]],
                      color="#8d867a", lw=0.9, alpha=0.55, zorder=1)
@@ -73,14 +79,13 @@ def main():
         handles = [Line2D([0], [0], marker="o", color="none", markerfacecolor=COL[t],
                           markersize=9, label=ZH[t]) for t in types]
         plt.legend(handles=handles, loc="lower right", frameon=False, fontsize=9, ncol=2)
-        plt.title(fig["title"], fontsize=12.5, color="#22201d", pad=14)
         plt.axis("off")
         plt.tight_layout()
         path = os.path.join(OUT, fig["name"] + ".png")
         plt.savefig(path, dpi=300, facecolor="#fbfaf7", bbox_inches="tight")
         plt.close()
-        print("图已生成：%s（节点 %d，边 %d）" % (os.path.relpath(path, ROOT), G.number_of_nodes(),
-                                            G.number_of_edges()))
+        print("图已生成：%s（节点 %d，已放行边 %d，待判读边 %d）" % (
+            os.path.relpath(path, ROOT), G.number_of_nodes(), G.number_of_edges(), len(pend)))
 
 
 if __name__ == "__main__":
