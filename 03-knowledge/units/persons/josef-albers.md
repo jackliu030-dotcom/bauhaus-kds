@@ -9,10 +9,13 @@ sources:
   - citation: "Josef Albers（English Wikipedia）"
     location: "02-sources/wiki-bauhaus-corpus/S5-josef-albers.md"
     doc_id: S5
+  - citation: "Armchair（Art Institute of Chicago, 64659）"
+    location: "02-sources/artic-collection/S11-armchair-albers.md"
+    doc_id: S11
 created: 2026-12-03
 updated:
   - date: 2026-12-03
-    note: 建卡；录入 10 条陈述、10 条关系
+    note: 建卡；录入 11 条陈述、10 条关系
 status: active
 evidence_status: source_backed
 confidence: medium
@@ -43,10 +46,13 @@ confidence: medium
 
 **教学主张**：「先实践后理论」，重经验而非事实知识，其教学要旨是「打开眼睛」。[S5，L22–L24]
 
+**工坊实践**：约一九二七年设计的扶手椅，芝加哥艺术博物馆著录为「约瑟夫·阿尔伯斯／包豪斯工坊」制。[S11，L2–L3]
+
 ## 来源语境
 
-本卡全部陈述取自 1 个来源，独立性分组均为 `wikimedia`。
+本卡全部陈述取自 2 个来源，独立性分组均为 `authority_record、wikimedia`。
 - `S5` Josef Albers（English Wikipedia），https://en.wikipedia.org/wiki/Josef_Albers，取 L2–L24（按需摘引）。
+- `S11` Armchair（Art Institute of Chicago, 64659），https://www.artic.edu/artworks/64659，取 L2–L3（著录字段转写）。
 
 **限制**：来源为百科汇编性文本，非一手档案或独立学术著作；本卡未做外部独立核实，故 `evidence_status` 封顶 `source_backed`，`confidence` 不因引用条数增加而上升。
 

@@ -23,5 +23,7 @@
 | evd-josef-albers-019 | units/persons/josef-albers | 教学主张 | S5 | L22 | Albers "put practice before theory and prioritised experience; 'what counts,' he claimed 'is not so-called knowledge of so-called facts, but vision – seeing.' His focus was process." | interpretive_claim | wikimedia | 2026-12-03 |
 | evd-josef-albers-020 | units/persons/josef-albers | 教学主张 | S5 | L23 | When a student asked me what I was going to teach I said: 'to open eyes'. | interpretive_claim | wikimedia | 2026-12-03 |
 | evd-josef-albers-021 | units/persons/josef-albers | 教学主张 | S5 | L24 | And this has become the motto of all my teaching. | interpretive_claim | wikimedia | 2026-12-03 |
+| evd-josef-albers-022 | units/persons/josef-albers | 工坊实践 | S11 | L2 | Title: Armchair | source_claim | authority_record | 2026-12-07 |
+| evd-josef-albers-023 | units/persons/josef-albers | 工坊实践 | S11 | L3 | Artist: Josef Albers, American, born Germany, 1888–1976; Bauhaus Workshop, Germany, 1919–1933 | source_claim | authority_record | 2026-12-07 |
 
 > 引文为该来源文件对应行的逐字原文，未改写、未反译。

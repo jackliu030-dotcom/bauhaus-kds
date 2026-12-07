@@ -102,3 +102,25 @@ sources:
     independence_group: authority_record
     accessed_date: 2026-12-07
     note: 大都会艺术博物馆公开藏品 API（v1.1）逐字段转写，非叙述性文本；字段名保留英文，值逐字照录。
+  S10:
+    kind: authority_record
+    title: "Homage to the Square: Light Passage（Art Institute of Chicago, 5569）"
+    path: 02-sources/artic-collection/S10-homage-light-passage.md
+    url: https://www.artic.edu/artworks/5569
+    text_start_line: 2
+    text_end_line: 8
+    mode: 著录字段转写
+    independence_group: authority_record
+    accessed_date: 2026-12-07
+    note: 芝加哥艺术博物馆公开 API（api.artic.edu，CC0）逐字段转写。
+  S11:
+    kind: authority_record
+    title: "Armchair（Art Institute of Chicago, 64659）"
+    path: 02-sources/artic-collection/S11-armchair-albers.md
+    url: https://www.artic.edu/artworks/64659
+    text_start_line: 2
+    text_end_line: 8
+    mode: 著录字段转写
+    independence_group: authority_record
+    accessed_date: 2026-12-07
+    note: 该记录同时署名 Josef Albers 与 Bauhaus Workshop，是工坊产出归属的直接著录。

@@ -1,7 +1,7 @@
 {
  "entities": 83,
- "claims": 229,
- "evidence": 298,
+ "claims": 231,
+ "evidence": 305,
  "relations": 125,
  "supported": 117,
  "pending": 8,
@@ -53,13 +53,14 @@
    "type": "person",
    "sub_type": "painter",
    "title": "约瑟夫·阿尔伯斯（Josef Albers）",
-   "claims": 10,
-   "evidence": 21,
+   "claims": 11,
+   "evidence": 23,
    "relations": 10,
    "evidence_status": "source_backed",
    "confidence": "medium",
    "sources": [
-    "S5"
+    "S5",
+    "S11"
    ]
   },
   {
@@ -780,13 +781,14 @@
    "type": "work",
    "sub_type": "painting",
    "title": "向方形致敬（Homage to the Square）",
-   "claims": 2,
-   "evidence": 3,
+   "claims": 3,
+   "evidence": 8,
    "relations": 1,
    "evidence_status": "source_backed",
    "confidence": "medium",
    "sources": [
-    "S5"
+    "S5",
+    "S10"
    ]
   },
   {

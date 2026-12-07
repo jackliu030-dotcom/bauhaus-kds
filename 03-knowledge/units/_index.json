@@ -1035,11 +1035,12 @@
    "name_en": "Josef Albers",
    "location": "纽黑文",
    "sources": [
-    "S5"
+    "S5",
+    "S11"
    ],
    "evidence_status": "source_backed",
    "confidence": "medium",
-   "evidence_rows": 21,
+   "evidence_rows": 23,
    "relations": 10,
    "relation_targets": [
     "anni-albers",
@@ -1883,11 +1884,12 @@
    "name_en": "Homage to the Square",
    "location": null,
    "sources": [
-    "S5"
+    "S5",
+    "S10"
    ],
    "evidence_status": "source_backed",
    "confidence": "medium",
-   "evidence_rows": 3,
+   "evidence_rows": 8,
    "relations": 1,
    "relation_targets": [
     "josef-albers"

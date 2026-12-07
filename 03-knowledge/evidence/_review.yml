@@ -559,6 +559,22 @@ evd-josef-albers-021:
   reviewed: true
   review_method: LLM_semantic_reading
   note: S5 第 24 行逐字支持该陈述。
+evd-josef-albers-022:
+  claim_ids:
+  - claim-edb006cf4b806ddb
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S11 第 2 行逐字支持该陈述。
+evd-josef-albers-023:
+  claim_ids:
+  - claim-edb006cf4b806ddb
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S11 第 3 行逐字支持该陈述。
 evd-paul-klee-001:
   claim_ids:
   - claim-c34dc0e7476642e6
@@ -1801,7 +1817,7 @@ evd-light-prop-002:
   note: S3 第 18 行逐字支持该陈述。
 evd-homage-to-the-square-001:
   claim_ids:
-  - claim-9792a3e56453564c
+  - claim-bf5aa96e826ecdd5
   stance: supports
   support_review: confirmed
   reviewed: true
@@ -1809,13 +1825,53 @@ evd-homage-to-the-square-001:
   note: S5 第 9 行逐字支持该陈述。
 evd-homage-to-the-square-002:
   claim_ids:
-  - claim-9792a3e56453564c
+  - claim-bf5aa96e826ecdd5
   stance: supports
   support_review: confirmed
   reviewed: true
   review_method: LLM_semantic_reading
   note: S5 第 20 行逐字支持该陈述。
 evd-homage-to-the-square-003:
+  claim_ids:
+  - claim-bf5aa96e826ecdd5
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S10 第 3 行逐字支持该陈述。
+evd-homage-to-the-square-004:
+  claim_ids:
+  - claim-7cc98480f2c0eeba
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S10 第 2 行逐字支持该陈述。
+evd-homage-to-the-square-005:
+  claim_ids:
+  - claim-7cc98480f2c0eeba
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S10 第 3 行逐字支持该陈述。
+evd-homage-to-the-square-006:
+  claim_ids:
+  - claim-7cc98480f2c0eeba
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S10 第 4 行逐字支持该陈述。
+evd-homage-to-the-square-007:
+  claim_ids:
+  - claim-7cc98480f2c0eeba
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S10 第 5 行逐字支持该陈述。
+evd-homage-to-the-square-008:
   claim_ids:
   - claim-ed3be83b5666b73c
   stance: supports
