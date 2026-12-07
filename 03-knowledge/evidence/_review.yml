@@ -1727,6 +1727,62 @@ evd-wassily-chair-002:
   reviewed: true
   review_method: LLM_semantic_reading
   note: S1 第 49 行逐字支持该陈述。
+evd-wassily-chair-003:
+  claim_ids:
+  - claim-62d2880e1c9c4125
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S9 第 3 行逐字支持该陈述。
+evd-wassily-chair-004:
+  claim_ids:
+  - claim-b64ff87ab0d255bd
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S9 第 6 行逐字支持该陈述。
+evd-wassily-chair-005:
+  claim_ids:
+  - claim-fca372ddbf0806dd
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S9 第 4 行逐字支持该陈述。
+evd-wassily-chair-006:
+  claim_ids:
+  - claim-fca372ddbf0806dd
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S9 第 5 行逐字支持该陈述。
+evd-wassily-chair-007:
+  claim_ids:
+  - claim-9d41c8af6d744723
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S9 第 8 行逐字支持该陈述。
+evd-wassily-chair-008:
+  claim_ids:
+  - claim-9d41c8af6d744723
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S9 第 9 行逐字支持该陈述。
+evd-wassily-chair-009:
+  claim_ids:
+  - claim-9d41c8af6d744723
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: S9 第 10 行逐字支持该陈述。
 evd-light-prop-001:
   claim_ids:
   - claim-e3f2bad40904be56

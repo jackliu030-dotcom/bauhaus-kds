@@ -1926,11 +1926,12 @@
    "name_en": "Wassily chair",
    "location": null,
    "sources": [
-    "S1"
+    "S1",
+    "S9"
    ],
    "evidence_status": "source_backed",
-   "confidence": "low",
-   "evidence_rows": 2,
+   "confidence": "medium",
+   "evidence_rows": 9,
    "relations": 2,
    "relation_targets": [
     "bauhaus-style",

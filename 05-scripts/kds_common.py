@@ -146,8 +146,15 @@ def derive_status(ku_id, rows, cl_reviews, reg):
     outcomes = [cl_reviews.get(c, {}).get("outcome") for c in cids]
     if any(o != "supported" for o in outcomes):
         return "unverified", "low"
-    if len(groups) >= 2:
+    # 逐陈述判定：某条陈述有 ≥2 个独立分组支持才升级；整卡取最低
+    rv = reviews()
+    per_claim = {}
+    for r in rows:
+        for cid in (rv.get(r["evidence_id"]) or {}).get("claim_ids") or []:
+            per_claim.setdefault(cid, set()).add(reg[r["source_id"]]["independence_group"])
+    lv = [2 if len(g) >= 2 else 1 for g in per_claim.values()] or [1]
+    thin = scopes <= {"entity_identity_only"} or len(cids) < 2
+    card_lv = min(min(lv), 1 if thin else 2)
+    if card_lv >= 2:
         return "partially_verified", "high"
-    if scopes <= {"entity_identity_only"} or len(cids) < 2:
-        return "source_backed", "low"
-    return "source_backed", "medium"
+    return "source_backed", ("low" if thin else "medium")

@@ -135,48 +135,70 @@ def main():
 
     for e in entities:
         sid_used, ev_rows, n, my_claims = [], [], 0, []
+        claim_groups = {}
         body_blocks, field_order, src_span = {}, [], {}
         for c in e.get("c") or []:
-            field, text, src = c[0], clean(c[1]), c[2]
-            lns = c[3] if isinstance(c[3], list) else [c[3]]
-            if src not in sid_used:
-                sid_used.append(src)
-            scope = c[4] if len(c) > 4 else SCOPE_BY_FIELD.get(field, "source_claim")
-            if field in INTERPRETIVE and len(c) <= 4:
+            field, text = c[0], clean(c[1])
+            # 支持单源 [field, text, S1, [3,4]] 与多源 [field, text, [[S1,[3]],[S9,[3]]]]
+            if isinstance(c[2], list):
+                pairs = [(pp[0], pp[1] if isinstance(pp[1], list) else [pp[1]]) for pp in c[2]]
+                scope_idx = 3
+            else:
+                pairs = [(c[2], c[3] if isinstance(c[3], list) else [c[3]])]
+                scope_idx = 4
+            scope = c[scope_idx] if len(c) > scope_idx else SCOPE_BY_FIELD.get(field, "source_claim")
+            if field in INTERPRETIVE and len(c) <= scope_idx:
                 scope = "interpretive_claim"
             cid = claim_id(e["ku_id"], field, text)
             my_claims.append(cid)
             if field not in body_blocks:
                 body_blocks[field] = []
                 field_order.append(field)
-            body_blocks[field].append((text, cite(src, lns)))
-            lo, hi = src_span.get(src, (10 ** 6, 0))
-            src_span[src] = (min(lo, min(lns)), max(hi, max(lns)))
-            for ln in sorted(set(lns)):
-                n += 1
-                eid = "evd-%s-%03d" % (e["slug"], n)
-                ev_rows.append([eid, e["ku_id"], field, src, "L%d" % ln,
-                                src_lines[src][ln - 1].strip(), scope,
-                                registry[src]["independence_group"], str(registry[src]["accessed_date"])])
-                reviews_evidence[eid] = dict(claim_ids=[cid], stance="supports",
-                                             support_review="confirmed", reviewed=True,
-                                             review_method="LLM_semantic_reading",
-                                             note="%s 第 %d 行逐字支持该陈述。" % (src, ln))
+            body_blocks[field].append((text, "".join(cite(s0, l0) for s0, l0 in pairs)))
+            s_reviews = []
+            for src, lns in pairs:
+                if src not in sid_used:
+                    sid_used.append(src)
+                lo, hi = src_span.get(src, (10 ** 6, 0))
+                src_span[src] = (min(lo, min(lns)), max(hi, max(lns)))
+                for ln in sorted(set(lns)):
+                    n += 1
+                    eid = "evd-%s-%03d" % (e["slug"], n)
+                    ev_rows.append([eid, e["ku_id"], field, src, "L%d" % ln,
+                                    src_lines[src][ln - 1].strip(), scope,
+                                    registry[src]["independence_group"], str(registry[src]["accessed_date"])])
+                    reviews_evidence[eid] = dict(claim_ids=[cid], stance="supports",
+                                                 support_review="confirmed", reviewed=True,
+                                                 review_method="LLM_semantic_reading",
+                                                 note="%s 第 %d 行逐字支持该陈述。" % (src, ln))
+                s_reviews.append(dict(source_id=src, verdict="supported",
+                                      reason="%s 逐字支持" % span(lns)))
+            claim_groups[cid] = set(registry[s0]["independence_group"] for s0, _ in pairs)
             claim_reviews.append(dict(claim_id=cid, ku_id=e["ku_id"], field=field, claim=text,
-                                      outcome="supported",
-                                      source_reviews=[dict(source_id=src, verdict="supported",
-                                                           reason="%s 逐字支持" % span(lns))]))
+                                      outcome="supported", source_reviews=s_reviews,
+                                      independence_groups=len(claim_groups[cid]),
+                                      evidence_status=("partially_verified"
+                                                       if len(claim_groups[cid]) >= 2
+                                                       else "source_backed")))
 
         groups = set(registry[s]["independence_group"] for s in sid_used)
         scopes = set(r[6] for r in ev_rows)
+        thin = (scopes <= {"entity_identity_only"}) or len(my_claims) < 2
         if not ev_rows:
             status, conf = "unverified", "low"
-        elif len(groups) >= 2:
-            status, conf = "partially_verified", "high"
-        elif scopes <= {"entity_identity_only"} or len(my_claims) < 2:
-            status, conf = "source_backed", "low"
         else:
-            status, conf = "source_backed", "medium"
+            # 逐陈述判定，整卡取最低（见 01-rules/05-status-derivation.md）
+            lv = [2 if len(claim_groups.get(cid, set())) >= 2 else 1 for cid in my_claims]
+            card_lv = min(lv) if lv else 1
+            if thin:
+                card_lv = min(card_lv, 1)
+            status = {2: "partially_verified", 1: "source_backed"}[card_lv]
+            if card_lv >= 2:
+                conf = "high"
+            elif thin:
+                conf = "low"
+            else:
+                conf = "medium"
 
         my_rels = [r for r in rels if r["subject"] == e["slug"] or r["object"] == e["slug"]]
         grouped = {}

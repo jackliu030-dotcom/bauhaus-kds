@@ -1,7 +1,7 @@
 {
  "entities": 83,
- "claims": 226,
- "evidence": 291,
+ "claims": 229,
+ "evidence": 298,
  "relations": 125,
  "supported": 117,
  "pending": 8,
@@ -751,13 +751,14 @@
    "type": "work",
    "sub_type": "furniture",
    "title": "瓦西里椅（Wassily chair）",
-   "claims": 1,
-   "evidence": 2,
+   "claims": 4,
+   "evidence": 9,
    "relations": 2,
    "evidence_status": "source_backed",
-   "confidence": "low",
+   "confidence": "medium",
    "sources": [
-    "S1"
+    "S1",
+    "S9"
    ]
   },
   {
